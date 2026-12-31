@@ -1,0 +1,41 @@
+BRACKETS OF THE STEERING SHEAVES, 9.9 kN at a quarter turn (one rudder doing all, 14 kn)
+  two M10 into the 9 mm cockpit side             hole crushed x0.5
+  four M8 through the side and an 18 mm pad      hole crushed x2.6
+  pad 180 x 180 mm glued: x6.2
+  hatches 300 x 400 mm on the cockpit face, 60 mm larger than the hole: a full cockpit presses them shut with 1.3 kN; 12 mm lid x7
+HARDTOP AT ITS TWO ANGLES: 3.6 kN on each of four M10 bolts, in the plane of the panel (loop 30 wrote 'up or down': wrong, they pull fore and aft)
+  foam core, skins 4 mm, no block                            hole crushed x0.7, bolt torn out of the edge, 50 mm, x1.3
+  timber band as in loop 33, grain across the pull           hole crushed x0.9, bolt torn out of the edge, 50 mm, x1.8
+  block of plywood 40 mm, 300 x 250 mm, instead of the foam  hole crushed x4.0, bolt torn out of the edge, 50 mm, x8.0
+  block: glue to the skins x21, skins behind it x2.5, wind of 50 kn pulling the bolts through x70
+PLYWOOD, 10.8 million waves in 30 years [A, loop 20]. Loads to failure at 80, 50 and 30% of the strength: 100, 100000, 10000000 [A]
+  frame notch, corner left sharp                       strength / load 2.0, local peak 2.4 [A]: damage 141.614  <-- over 0.5
+  frame notch, corner rounded to 15 mm                 strength / load 2.0, local peak 1.5 [A]: damage 0.031
+  frame notch, corner rounded to 15 mm, wet wood       strength / load 1.5, local peak 1.5 [A]: damage 2.368  <-- over 0.5
+  end of a 12 mm frame layer, cut square               strength / load 2.0, local peak 2.0 [A]: damage 2.368  <-- over 0.5
+  end of a 12 mm frame layer, tapered over 100 mm      strength / load 2.0, local peak 1.2 [A]: damage 0.007
+  webs of the forestay in the bow, glue                strength / load 2.0, local peak 1.2 [A]: damage 0.007
+  keel case web, taped joint at 5.39 m                 strength / load 3.8, local peak 1.5 [A]: damage 0.002
+METAL, same waves; salt water halves the life [A]; damage must stay under 0.5
+  bow plates at the 20 mm pin, steel                 largest range  61 MPa, class 71 [A]: damage 0.01
+  bow plates at the bolt holes, steel                largest range  49 MPa, class 90 [A]: damage 0.00
+  rudder shaft, plain tube, aluminium                largest range 117 MPa, class 63 [A]: damage 0.04
+  rudder shaft with a weld at the lower bearing      largest range 117 MPa, class 36 [A]: damage 0.46
+  the same weld 0.3 m further down, at the head      largest range  85 MPa, class 36 [A]: damage 0.16
+  rudder: largest load that keeps coming back 8.3 kN each way (stall at 10 kn), arm 1.10 m as in loop 28; the 16 kN of loop 28 is a single event; pin pressure in the bow plate 155 MPa
+FLAPS on the three outlets, rubber 4 mm, hung from the top edge outside
+  sea 0.3 m above the outlet   no bar                 0.69 MPa of 8 [A]: x11.5
+  sea 0.3 m above the outlet   bar along the middle   0.17 MPa of 8 [A]: x46.2
+  wave slap 20 kPa [A]         no bar                 4.59 MPa of 8 [A]: x1.7
+  wave slap 20 kPa [A]         bar along the middle   1.15 MPa of 8 [A]: x7.0
+  flaps take about a fifth of the flow [A]: half of a full cockpit gone in 10.6 s, not 8.5, with the panel shut; 3.5 as before if it opens
+  one flap lost: 2.9 m3 a minute comes in while the sea stands 0.3 m above the outlet; it stays in the channel while the boat is upright and the floor above the sea
+DRIVES: 12 kW each for hours; 10% lost [A] = 1.2 kW of heat a drive. The makers' liquid cooling takes it to the sea; a tenth to a fifth stays in the space [A]
+  cooling works, space shut                   480 W: 10 degrees above the air outside, 43 on a 33 degree day
+  cooling works, fan 60 m3/h                  480 W:  7 degrees above the air outside, 40 on a 33 degree day
+  cooling of one drive fails, space shut     1200 W: 25 degrees above the air outside, 58 on a 33 degree day
+  cooling of one drive fails, fan            1200 W: 18 degrees above the air outside, 51 on a 33 degree day
+  the two 75 mm pipes of loop 42 are already there: port one becomes the inlet, starboard the outlet with a fan; air at 3.8 m/s, 12 changes an hour of 5 m3 [A]; space shared under the cockpit floor
+ADDED, kg before growth: hatches and pads for the steering sheaves 14.6; plywood blocks in the hardtop at the angles 2.8; flaps on the outlets 0.9; fan, heat and damp alarms for the drives 1.2 together 19.5
+LOOP 49                            10496 kg | centre of gravity 6.41 m from bow, +0.47 m high | +30 mm deeper at the bow, +73 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 72 / 97 / 114 / 105 / 45 kNm, stops at 114 deg
+LOOP 50                            10517 kg | centre of gravity 6.41 m from bow, +0.47 m high | +28 mm deeper at the bow, +76 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 72 / 97 / 114 / 105 / 45 kNm, stops at 114 deg

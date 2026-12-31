@@ -1,0 +1,15 @@
+{'x0': 1.276, 'lwl': 10.395, 'bwl': 3.638, 'awp': 30.831, 'entry': 53.991, 'entry1': 51.689, 'T': 0.585, 'm': 8874.897, 'light': 7887.982, 'me': 9255.825, 'kg': 0.321, 'ke': 0.341, 'xg': 6.262, 'xe': 6.346, 'slot': 0.372, 'xk': 6.354, 'pz': -0.13, 'tip': -2.546, 'ytip': 1.755, 'beta': 0.209, 'sink': 0.013, 'dk': 14.122, 'foils': 291.2}
+skin m2 {'strip': 4.6, 'roof': 7.2, 'new': 11.8, 'old': 12.6}
+length 11.981, overhang forward of the old bow 0.031, beam 4.740, deck edge radius and panels [(34.34, 7.43), (21.82, 2.0), (24.31, 1.34)]
+side strip width max 1.110, bilge 0.950
+flattening error mm [0.0, 0.005, 0.0]
+FREE!ship should show: volume 9.030 m3, draft 0.585, LCB 5.604 from transom, waterplane 30.83, KM 3.536
+righting moment {10: 40.3, 18: 65.0, 30: 88.9, 45: 104.1, 60: 99.8, 75: 78.0, 90: 48.5, 100: 32.4, 110: 14.6, 120: -3.7, 130: -20.6, 140: -33.9, 150: -41.2} zero at 118
+heel, full sail (15, 50) 12.2 at 7.0 kn
+heel, full sail (15, 95) 10.1 at 8.7 kn
+heel, full sail (18, 50) 16.3 at 7.2 kn
+heel, full sail (18, 95) 13.4 at 9.5 kn
+x 1.50: headroom under the roof over the owner's cabin floor 1.77 m; roof half width 1.27, hull half width at the deck 1.79
+x 2.65: headroom under the roof over the owner's cabin floor 1.96 m; roof half width 1.56, hull half width at the deck 2.13
+x 3.40: headroom under the roof over the owner's cabin floor 2.02 m; roof half width 1.56, hull half width at the deck 2.25
+x 3.88: headroom under the roof over the owner's cabin floor 2.16 m; roof half width 1.52, hull half width at the deck 2.30

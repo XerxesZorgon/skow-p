@@ -1,0 +1,46 @@
+DRIVES. Turning moment standing still at 70% of full thrust; power against today's 460 mm propeller; drag when sailing at 7 kn
+  one fixed saildrive (now)                      holds  0 kn of side wind ( 0 with one failed); power at 4 kn x1.00; drag  66 N;  88 kg; 15 kW
+  one fixed saildrive + fold-down bow thruster   holds 24 kn of side wind ( 0 with one failed); power at 4 kn x1.00; drag  66 N; 128 kg; 15 kW
+  two fixed saildrives                           holds 24 kn of side wind (17 with one failed); power at 4 kn x0.95; drag 106 N; 132 kg; 15 kW
+  one steerable pod 15 kW, middle                holds 31 kn of side wind ( 0 with one failed); power at 4 kn x1.08; drag  80 N;  60 kg; 15 kW
+  two steerable pods 7.5 kW, 1.25 m each side    holds 33 kn of side wind (23 with one failed); power at 4 kn x0.97; drag 120 N;  90 kg; 15 kW
+  one outboard 12 kW on the transom              holds 35 kn of side wind ( 0 with one failed); power at 4 kn x1.18; drag   0 N;  75 kg; 12 kW
+  two outboards 6 kW on the transom              holds 37 kn of side wind (26 with one failed); power at 4 kn x1.01; drag   0 N;  58 kg; 12 kW
+OUTBOARDS ON THE TRANSOM: propeller middle 0.30 m deep [A], top of the blades 0.14 m; 5.9 m behind the middle of the boat, so the stern rising by 1.4 degrees of pitch brings them to the surface
+  pod 1.25 m off the middle, axis 0.45 m deep, heel  5 degrees: windward axis 0.34 m deep, leeward 0.56
+  pod 1.25 m off the middle, axis 0.45 m deep, heel 10 degrees: windward axis 0.23 m deep, leeward 0.66
+  pod 1.25 m off the middle, axis 0.45 m deep, heel 15 degrees: windward axis 0.11 m deep, leeward 0.76
+  pod 1.25 m off the middle, axis 0.45 m deep, heel 20 degrees: windward axis -0.00 m deep, leeward 0.85
+  lowest point of a pod: 0.62 m at the side, 0.89 m in the middle; raised keels 0.94
+  charging under sail with a pod turned round: 4 kW at 13.5 kn [S] becomes about 0.6 kW at 7 kn
+LOOP 29, two steerable pods, tight floor, pumps  9873 kg | centre of gravity 6.41 m from bow, +0.49 m high | +8 mm deeper at the bow, +55 at the stern (against loop 11) | lists -0.7 deg | righting moment 18/30/45/60/90: 68 / 91 / 106 / 99 / 41 kNm, stops at 113 deg
+  added: {'floor made tight: gaskets, 7 hatch frames, catches': 16.0, 'two walls under the floor, one each at the step and the cockpit door': 24.0, 'middle walls: between the keel frames, and under the cockpit': 15.0, 'six small pumps, big pump, hand pump, hoses, alarms': 24.0}
+FLOODING, 9873 kg. Check without damage: water line +0.030 m against the drawing, trim +51.5 mm over the length
+  as it is now: a hole anywhere aft of the bow storage, nothing tight      SINKS
+  only: bow locker and bow storage                                         bow   +0, stern   -0 mm deeper; water 0.02 m high at the step, 0.04 at the cockpit door (floor 0.35); righting moment 10/20/30 deg 43 / 75 / 94 kNm
+  only: owner's cabin                                                      bow +371, stern -153 mm deeper; water 0.21 m high at the step, 0.05 at the cockpit door (floor 0.35); righting moment 10/20/30 deg 40 / 71 / 90 kNm
+  only: under the saloon floor, forward half                               bow +196, stern   +2 mm deeper; water 0.15 m high at the step, 0.10 at the cockpit door (floor 0.35); righting moment 10/20/30 deg 43 / 78 / 99 kNm
+  only: under the saloon floor, aft half                                   bow  +60, stern +160 mm deeper; water 0.12 m high at the step, 0.17 at the cockpit door (floor 0.35); righting moment 10/20/30 deg 44 / 79 / 101 kNm
+  only: under the cockpit, forward half                                    bow  -94, stern +209 mm deeper; water 0.03 m high at the step, 0.15 at the cockpit door (floor 0.35); righting moment 10/20/30 deg 43 / 77 / 98 kNm
+  only: under the cockpit, aft half                                        bow  -43, stern  +64 mm deeper; water 0.01 m high at the step, 0.07 at the cockpit door (floor 0.35); righting moment 10/20/30 deg 43 / 75 / 94 kNm
+  saloon floor tight but not divided                                       bow +299, stern +203 mm deeper; water 0.29 m high at the step, 0.27 at the cockpit door (floor 0.35); righting moment 10/20/30 deg 49 / 87 / 110 kNm
+  both halves under the saloon                                             bow +299, stern +203 mm deeper; water 0.29 m high at the step, 0.27 at the cockpit door (floor 0.35); righting moment 10/20/30 deg 49 / 87 / 110 kNm
+  cabin and forward half together                                          bow +760, stern -181 mm deeper; water 0.45 m high at the step, 0.15 at the cockpit door (floor 0.35); righting moment 10/20/30 deg 45 / 78 / 99 kNm
+  aft half and forward cockpit together                                    bow -136, stern +646 mm deeper; water 0.16 m high at the step, 0.45 at the cockpit door (floor 0.35); righting moment 10/20/30 deg 51 / 89 / 111 kNm
+  all under the cockpit, if not divided                                    bow -344, stern +567 mm deeper; water -0.01 m high at the step, 0.33 at the cockpit door (floor 0.35); righting moment 10/20/30 deg 47 / 82 / 102 kNm
+  undamaged righting moment 10/20/30 deg 43 / 75 / 94 kNm
+LEAKS, m3 an hour
+  worn seal of a keel shaft, 1 mm all round    1.3
+  38 mm hose off its fitting                   6.9
+  50 mm hose off its fitting                   11.9
+  crack in a keel case 300 x 5 mm              8.5
+  100 mm hole                                  47.5
+PUMPS: small 3.8 m3/h rated, 2.3 in service (60% [A]); big 14 rated, 8.4 in service; hand pump about 4 [A]
+  big pump about 350 W [A]: runs 94 hours on 33 kWh
+  bow locker and bow storage               0.2 m3 up to the floor or 0.35 m: a 100 mm hole fills it in 0 minutes, a 38 mm hose in 2
+  owner's cabin                            4.1 m3 up to the floor or 0.35 m: a 100 mm hole fills it in 5 minutes, a 38 mm hose in 36
+  under the saloon floor, forward half     4.5 m3 up to the floor or 0.35 m: a 100 mm hole fills it in 6 minutes, a 38 mm hose in 40
+  under the saloon floor, aft half         5.5 m3 up to the floor or 0.35 m: a 100 mm hole fills it in 7 minutes, a 38 mm hose in 48
+  under the cockpit, forward half          3.6 m3 up to the floor or 0.35 m: a 100 mm hole fills it in 5 minutes, a 38 mm hose in 32
+  under the cockpit, aft half              1.6 m3 up to the floor or 0.35 m: a 100 mm hole fills it in 2 minutes, a 38 mm hose in 14
+SALOON FLOOR pushed up by 0.7 m of water in waves [A]: 18 mm plywood between bearers 0.40 m apart 2.6 MPa (x11), bearers 45 x 70 over 1.1 m 11.5 MPa (x7); a hatch 0.6 x 0.6 m lifts with 2.5 kN: 6 catches, 420 N each

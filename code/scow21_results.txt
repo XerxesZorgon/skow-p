@@ -1,0 +1,29 @@
+boat 9525 kg, righting moment 68 kNm at 18 degrees; mast top 19.0 m = 62.3 ft above water before aerials
+WIND, St Louis in October: average 8.0 kn, calm 7%, from SE to SSW 34%, from W to N 31%
+  mast down                          3.0 kn: battery used 64 kWh | motor off 1% of the hours | days: 20 typical, 15 in the best tenth, 27 in the worst | 12.6 at anchor
+  mast down                          3.5 kn: battery used 87 kWh | motor off 0% of the hours | days: 30 typical, 24 in the best tenth, 38 in the worst | 23.3 at anchor
+  mast down                          4.0 kn: battery used 114 kWh | motor off 0% of the hours | days: 42 typical, 35 in the best tenth, 51 in the worst | 34.5 at anchor
+  mast up                            3.0 kn: battery used 39 kWh | motor off 41% of the hours | days: 11 typical, 6 in the best tenth, 18 in the worst | 4.8 at anchor
+  mast up                            3.5 kn: battery used 54 kWh | motor off 33% of the hours | days: 17 typical, 9 in the best tenth, 26 in the worst | 10.9 at anchor
+  mast up                            4.0 kn: battery used 73 kWh | motor off 30% of the hours | days: 25 typical, 15 in the best tenth, 36 in the worst | 18.9 at anchor
+  mast up, wait for fair wind        3.0 kn: battery used 12 kWh | motor off 68% of the hours | days: 12 typical, 9 in the best tenth, 16 in the worst | 6.2 at anchor
+  mast up, wait for fair wind        3.5 kn: battery used 20 kWh | motor off 58% of the hours | days: 13 typical, 9 in the best tenth, 17 in the worst | 7.5 at anchor
+  mast up, wait for fair wind        4.0 kn: battery used 30 kWh | motor off 63% of the hours | days: 17 typical, 12 in the best tenth, 25 in the worst | 12.6 at anchor
+    same, half the airport's wind    3.5 kn: battery used 21 kWh | motor off 52% of the hours | days: 23 typical, 16 in the best tenth, 33 in the worst | 18.0 at anchor
+    same, Ohio current 2.5 kn        3.5 kn: battery used 20 kWh | motor off 65% of the hours | days: 14 typical, 10 in the best tenth, 18 in the worst | 7.8 at anchor
+  mast down, 3 kWh a day aboard      3.0 kn: battery used 64 kWh | motor off 1% of the hours | days: 13 typical, 10 in the best tenth, 16 in the worst | 5.1 at anchor
+  mast down, 3 kWh a day aboard      3.5 kn: battery used 87 kWh | motor off 0% of the hours | days: 19 typical, 15 in the best tenth, 23 in the worst | 11.7 at anchor
+  mast up, fair wind, 3 kWh a day    3.0 kn: battery used 12 kWh | motor off 68% of the hours | days: 12 typical, 9 in the best tenth, 16 in the worst | 6.2 at anchor
+  mast up, fair wind, 3 kWh a day    3.5 kn: battery used 20 kWh | motor off 58% of the hours | days: 13 typical, 9 in the best tenth, 17 in the worst | 7.4 at anchor
+  mast up, fair wind, 3 kWh a day    4.0 kn: battery used 29 kWh | motor off 63% of the hours | days: 17 typical, 11 in the best tenth, 24 in the worst | 12.1 at anchor
+BY STRETCH, mast up, 3.5 kn, any wind
+  Alton to St Louis            course 180,  20 nm,  3.1 h,  5.3 kWh, motor off 23% of the time
+  St Louis to Kimmswick        course 209,  22 nm,  3.5 h,  5.5 kWh, motor off 31% of the time
+  Kimmswick to Chester         course 139,  47 nm,  7.5 h, 12.3 kWh, motor off 22% of the time
+  Chester to Grand Tower       course 136,  28 nm,  4.5 h,  7.3 kWh, motor off 22% of the time
+  Grand Tower to Cape Girardeau course 181,  25 nm,  3.9 h,  6.6 kWh, motor off 23% of the time
+  Cape Girardeau to Thebes     course 153,   7 nm,  1.1 h,  2.0 kWh, motor off 24% of the time
+  Thebes to Cairo              course 133,  27 nm,  4.3 h,  6.9 kWh, motor off 22% of the time
+  Cairo to Olmsted             course  15,  14 nm,  5.2 h,  2.7 kWh, motor off 54% of the time
+  Olmsted to Metropolis        course  98,  18 nm,  6.6 h,  4.4 kWh, motor off 50% of the time
+  Metropolis to Paducah        course 116,   8 nm,  3.3 h,  2.8 kWh, motor off 42% of the time

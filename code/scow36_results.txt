@@ -1,0 +1,30 @@
+(loop 35 boat: 10313 kg)
+MOST a 406 mm propeller can take from the water, with 80% generator: 5 kn 535 W, 6 kn 925 W, 7 kn 1469 W, 8 kn 2193 W | Searine claims up to 1500 W at 7 kn, which is that limit
+  two drives, folding propeller, plan        5 kn: 364 W, drag 258 N, slows 0.44 kn, then 276 W; 6 kn: 630 W, drag 371 N, slows 0.40 kn, then 512 W; 7 kn: 1000 W, drag 505 N, slows 0.26 kn, then 893 W; 8 kn: 1493 W, drag 659 N, slows 0.22 kn, then 1373 W
+  two drives, folding propeller, low         5 kn: 231 W, drag 164 N, slows 0.30 kn, then 192 W; 6 kn: 400 W, drag 236 N, slows 0.24 kn, then 354 W; 7 kn: 635 W, drag 321 N, slows 0.14 kn, then 598 W; 8 kn: 948 W, drag 419 N, slows 0.14 kn, then 899 W
+  two drives, variable pitch, ServoProp 15   5 kn: 579 W, drag 409 N, slows 0.66 kn, then 378 W; 6 kn: 1000 W, drag 589 N, slows 0.62 kn, then 721 W; 7 kn: 1588 W, drag 802 N, slows 0.46 kn, then 1295 W; 8 kn: 2370 W, drag 1047 N, slows 0.36 kn, then 2065 W
+  kWh from two folding propellers: 6 h at 6 kn 3.8, 6 h at 7 kn 6.0, 24 h at 6 kn 15.1, 24 h at 7 kn 24.0 | sun 6.1 a day, house 4.5
+PULL ON THE ANCHOR: straight into the wind, and swinging (x2, side of the boat shown [A]); table for 40 ft boats [S, ABYC as printed by West Marine and Mantus]
+  20 kn: 1.1 / 2.2 kN; table 2.4 kN
+  25 kn: 1.7 / 3.4 kN; table 3.7 kN
+  30 kn: 2.4 / 4.8 kN; table 5.3 kN
+  35 kn: 3.3 / 6.6 kN; table 7.3 kN
+  42 kn: 4.7 / 9.5 kN; table 10.5 kN
+  50 kn: 6.7 / 13.5 kN; table 14.8 kN
+  steel scoop anchor 20 kg, soft mud               holds 2.0 to 3.1 kN: up to 19 to 24 kn of wind while swinging
+  steel scoop anchor 33 kg, soft mud, scaled       holds 2.7 to 4.4 kN: up to 23 to 29 kn of wind while swinging
+  Fortress FX-37, 10 kg, soft mud, flukes at 45    holds 8.3 to 8.3 kN: up to 39 to 39 kn of wind while swinging
+  Fortress FX-37, flukes at 32                     holds 4.4 to 4.4 kN: up to 29 to 29 kn of wind while swinging
+CHAIN AND ROPE at 42 kn, 10.5 kN
+  1/4 in G43: working limit 11.6 kN (x1.1), breaks at 34.5 (x3.3), 1.12 kg a metre, 30 m = 33 kg
+  5/16 in G43: working limit 17.3 kN (x1.7), breaks at 51.6 (x4.9), 1.64 kg a metre, 30 m = 49 kg
+  nylon rope 14 mm: breaks at 37 kN [A], 31 with splice, x3.0
+  water 5 m deep, 33 m out (5 times): at 35 kn swinging the rode pulls the anchor up at 10 degrees
+  water 5 m deep, 46 m out (7 times): at 35 kn swinging the rode pulls the anchor up at 6 degrees
+  boat drifting back at 0.5 m/s [A], 25 kn of wind, chain only, tight                      jerk 25.9 kN
+  boat drifting back at 0.5 m/s [A], 25 kn of wind, bridle, two 14 mm nylon legs of 8 m    jerk 6.7 kN
+  boat drifting back at 0.5 m/s [A], 25 kn of wind, 40 m of 14 mm nylon rode               jerk 2.6 kN
+STRONG POINTS at 10.5 kN: oak post 90 x 90 mm, pulled 0.10 m above the deck: 9 MPa (x5.8); each bridle cleat alone, four M10 through 9 mm deck and 18 mm pad: 10 MPa on the plywood (x3.1 of 30 [A])
+WINCH: lifting anchor and 10 m of chain 0.42 kN; pulling the boat up against 25 kn 2.1 kN; it can do 3.1 (loop 27)
+ANCHOR GEAR:  {'scoop anchor 33 kg': 33, 'FX-37 and 6 m of chain': 20, 'chain 30 m': 49, 'two nylon ropes 14 mm, 60 m': 16, 'post, cleats, pads, roller, bridle': 16, 'winch': 37} = 171 kg against 92 in the list
+LOOP 36                            10469 kg | centre of gravity 6.40 m from bow, +0.49 m high | +30 mm deeper at the bow, +71 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 71 / 96 / 112 / 104 / 44 kNm, stops at 114 deg

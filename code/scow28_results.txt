@@ -1,0 +1,57 @@
+BLADE AREA UNDER WATER, leeward + windward, m2, by heel
+   0 degrees: old 0.51 + 0.51, new 0.55 + 0.55
+   5 degrees: old 0.51 + 0.47, new 0.55 + 0.50
+  10 degrees: old 0.51 + 0.40, new 0.55 + 0.43
+  18 degrees: old 0.51 + 0.30, new 0.55 + 0.31
+  25 degrees: old 0.51 + 0.20, new 0.55 + 0.19
+HOLDING A COURSE: the drive of the sails acts far out to leeward when heeled
+  15 kn of wind, close to the wind     turning moment  3.2 kNm: old rudders 0.51 + 0.38 m2 under water, lift coefficient needed 0.12; new 0.55 + 0.40 m2, 0.11
+  18 kn, close to the wind             turning moment  4.9 kNm: old rudders 0.51 + 0.32 m2 under water, lift coefficient needed 0.18; new 0.55 + 0.34 m2, 0.17
+  fast reach                           turning moment 11.1 kNm: old rudders 0.51 + 0.27 m2 under water, lift coefficient needed 0.28; new 0.55 + 0.28 m2, 0.26
+  gust, 30 degrees of heel             turning moment 19.4 kNm: old rudders 0.51 + 0.13 m2 under water, lift coefficient needed 0.58; new 0.55 + 0.10 m2, 0.55
+  gust, 35 degrees, about to round up  turning moment 24.2 kNm: old rudders 0.51 + 0.05 m2 under water, lift coefficient needed 0.88; new 0.55 + 0.01 m2, 0.85
+  a clean blade stalls at about 1.0 to 1.1; near the surface it draws air earlier, so stay under about 0.7 [A]
+ONE RUDDER, fully under water: 0.55 m2, middle 1.17 m below the lower bearing; bearings 0.93 m apart
+   7 kn, hard over (lift coefficient 1.1 [A]): 4.0 kN; 4.7 kNm in the stock at the lower bearing, 2.3 in the blade at the kick-up bolt; bearings 9.1 and 5.1 kN; turning the rudder takes 0.24 kNm
+  10 kn, hard over (lift coefficient 1.1 [A]): 8.3 kN; 9.7 kNm in the stock at the lower bearing, 4.7 in the blade at the kick-up bolt; bearings 18.6 and 10.4 kN; turning the rudder takes 0.50 kNm
+  14 kn, hard over (lift coefficient 1.1 [A]): 16.2 kN; 18.9 kNm in the stock at the lower bearing, 9.3 in the blade at the kick-up bolt; bearings 36.5 and 20.4 kN; turning the rudder takes 0.97 kNm
+STOCK at 14 kn
+  duplex steel, solid 60 mm              893 MPa, x0.5 before it bends for good; 24 kg each
+  duplex steel, solid 80 mm (loop 26)    377 MPa, x1.2 before it bends for good; 43 kg each
+  duplex steel, solid 90 mm              265 MPa, x1.7 before it bends for good; 55 kg each
+  aluminium 6082 tube 120 x 15 mm        163 MPa, x1.5 before it bends for good; 15 kg each
+  aluminium 6082 tube 130 x 18 mm        121 MPa, x2.1 before it bends for good; 19 kg each
+  blade, glass and epoxy straps 3 mm thick, 240 mm wide each side of a foam and wood core: 218 MPa of about 450 [A], x2.1
+  blade, glass and epoxy straps 4 mm thick, 240 mm wide each side of a foam and wood core: 166 MPa of about 450 [A], x2.7
+  blade, glass and epoxy straps 5 mm thick, 240 mm wide each side of a foam and wood core: 135 MPa of about 450 [A], x3.3
+  head, two aluminium cheeks 15 x 400 mm joined into a box: 34 MPa, x4.4 with the weld loss of 40%
+BEARINGS: lower 37 kN on 120 x 120 mm: 2.5 MPa; hull there 18 mm + 18 mm pad, on a ring frame at 11.50 m: plywood pressed with 6.3 MPa of about 20 [A]; upper 20 kN into 12 + 24 mm of deck: 4.0 MPa
+KICK-UP: water at 14 kn, rudder at an angle, pushes the blade back with 0.64 kNm; an aluminium pin 10 mm at 150 mm from the bolt lets go at 3.1 kNm = 2.4 kN at the tip; the stock then sees 4.5 kNm of its 39
+  blade swung back  0 degrees: 1.36 m deep; steering effort at 4 kn 0.03 kNm
+  blade swung back 35 degrees: 1.13 m deep; steering effort at 4 kn 0.33 kNm
+  blade swung back 55 degrees: 0.82 m deep; steering effort at 4 kn 0.45 kNm
+  blade swung back 70 degrees: 0.53 m deep; steering effort at 4 kn 0.52 kNm
+  keels raised need 0.94 m
+WHEELS AND LINKS: arm 0.25 m on each stock, one bar across the stern moves 287 mm; chain wheel of 9 teeth, 5/8 inch: 2.0 turns of the wheel from side to side
+  7 kn, normal steering    bar 0.24 kN; hand on a cockpit wheel 22 N; inside wheel through oil: 2 bar, 10 N
+  9 kn, gust               bar 0.96 kN; hand on a cockpit wheel 88 N; inside wheel through oil: 10 bar, 40 N
+  14 kn, hard over         bar 4.66 kN; hand on a cockpit wheel 428 N; inside wheel through oil: 47 bar, 195 N
+  cylinder 40/18 mm, stroke 287 mm: 287 cc, inside wheel 7.2 turns with a pump of 40 cc a turn
+  autopilot pump: side to side in 12 s against 4.7 kN: 186 W at worst; 10 W against a normal load
+SLOW SPEED: both rudders 1.11 m2, 1.7 m off the middle, so the propeller's stream misses them
+  wind trying to turn the boat: 10 kn 0.4 kNm, 15 kn 0.9 kNm, 20 kn 1.6 kNm, 25 kn 2.5 kNm
+  0.5 kn: rudders turn with 0.17 kNm, enough against 7 kn of side wind
+  1.0 kn: rudders turn with 0.70 kNm, enough against 13 kn of side wind
+  1.5 kn: rudders turn with 1.57 kNm, enough against 20 kn of side wind
+  2.0 kn: rudders turn with 2.78 kNm, enough against 27 kn of side wind
+  3.0 kn: rudders turn with 6.26 kNm, enough against 40 kn of side wind
+  4.0 kn: rudders turn with 11.13 kNm, enough against 53 kn of side wind
+  standing still, steerable drive, half thrust 0.95 kN at 60 degrees: 2.8 kNm, enough against 27 kn
+  standing still, bow thruster 0.6 kN, 2.5 m from the bow: 2.3 kNm, enough against 24 kn
+  standing still, two drives 1.25 m off the middle, one ahead and one astern, 0.9 kN each: 2.2 kNm, enough against 24 kn
+  3 kn, thrust 288 N: best possible propeller 460 mm 78%, 300 mm 65%, 212 mm 53%: power x1.21 and x1.48; two of 380 mm sharing the work 82%, x0.95
+  4 kn, thrust 564 N: best possible propeller 460 mm 77%, 300 mm 63%, 212 mm 51%: power x1.22 and x1.50; two of 380 mm sharing the work 81%, x0.95
+  5 kn, thrust 1005 N: best possible propeller 460 mm 75%, 300 mm 61%, 212 mm 49%: power x1.23 and x1.52; two of 380 mm sharing the work 79%, x0.94
+WEIGHT: {'two blades': 28.0, 'two heads with bolts and fuses': 34.0, 'two stocks': 38.0, 'bearings, four': 20.0, 'ring frame, pads, bearing seats': 26.0, 'arms and bar across the stern': 11.0, 'two cockpit wheels, pedestals, chain, wires': 34.0, 'cylinder, autopilot pump, hoses, oil': 17.0, 'inside wheel pump': 5.0, 'lifting lines, emergency tiller': 6.0} together 219 kg; the list had 165
+LOOP 27 again                       9743 kg | centre of gravity 6.34 m from bow, +0.49 m high | +21 mm deeper at the bow, +34 at the stern (against loop 11) | lists -0.7 deg | righting moment 18/30/45/60/90: 67 / 90 / 105 / 98 / 41 kNm, stops at 113 deg
+LOOP 28                             9801 kg | centre of gravity 6.37 m from bow, +0.49 m high | +16 mm deeper at the bow, +43 at the stern (against loop 11) | lists -0.7 deg | righting moment 18/30/45/60/90: 67 / 91 / 105 / 98 / 41 kNm, stops at 113 deg

@@ -1,0 +1,153 @@
+BEFORE LOOP 45
+  20 kPa of water under the bottom: moves 24.1 mm
+    bottom frame 5.39                  x1.3   web shear 4.7 MPa at 1.24 m from the middle (14.7 kNm, 34.0 kN)  <-- under 2
+    floor frame 6.03, near the case    x5.1   web shear 1.2 MPa at 1.47 m from the middle (3.7 kNm, 16.3 kN)
+    strap over the slot, frame 6.03    x37.5  steel pull 12.3 MPa at 1.24 m from the middle (4.9 kNm, 0.6 kN)
+    floor frame 6.03, further off      x10.2  plywood 2.0 MPa at 0.55 m from the middle (10.2 kNm, 4.9 kN)
+    keel shaft                         x38.7  bending 11.9 MPa at -1.24 m from the middle (1.0 kNm, 7.9 kN)
+    floor frame 6.67, near the case    x5.3   web shear 1.1 MPa at 0.93 m from the middle (11.3 kNm, 19.1 kN)
+    strap over the slot, frame 6.67    x45.7  steel pull 10.1 MPa at -1.24 m from the middle (4.0 kNm, 0.7 kN)
+    floor frame 6.67, further off      x6.6   plywood 3.0 MPa at 0.55 m from the middle (15.6 kNm, 10.8 kN)
+    bottom frame 7.73                  x2.7   web shear 2.2 MPa at 0.93 m from the middle (4.4 kNm, 11.7 kN)
+    wall at 8.29                       x2.4   web shear 2.5 MPa at -0.93 m from the middle (3.7 kNm, 9.7 kN)
+    bottom frame 9.41                  x1.1   plywood 18.2 MPa at 0.93 m from the middle (25.6 kNm, 15.2 kN)  <-- under 2
+    stringers                          x0.8   timber edge 56.5 MPa at 1.11 m from the middle (6.1 kNm, 19.6 kN)  <-- under 2
+    keel case wall, 5.88 to 6.03 m     x2.9   web shear 2.1 MPa at 1.11 m from the middle (9.7 kNm, 23.0 kN)
+    keel case wall, 6.03 to 6.35 m     x4.0   web shear 1.5 MPa at 1.11 m from the middle (15.0 kNm, 16.6 kN)
+    keel case wall, 6.35 to 6.67 m     x2.8   web shear 2.1 MPa at 1.11 m from the middle (22.5 kNm, 23.7 kN)
+    keel case wall, 6.67 to 7.20 m     x2.3   plywood 8.9 MPa at 1.11 m from the middle (24.6 kNm, 4.0 kN)
+    keel case wall, 7.20 to 7.73 m     x2.1   plywood 9.6 MPa at 1.11 m from the middle (26.2 kNm, 3.0 kN)
+    keel case wall, 7.73 to 8.29 m     x2.0   plywood 10.0 MPa at 1.11 m from the middle (26.2 kNm, 9.7 kN)  <-- under 2
+    keel case wall, 8.29 to 8.65 m     x1.4   web shear 4.2 MPa at 1.11 m from the middle (20.8 kNm, 20.2 kN)  <-- under 2
+    keel case wall, 8.65 to 9.00 m     x1.3   web shear 4.5 MPa at 1.11 m from the middle (13.4 kNm, 20.8 kN)  <-- under 2
+  keel tip stuck: moves 7.9 mm
+    bottom frame 5.39                  x3.0   web shear 2.0 MPa at -1.24 m from the middle (5.5 kNm, 14.5 kN)
+    floor frame 6.03, near the case    x2.9   plywood 6.8 MPa at 0.93 m from the middle (37.1 kNm, 13.3 kN)
+    strap over the slot, frame 6.03    x49.2  steel pull 9.3 MPa at 1.24 m from the middle (3.7 kNm, 0.4 kN)
+    floor frame 6.03, further off      x3.2   plywood 6.2 MPa at 0.55 m from the middle (32.3 kNm, 15.6 kN)
+    keel shaft                         x54.6  bending 8.4 MPa at 1.24 m from the middle (0.7 kNm, 5.6 kN)
+    floor frame 6.67, near the case    x2.8   plywood 7.2 MPa at 0.93 m from the middle (39.1 kNm, 17.2 kN)
+    strap over the slot, frame 6.67    x83.3  steel pull 5.5 MPa at 1.24 m from the middle (2.2 kNm, 0.5 kN)
+    floor frame 6.67, further off      x3.1   plywood 6.4 MPa at 0.55 m from the middle (32.9 kNm, 16.5 kN)
+    bottom frame 7.73                  x68.2  web shear 0.1 MPa at -0.93 m from the middle (0.2 kNm, 0.5 kN)
+    wall at 8.29                       x59.0  web shear 0.1 MPa at -0.93 m from the middle (0.1 kNm, 0.4 kN)
+    bottom frame 9.41                  x13.2  web shear 0.5 MPa at -1.24 m from the middle (1.6 kNm, 3.4 kN)
+    stringers                          x1.4   timber edge 33.6 MPa at -1.11 m from the middle (4.1 kNm, 11.9 kN)  <-- under 2
+    keel case wall, 5.88 to 6.03 m     x3.7   web shear 1.6 MPa at 1.11 m from the middle (6.9 kNm, 18.1 kN)
+    keel case wall, 6.03 to 6.35 m     x8.7   plywood 2.3 MPa at -1.11 m from the middle (8.7 kNm, 5.7 kN)
+    keel case wall, 6.35 to 6.67 m     x6.0   web shear 1.0 MPa at -1.11 m from the middle (12.3 kNm, 11.1 kN)
+    keel case wall, 6.67 to 7.20 m     x4.5   plywood 4.4 MPa at -1.11 m from the middle (12.3 kNm, 5.3 kN)
+    keel case wall, 7.20 to 7.73 m     x5.8   plywood 3.5 MPa at -1.11 m from the middle (9.5 kNm, 5.0 kN)
+    keel case wall, 7.73 to 8.29 m     x6.0   web shear 1.0 MPa at -1.11 m from the middle (6.9 kNm, 5.1 kN)
+    keel case wall, 8.29 to 8.65 m     x6.4   web shear 0.9 MPa at -1.11 m from the middle (4.0 kNm, 4.5 kN)
+    keel case wall, 8.65 to 9.00 m     x6.3   web shear 1.0 MPa at -1.11 m from the middle (2.4 kNm, 4.4 kN)
+LOOP 45 SIZES
+  20 kPa of water under the bottom: moves 24.9 mm
+    bottom frame 5.39                  x1.3   web shear 4.7 MPa at 1.24 m from the middle (14.8 kNm, 34.0 kN)  <-- under 2
+    floor frame 6.03, near the case    x5.0   web shear 1.2 MPa at 1.47 m from the middle (3.8 kNm, 16.7 kN)
+    strap over the slot, frame 6.03    x24.6  steel pull 18.7 MPa at 1.24 m from the middle (4.9 kNm, 0.6 kN)
+    floor frame 6.03, further off      x8.4   plywood 2.4 MPa at 0.55 m from the middle (10.4 kNm, 5.0 kN)
+    keel shaft                         x38.2  bending 12.0 MPa at -1.24 m from the middle (1.0 kNm, 8.0 kN)
+    floor frame 6.67, near the case    x5.3   web shear 1.1 MPa at 0.93 m from the middle (11.2 kNm, 19.1 kN)
+    strap over the slot, frame 6.67    x31.1  steel pull 14.8 MPa at -1.24 m from the middle (3.9 kNm, 0.7 kN)
+    floor frame 6.67, further off      x5.3   web shear 1.1 MPa at 0.55 m from the middle (15.5 kNm, 10.7 kN)
+    bottom frame 7.73                  x2.8   web shear 2.1 MPa at -0.93 m from the middle (4.3 kNm, 11.4 kN)
+    wall at 8.29                       x2.4   web shear 2.5 MPa at -0.93 m from the middle (3.7 kNm, 9.6 kN)
+    bottom frame 9.41                  x1.1   plywood 18.3 MPa at -0.93 m from the middle (25.8 kNm, 15.5 kN)  <-- under 2
+    stringers                          x0.8   timber edge 56.0 MPa at -1.11 m from the middle (6.1 kNm, 19.4 kN)  <-- under 2
+    keel case wall, 5.88 to 6.03 m     x2.9   web shear 2.1 MPa at 1.11 m from the middle (9.6 kNm, 22.9 kN)
+    keel case wall, 6.03 to 6.35 m     x4.1   web shear 1.5 MPa at 1.11 m from the middle (14.8 kNm, 16.3 kN)
+    keel case wall, 6.35 to 6.67 m     x2.8   web shear 2.1 MPa at 1.11 m from the middle (22.3 kNm, 23.6 kN)
+    keel case wall, 6.67 to 7.20 m     x2.2   plywood 9.3 MPa at -1.11 m from the middle (24.3 kNm, 3.9 kN)
+    keel case wall, 7.20 to 7.73 m     x2.0   plywood 10.0 MPa at -1.11 m from the middle (25.8 kNm, 2.8 kN)  <-- under 2
+    keel case wall, 7.73 to 8.29 m     x1.9   plywood 10.4 MPa at -1.11 m from the middle (25.8 kNm, 9.5 kN)  <-- under 2
+    keel case wall, 8.29 to 8.65 m     x1.2   web shear 4.9 MPa at -1.11 m from the middle (20.6 kNm, 19.9 kN)  <-- under 2
+    keel case wall, 8.65 to 9.00 m     x1.1   web shear 5.3 MPa at -1.11 m from the middle (13.3 kNm, 20.5 kN)  <-- under 2
+  keel tip stuck: moves 8.0 mm
+    bottom frame 5.39                  x3.0   web shear 2.0 MPa at -1.24 m from the middle (5.5 kNm, 14.4 kN)
+    floor frame 6.03, near the case    x2.9   plywood 6.8 MPa at 0.93 m from the middle (37.0 kNm, 13.5 kN)
+    strap over the slot, frame 6.03    x31.9  steel pull 14.4 MPa at 1.24 m from the middle (3.8 kNm, 0.4 kN)
+    floor frame 6.03, further off      x2.7   plywood 7.4 MPa at 0.55 m from the middle (32.1 kNm, 15.5 kN)
+    keel shaft                         x53.1  bending 8.7 MPa at 1.24 m from the middle (0.7 kNm, 5.8 kN)
+    floor frame 6.67, near the case    x2.8   plywood 7.2 MPa at 0.93 m from the middle (39.1 kNm, 17.1 kN)
+    strap over the slot, frame 6.67    x54.9  steel pull 8.4 MPa at 1.24 m from the middle (2.2 kNm, 0.5 kN)
+    floor frame 6.67, further off      x2.6   plywood 7.6 MPa at 0.55 m from the middle (32.9 kNm, 16.5 kN)
+    bottom frame 7.73                  x66.9  web shear 0.1 MPa at -0.93 m from the middle (0.2 kNm, 0.5 kN)
+    wall at 8.29                       x63.5  web shear 0.1 MPa at -0.93 m from the middle (0.1 kNm, 0.4 kN)
+    bottom frame 9.41                  x13.3  web shear 0.4 MPa at -1.24 m from the middle (1.6 kNm, 3.4 kN)
+    stringers                          x1.4   timber edge 32.9 MPa at -1.11 m from the middle (4.1 kNm, 11.7 kN)  <-- under 2
+    keel case wall, 5.88 to 6.03 m     x3.7   web shear 1.6 MPa at 1.11 m from the middle (6.8 kNm, 18.1 kN)
+    keel case wall, 6.03 to 6.35 m     x8.9   plywood 2.3 MPa at -1.11 m from the middle (8.5 kNm, 5.6 kN)
+    keel case wall, 6.35 to 6.67 m     x6.0   web shear 1.0 MPa at -1.11 m from the middle (12.1 kNm, 11.1 kN)
+    keel case wall, 6.67 to 7.20 m     x4.3   plywood 4.6 MPa at -1.11 m from the middle (12.1 kNm, 5.2 kN)
+    keel case wall, 7.20 to 7.73 m     x5.1   web shear 1.2 MPa at 1.11 m from the middle (9.0 kNm, 5.2 kN)
+    keel case wall, 7.73 to 8.29 m     x5.0   web shear 1.2 MPa at -1.11 m from the middle (6.8 kNm, 5.0 kN)
+    keel case wall, 8.29 to 8.65 m     x5.4   web shear 1.1 MPa at -1.11 m from the middle (4.0 kNm, 4.5 kN)
+    keel case wall, 8.65 to 9.00 m     x5.3   web shear 1.1 MPa at -1.11 m from the middle (2.4 kNm, 4.3 kN)
+LOOP 46 SIZES
+  20 kPa of water under the bottom: moves 16.3 mm
+    bottom frame 5.39                  x2.3   web shear 2.6 MPa at 1.24 m from the middle (14.2 kNm, 32.0 kN)
+    floor frame 6.03, near the case    x7.7   web shear 0.8 MPa at -0.93 m from the middle (8.2 kNm, 13.0 kN)
+    strap over the slot, frame 6.03    x41.2  steel pull 11.2 MPa at 1.24 m from the middle (2.9 kNm, 0.3 kN)
+    floor frame 6.03, further off      x6.8   web shear 0.9 MPa at 0.55 m from the middle (11.5 kNm, 8.2 kN)
+    keel shaft                         x64.7  bending 7.1 MPa at 1.24 m from the middle (0.6 kNm, 4.8 kN)
+    floor frame 6.67, near the case    x6.4   web shear 0.9 MPa at -0.93 m from the middle (8.5 kNm, 15.6 kN)
+    strap over the slot, frame 6.67    x46.4  steel pull 9.9 MPa at 1.24 m from the middle (2.6 kNm, 0.5 kN)
+    floor frame 6.67, further off      x6.2   web shear 1.0 MPa at -0.55 m from the middle (12.1 kNm, 9.0 kN)
+    bottom frame 7.73                  x3.1   web shear 1.9 MPa at 0.93 m from the middle (3.8 kNm, 10.3 kN)
+    wall at 8.29                       x2.0   web shear 3.0 MPa at -0.93 m from the middle (4.2 kNm, 11.4 kN)
+    bottom frame 9.41                  x2.0   plywood 9.9 MPa at -0.93 m from the middle (26.5 kNm, 15.8 kN)
+    stringers                          x4.9   timber edge 9.6 MPa at 1.36 m from the middle (1.0 kNm, 2.7 kN)
+    keel case wall, 5.88 to 6.03 m     x2.3   web shear 2.6 MPa at -1.11 m from the middle (18.4 kNm, 29.0 kN)
+    keel case wall, 6.03 to 6.35 m     x3.3   plywood 6.1 MPa at 1.11 m from the middle (23.3 kNm, 15.4 kN)
+    keel case wall, 6.35 to 6.67 m     x2.6   plywood 7.8 MPa at 1.11 m from the middle (29.5 kNm, 19.3 kN)
+    keel case wall, 6.67 to 7.20 m     x2.7   plywood 7.3 MPa at 1.11 m from the middle (30.9 kNm, 2.7 kN)
+    keel case wall, 7.20 to 7.73 m     x2.6   plywood 7.6 MPa at 1.11 m from the middle (31.7 kNm, 1.5 kN)
+    keel case wall, 7.73 to 8.29 m     x2.5   plywood 7.9 MPa at 1.11 m from the middle (31.7 kNm, 10.0 kN)
+    keel case wall, 8.29 to 8.65 m     x2.4   plywood 8.4 MPa at 1.11 m from the middle (26.1 kNm, 22.4 kN)
+    keel case wall, 8.65 to 9.00 m     x2.2   web shear 2.7 MPa at 1.11 m from the middle (18.0 kNm, 23.3 kN)
+    web from the case to the frame, 5.63 x2.3   web shear 2.6 MPa at 1.11 m from the middle (14.0 kNm, 27.0 kN)
+    web from the case to the frame, 9.21 x2.1   web shear 2.9 MPa at -1.11 m from the middle (9.8 kNm, 24.0 kN)
+  keel tip stuck: moves 5.7 mm
+    bottom frame 5.39                  x5.0   web shear 1.2 MPa at 0.55 m from the middle (3.2 kNm, 5.4 kN)
+    floor frame 6.03, near the case    x2.8   plywood 7.1 MPa at 0.93 m from the middle (38.8 kNm, 17.2 kN)
+    strap over the slot, frame 6.03    x51.7  steel pull 8.9 MPa at 1.24 m from the middle (2.3 kNm, 0.3 kN)
+    floor frame 6.03, further off      x2.7   plywood 7.5 MPa at 0.55 m from the middle (32.5 kNm, 16.6 kN)
+    keel shaft                         x75.2  bending 6.1 MPa at 1.24 m from the middle (0.5 kNm, 4.1 kN)
+    floor frame 6.67, near the case    x2.8   plywood 7.2 MPa at 0.93 m from the middle (39.6 kNm, 16.7 kN)
+    strap over the slot, frame 6.67    x67.1  steel pull 6.9 MPa at 1.24 m from the middle (1.8 kNm, 0.4 kN)
+    floor frame 6.67, further off      x2.6   plywood 7.7 MPa at 0.55 m from the middle (33.5 kNm, 17.2 kN)
+    bottom frame 7.73                  x81.6  web shear 0.1 MPa at -0.93 m from the middle (0.2 kNm, 0.4 kN)
+    wall at 8.29                       x100.1 web shear 0.1 MPa at 1.47 m from the middle (0.0 kNm, 0.2 kN)
+    bottom frame 9.41                  x19.8  web shear 0.3 MPa at -1.24 m from the middle (2.1 kNm, 4.5 kN)
+    stringers                          x5.3   web shear 1.3 MPa at 1.36 m from the middle (1.0 kNm, 3.8 kN)
+    keel case wall, 5.88 to 6.03 m     x3.0   web shear 2.0 MPa at 1.11 m from the middle (12.2 kNm, 22.0 kN)
+    keel case wall, 6.03 to 6.35 m     x5.4   plywood 3.7 MPa at -1.11 m from the middle (14.0 kNm, 5.7 kN)
+    keel case wall, 6.35 to 6.67 m     x4.5   plywood 4.5 MPa at -1.11 m from the middle (17.0 kNm, 9.4 kN)
+    keel case wall, 6.67 to 7.20 m     x3.9   web shear 1.6 MPa at 1.11 m from the middle (16.8 kNm, 6.9 kN)
+    keel case wall, 7.20 to 7.73 m     x4.0   web shear 1.5 MPa at 1.11 m from the middle (13.1 kNm, 6.7 kN)
+    keel case wall, 7.73 to 8.29 m     x3.9   web shear 1.5 MPa at -1.11 m from the middle (10.2 kNm, 6.5 kN)
+    keel case wall, 8.29 to 8.65 m     x8.4   web shear 0.7 MPa at -1.11 m from the middle (6.6 kNm, 6.4 kN)
+    keel case wall, 8.65 to 9.00 m     x8.1   web shear 0.7 MPa at -1.11 m from the middle (4.3 kNm, 6.3 kN)
+    web from the case to the frame, 5.63 x3.4   web shear 1.8 MPa at 1.11 m from the middle (8.8 kNm, 18.4 kN)
+    web from the case to the frame, 9.21 x8.6   web shear 0.7 MPa at -1.11 m from the middle (2.1 kNm, 5.8 kN)
+  by hand: bottom between the two cases 2.22 m wide, half to each inner wall 17.9 kN/m; 2.74 m from the frame at 6.67 m to the one at 9.41 m, half to each end 24 kN
+  keel heads: the pads sweep the ring beyond 0.25 m from the shaft; only three 90 mm holes fit inside it: 4.8 kg saved, not the 13.7 of loop 45
+ADDED, kg before growth:
+  case walls, dry skin back to 6 mm                                             0.0
+  12 mm layer on the inner case walls, behind 8.29 m                            6.4
+  45 x 70 mm timber along the foot of the inner walls                           5.0
+  webs from the cases to the frames at 5.39 and 9.41 m                         16.1
+  frame at 5.39 m, extra plywood near the cases                                 7.0
+  frame at 9.41 m, extra plywood near the cases                                10.8
+  frame at 9.41 m, extra plywood in the middle and larger edge                 18.4
+  keel heads: three 90 mm holes a plate, clear of the pads, not 20% of the plate   8.9
+  together 72.6
+no foam-core skins thinner than 4 + 6 mm; the 20 kPa is assumed (loop 32)
+WEIGHT
+LOOP 45                            10365 kg | centre of gravity 6.40 m from bow, +0.49 m high | +28 mm deeper at the bow, +67 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 70 / 95 / 111 / 103 / 43 kNm, stops at 114 deg
+LOOP 44                            10457 kg | centre of gravity 6.39 m from bow, +0.48 m high | +33 mm deeper at the bow, +67 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 71 / 96 / 112 / 104 / 44 kNm, stops at 114 deg
+LOOP 46                            10443 kg | centre of gravity 6.41 m from bow, +0.48 m high | +27 mm deeper at the bow, +72 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 71 / 96 / 112 / 104 / 44 kNm, stops at 114 deg
+LOOP 46, stores moved forward      10443 kg | centre of gravity 6.36 m from bow, +0.48 m high | +40 mm deeper at the bow, +60 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 71 / 96 / 112 / 104 / 44 kNm, stops at 114 deg
+  systems -33.0, keel gear -61.7, cables +5.9, panel +3.1 kg before growth
+  groups with growth: {'hull': 1789, 'deck': 884, 'cabin': 1254, 'keel gear': 996, 'rudders': 250, 'rig': 651, 'deck gear': 234, 'furniture': 301, 'systems': 1321, 'loads': 762}

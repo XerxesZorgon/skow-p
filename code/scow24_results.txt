@@ -1,0 +1,38 @@
+CHECK against the exact square plate: stress 1.025, sag 1.050 (1 = same)
+  and a plate twice as long as wide: stress 1.019, sag 1.037
+  the same plate turned so that its edges are stepped: stress 1.019, sag 1.041
+PANES. Strength of acrylic 70 MPa cold, 40 at 70 C; x = strength over stress
+  side, front                x2 1.08 m2, longest 1.76 m, 15 mm: 14.7 MPa under 10 kPa, sag 29.7 mm | hot x2.7 | 20 kPa x2.4 | person or foot 11.8 MPa (x5.9) | ends move +-1.7 mm | edges drawn in by bowing at the worst load 6.2 mm of a 30 mm bite (12 mm pane: 24 of 24)
+  side, middle               x2 0.99 m2, longest 1.28 m, 15 mm: 14.6 MPa under 10 kPa, sag 30.9 mm | hot x2.7 | 20 kPa x2.4 | person or foot 12.1 MPa (x5.8) | ends move +-1.2 mm | edges drawn in by bowing at the worst load 6.5 mm of a 30 mm bite (12 mm pane: 25 of 24)
+  side, rear, one sliding leaf x4 0.53 m2, longest 0.80 m, 12 mm: 11.9 MPa under 10 kPa, sag 21.6 mm | hot x3.3 | 20 kPa x2.9 | person or foot 16.4 MPa (x4.3) | ends move +-0.8 mm | edges drawn in by bowing at the worst load 3.7 mm of a 24 mm bite
+  windscreen, opens          x2 0.64 m2, longest 0.92 m, 12 mm: 14.9 MPa under 10 kPa, sag 30.6 mm | hot x2.7 | 20 kPa x2.4 | person or foot 17.1 MPa (x4.1) | ends move +-0.9 mm | edges drawn in by bowing at the worst load 7.1 mm of a 24 mm bite
+  corner                     x2 0.66 m2, longest 0.99 m, 12 mm: 15.0 MPa under 10 kPa, sag 32.9 mm | hot x2.7 | 20 kPa x2.3 | person or foot 17.1 MPa (x4.1) | ends move +-1.0 mm | edges drawn in by bowing at the worst load 6.6 mm of a 24 mm bite
+  aft wall                   x2 0.44 m2, longest 0.67 m, 12 mm:  9.4 MPa under 10 kPa, sag 15.4 mm | hot x4.3 | 20 kPa x3.7 | person or foot 15.6 MPa (x4.5) | ends move +-0.6 mm | edges drawn in by bowing at the worst load 1.9 mm of a 24 mm bite
+  roof 1                     x1 0.39 m2, longest 0.65 m, 15 mm:  5.5 MPa under 10 kPa, sag  6.1 mm | hot x7.3 | 20 kPa x6.4 | person or foot 19.0 MPa (x3.7) | ends move +-0.6 mm | edges drawn in by bowing at the worst load 0.3 mm of a 30 mm bite
+  roof 2                     x1 0.35 m2, longest 0.60 m, 15 mm:  4.8 MPa under 10 kPa, sag  5.0 mm | hot x8.3 | 20 kPa x7.3 | person or foot 18.9 MPa (x3.7) | ends move +-0.6 mm | edges drawn in by bowing at the worst load 0.2 mm of a 30 mm bite
+  roof 3                     x1 0.35 m2, longest 0.60 m, 15 mm:  4.8 MPa under 10 kPa, sag  5.0 mm | hot x8.3 | 20 kPa x7.3 | person or foot 18.9 MPa (x3.7) | ends move +-0.6 mm | edges drawn in by bowing at the worst load 0.2 mm of a 30 mm bite
+  roof 4                     x1 0.35 m2, longest 0.60 m, 15 mm:  4.8 MPa under 10 kPa, sag  5.0 mm | hot x8.3 | 20 kPa x7.3 | person or foot 18.9 MPa (x3.7) | ends move +-0.6 mm | edges drawn in by bowing at the worst load 0.2 mm of a 30 mm bite
+  roof 5                     x1 0.35 m2, longest 0.60 m, 15 mm:  4.8 MPa under 10 kPa, sag  5.0 mm | hot x8.3 | 20 kPa x7.3 | person or foot 18.9 MPa (x3.7) | ends move +-0.6 mm | edges drawn in by bowing at the worst load 0.2 mm of a 30 mm bite
+  hull 1.9 m                 x2 0.42 m2, longest 1.45 m, 12 mm: 22.3 MPa under 50 kPa, sag  9.1 mm | hot x1.8 | cold x3.1 | person or foot 12.4 MPa (x5.6) | ends move +-1.4 mm | edges drawn in by bowing at the worst load 0.4 mm of a 24 mm bite
+  hull 3.9 m                 x2 0.40 m2, longest 1.39 m, 12 mm: 22.3 MPa under 50 kPa, sag  9.1 mm | hot x1.8 | cold x3.1 | person or foot 12.5 MPa (x5.6) | ends move +-1.3 mm | edges drawn in by bowing at the worst load 0.4 mm of a 24 mm bite
+  hull 5.8 m                 x2 0.26 m2, longest 0.89 m, 12 mm: 21.4 MPa under 50 kPa, sag  8.6 mm | hot x1.9 | cold x3.3 | person or foot 12.4 MPa (x5.6) | ends move +-0.9 mm | edges drawn in by bowing at the worst load 0.3 mm of a 24 mm bite
+  hull 6.9 m                 x2 0.35 m2, longest 1.20 m, 12 mm: 22.2 MPa under 50 kPa, sag  9.0 mm | hot x1.8 | cold x3.2 | person or foot 12.4 MPa (x5.6) | ends move +-1.2 mm | edges drawn in by bowing at the worst load 0.4 mm of a 24 mm bite
+WINDSCREEN PANES in laminated toughened glass, 2 x 5 mm, layers taken as sliding on each other (safe side): 81 MPa at 20 kPa (x1.5), sag 20.9 mm; 17 kg each against 9 in acrylic
+SLIDING WINDOW: aluminium stile 45 x 40 x 3 mm where the leaves meet, 70 MPa at 10 kPa, 140 at 20 (yield 215)
+GLUE. Bite twice the pane thickness, 24 to 30 mm, gap round the pane at least 8 mm, bead 6 mm thick: greatest end movement 1.7 mm = 28% shear at 30 C change, 47% at 50 C for dark panes
+  pushed OUT from inside, 5 kPa (water in the cabin, upside down) [A]: 1.2 N per mm of edge, 0.05 MPa on a 24 mm bite; allowed 0.20, breaks at 2.0
+HULL WINDOWS, timber beam along the lower edge, load from half the window and 0.15 m of side, 25 kPa on average
+  hull 1.9 m   1.45 m, 0 inside post(s): beam 45 x 70 mm 53 MPa (x1.6)
+  hull 1.9 m   1.45 m, 1 inside post(s): beam 45 x 70 mm 13 MPa (x6.4)
+  hull 3.9 m   1.39 m, 0 inside post(s): beam 45 x 70 mm 48 MPa (x1.8)
+  hull 3.9 m   1.39 m, 1 inside post(s): beam 45 x 70 mm 12 MPa (x7.0)
+  hull 5.8 m   0.89 m, 0 inside post(s): beam 45 x 70 mm 20 MPa (x4.3)
+  hull 5.8 m   0.89 m, 1 inside post(s): beam 45 x 70 mm 5 MPa (x17.1)
+  hull 6.9 m   1.20 m, 0 inside post(s): beam 45 x 70 mm 36 MPa (x2.4)
+  hull 6.9 m   1.20 m, 1 inside post(s): beam 45 x 70 mm 9 MPa (x9.4)
+  curved panes: 12 mm bent cold to 5.6 m radius holds 3.4 MPa for ever; allowed 10.4
+AREA 14.4 m2, edges 84 m; panes 226 kg; frames: {'cabin': 36, 'roof': 11, 'hull': 39, 'tracks': 14, 'hinges': 8, 'seat': 13, 'glue': 29, 'trims': 8} together 157 kg
+WEIGHT against the list: frames, hinges, shades, screens allowed 92 kg; now 210 (with blinds and screens 14, two spare covers 9, glass windscreen +15, thicker side panes +15): change +118 kg, +128 with growth
+SUN at noon, 900 W/m2 [A]: clear panes 4.7 kW, dark panes (45% let in) 2.5, dark with outside covers on the roof 1.8
+STERN FRAME LEGS, folding at the head: leg 1.97 m, pin 12 mm in double shear 17 MPa, bearing on 3 mm wall with 6 mm cheeks 27 MPa; folded bundle 2.06 x 0.40 x 0.12 m, about 9 kg
+LOOP 24, windows and frames         9712 kg | centre of gravity 6.34 m from bow, +0.43 m high | +21 mm deeper at the bow, +32 at the stern (against loop 11) | lists -0.9 deg | righting moment 18/30/45/60/90: 68 / 93 / 109 / 102 / 46 kNm, stops at 116 deg

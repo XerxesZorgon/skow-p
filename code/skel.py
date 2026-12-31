@@ -1,0 +1,11 @@
+import re
+s=open('photo.py').read().replace('# paint below the waterline\nif not INT:','if False:')
+S0='boat=link(bpy.data.objects.new("boat",None)); OBJ={}'
+# structure only: frames, stringers, walls, beams, arches; the port half of the skin and the decks are left off
+s=s.replace('for n in names:\n','KEEP=("bottom st","bilge strip st","side strip st","transom","bottom frames","bottom stringers","bilge stringers","hull side posts","deck beams","floor frames","arch 1","arch 2","arch 3","arch plates","walls under","bow storage wall","anchor locker wall","aft bulkhead","saloon floor bearers","cockpit bearers","keel ","lead","webs","link","mast step","mast frame","windscreen beam","bow webs","wall stiff","cross pieces","timber along","layer on","mast post","mast frame doubler","mast step beam","rudder ring")\nnames=[n for n in names if n.startswith(KEEP)]; print(names); EXT=tuple(names); SKIP=("steering","link cable","mast foot"); RULE.insert(0,(("bottom st","bilge strip st","side strip st","transom"),lambda: mat("ply",(.62,.45,.27),.6,wood=("x",0)))); RULE.insert(0,(("keel case",),lambda: mat("plyc",(.42,.27,.14),.6,wood=("x",0)))); RULE.insert(0,(("bottom frames","floor frames","bow storage","anchor locker","aft bulk","walls under","webs","arch"),lambda: mat("plyf",(.72,.50,.27),.55,wood=("y",0))))\nfor n in names:\n',1)
+s=s.replace('(m or (teak if INT else white))()','(m if m and n not in WOOD else (lambda: mat("plyf",(.72,.50,.27),.55,wood=("y",0))))()',1).replace('KEEP=(','WOOD=("anchor locker wall","windscreen beam and posts","hull side posts and rails"); KEEP=(',1)
+s=s.replace('or n.startswith(("deck beams"','or n.startswith(("zzz"',1)
+s=s.replace('exec(open("/home/claude/w/photo_scenes.py").read())','''w=bpy.data.worlds.new("w"); S.world=w; w.use_nodes=True; w.node_tree.nodes["Background"].inputs[0].default_value=(1,1,.97,1); w.node_tree.nodes["Background"].inputs[1].default_value=.75
+l=bpy.data.lights.new("s","SUN"); l.energy=3.2; l.angle=.15; o=link(bpy.data.objects.new("s",l)); o.rotation_euler=(math.radians(38),math.radians(-18),math.radians(-35))
+bpy.ops.mesh.primitive_plane_add(size=400,location=(0,0,-2.35)); bpy.context.object.data.materials.append(mat("ground",(.93,.93,.90),.9)); camera((-6.2,-11.5,8.0),(6.15,.1,.02),50); S["ar"]=.60; S["ex"]=.12''')
+open("photo_skel.py","w").write(s)

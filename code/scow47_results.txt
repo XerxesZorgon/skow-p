@@ -1,0 +1,48 @@
+GLUED JOINTS, limit 1.9 MPa, shear between the layers of the plywood
+  front web to the frame at 5.39 m                             0.8 kNm  27.0 kN   x5.2  glass tape 75 mm, both faces
+  front web butted to the end of the case, taped              14.0 kNm  27.0 kN   x0.9  as drawn in loop 46
+  same, one 12 mm layer run on along the case, 0.125 m        18.4 kNm  27.0 kN   x0.6  glue 0.07 m2
+  same, run on behind the frame at 6.03 m to 6.28 m           18.4 kNm  27.0 kN   x1.6  glue 0.19 m2
+  same, on to 6.63 m round the shaft bearing, 250 mm hole     18.4 kNm  27.0 kN   x3.8  glue 0.28 m2
+  after web to the frame at 9.41 m                             0.0 kNm  24.0 kN   x5.8  glass tape 75 mm, both faces
+  after web, its 12 mm layer on the case from 8.30 to 9.00 m  18.0 kNm  24.0 kN   x4.5  glue 0.35 m2
+  frame at 7.73 m to the case walls                            0.0 kNm  10.3 kN   x13.8 glass tape 75 mm, both faces
+  wall at 8.29 m to the case walls                             0.0 kNm  11.4 kN   x12.5 glass tape 75 mm, both faces
+  floor frames to the case walls                               0.0 kNm  17.2 kN   x9.4  glass tape 75 mm, both faces
+  timber along the foot of the case walls                      0.0 kNm  10.0 kN   x14.6 glue 70 mm high
+  weight of the longer layer 4.3 kg
+MAST TUBE 280 mm, wall by height; x for the six load cases of loop 27: full sail, 18 deg; full sail, knocked flat by a gust; third reef, 35 kn, gust; jib alone, wind behind; running, mainsail only; no sails, rolling 25 deg each way
+  as in loop 27: 8, 10, 8 mm                           198.7 kg, centre 10.47 m high  x2.88 x2.03 x2.01 x2.50 x6.03 x5.24
+  8, 10, then 7 above 14.0 m, 5 above the shrouds      187.3 kg, centre 10.08 m high  x2.87 x2.02 x2.00 x2.50 x6.08 x5.82
+  the same with 7 mm below 5.5 m and 6 above 14.0      179.7 kg, centre 10.10 m high  x2.84 x2.00 x1.98 x2.50 x5.72 x6.00
+  with the thinner top the two gust cases grow with the boat's righting moment, 109 then and 112 kNm now: x1.97 and x1.95
+BOOM, WIRES, SAILS: list 244 kg, centre 5.8 m high; item by item 217 kg, 6.7 m; published part 57%
+  two shrouds, 14 mm wire                                       30.0  S
+  forestay, 12 mm wire                                          11.2  S
+  turnbuckles, toggles, wire ends                                9.0  A
+  jib furler for 12 mm wire                                     26.0  A
+  boom section, 6.73 kg/m                                       36.0  S
+  boom ends, sheaves, reef lines                                10.0  A
+  vang                                                           9.0  A
+  mainsail 51.9 m2, 450 g/m2 and 25% for seams and corners      29.2  S
+  battens, cars                                                 11.0  A
+  jib 31.2 m2, same cloth                                       17.5  S
+  sail bag, lazy jacks                                           9.0  A
+  track on the mast, 15 m                                       13.6  A
+  lights, aerials, cable                                         5.0  A
+  tabernacle: list 90 - 15.5 - 18.2 = 56 kg, from the drawing 56
+CABIN, list against the drawing, kg
+  roof and walls, 14.2 m2                  list 178.3, drawing 172.0  skins 4 + 6 mm, foam 40 mm, glue 1.0, glass and paint 1.4 kg/m2
+  three arches, 60% solid                  list  78.3, drawing  78.1  drawn volume, fir 520 kg/m3
+  windows, 10.3 m2 acrylic                 list 137.5, drawing 147.5  12 mm; the 15 mm side panes are in the frames item
+  hardtop 8.5 m2 with beam and posts       list  92.0, drawing 105.5  skins 4 mm, foam 40 mm [A]
+  toilet, bow and locker walls, doors      list  82.1, drawing  86.0  9 mm plywood, paint and edges 1.4 kg/m2
+  together list 568, drawing 589: difference +21, put on the list
+  taken: after wall of the toilet room, carries nothing, 6 mm on battens: -3.7 kg
+WEIGHT
+LOOP 46                            10443 kg | centre of gravity 6.41 m from bow, +0.48 m high | +27 mm deeper at the bow, +72 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 71 / 96 / 112 / 104 / 44 kNm, stops at 114 deg
+LOOP 44                            10457 kg | centre of gravity 6.39 m from bow, +0.48 m high | +33 mm deeper at the bow, +67 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 71 / 96 / 112 / 104 / 44 kNm, stops at 114 deg
+LOOP 47                            10424 kg | centre of gravity 6.43 m from bow, +0.47 m high | +22 mm deeper at the bow, +77 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 71 / 96 / 113 / 105 / 45 kNm, stops at 114 deg
+LOOP 47, stores moved forward      10424 kg | centre of gravity 6.38 m from bow, +0.47 m high | +34 mm deeper at the bow, +64 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 71 / 96 / 113 / 105 / 45 kNm, stops at 114 deg
+  systems -33.0, keel gear -61.7, cables +5.9, panel +3.1 kg before growth
+  groups with growth: {'hull': 1794, 'deck': 884, 'cabin': 1273, 'keel gear': 996, 'rudders': 250, 'rig': 609, 'deck gear': 234, 'furniture': 301, 'systems': 1321, 'loads': 762}

@@ -1,0 +1,45 @@
+KEEL GEAR at 9927 kg
+  most the hull can push back, kNm: 113.2
+  fin steel at the skin MPa: 311.3
+  fin steel where it gets thinner MPa: 285.5
+  head plates MPa, 12 -> 8 mm: 116.3 -> 166.9
+  shaft in a grounding MPa, solid -> hollow: 218.5 -> 251.0
+  frame flange MPa, 60x120 -> 60x90: 10.1 -> 13.4
+  frame web shear MPa, 36 -> 24 mm: 3.4 -> 5.0
+  steel rail MPa, 100x60x8 -> 120x60x6: 313.6 -> 295.4
+  case wall MPa at 20 kPa [A], 25 mm plywood -> 6+25+6 foam core: 6.0 -> 3.4
+   steel boxes in the fins           190 ->  163 kg
+   keel heads and tip brackets       143 ->  103 kg
+   fin fairings                       44 ->   44 kg
+   shafts, 100 mm                     61 ->   39 kg
+   cranks, rams, pump, hoses         112 ->   88 kg
+   bearings, seals, pads              36 ->   36 kg
+   steel cradles at the pivots        97 ->   90 kg
+   floor frames                      173 ->  120 kg
+   keel case walls and tops          160 ->  134 kg
+   together 1016 -> 816 kg, saves 200 (215 with the 8% growth)
+LOOP 18                             9927 kg | centre of gravity 6.38 m from bow, +0.41 m high | +17 mm deeper at the bow, +50 at the stern (against loop 11) | lists -1.2 deg | righting moment 18/30/45/60/90: 70 / 96 / 112 / 106 / 49 kNm, stops at 117 deg
+FOUR CHOICES                        9599 kg | centre of gravity 6.42 m from bow, +0.40 m high | -3 mm deeper at the bow, +49 at the stern (against loop 11) | lists -1.2 deg | righting moment 18/30/45/60/90: 69 / 93 / 110 / 104 / 49 kNm, stops at 117 deg
++ LIGHTER KEEL GEAR                 9383 kg | centre of gravity 6.42 m from bow, +0.41 m high | -10 mm deeper at the bow, +42 at the stern (against loop 11) | lists -1.2 deg | righting moment 18/30/45/60/90: 67 / 91 / 106 / 101 / 46 kNm, stops at 117 deg
++ NO DIESEL, 41 kWh                 9408 kg | centre of gravity 6.36 m from bow, +0.41 m high | +5 mm deeper at the bow, +29 at the stern (against loop 11) | lists -1.0 deg | righting moment 18/30/45/60/90: 67 / 91 / 107 / 101 / 47 kNm, stops at 117 deg
+  or no diesel, 36 kWh              9361 kg | centre of gravity 6.37 m from bow, +0.41 m high | +2 mm deeper at the bow, +29 at the stern (against loop 11) | lists -1.0 deg | righting moment 18/30/45/60/90: 67 / 91 / 106 / 101 / 47 kNm, stops at 117 deg
+  or no diesel, 51 kWh              9502 kg | centre of gravity 6.35 m from bow, +0.40 m high | +10 mm deeper at the bow, +30 at the stern (against loop 11) | lists -0.9 deg | righting moment 18/30/45/60/90: 68 / 92 / 108 / 103 / 48 kNm, stops at 117 deg
+  and lead 1750 kg                  9158 kg | centre of gravity 6.36 m from bow, +0.47 m high | -3 mm deeper at the bow, +21 at the stern (against loop 11) | lists -1.0 deg | righting moment 18/30/45/60/90: 64 / 86 / 100 / 94 / 40 kNm, stops at 114 deg
+  and lead 1500 kg                  8908 kg | centre of gravity 6.36 m from bow, +0.54 m high | -11 mm deeper at the bow, +13 at the stern (against loop 11) | lists -1.0 deg | righting moment 18/30/45/60/90: 60 / 81 / 93 / 86 / 33 kNm, stops at 110 deg
+keels raised, no diesel, 41 kWh     9408 kg | centre of gravity 6.80 m from bow, +0.76 m high | -96 mm deeper at the bow, +130 at the stern (against loop 11) | lists -1.1 deg | righting moment 18/30/45/60/90: 57 / 75 / 84 / 73 / 14 kNm, stops at 99 deg
+SAILING: 10 kn at 50 deg: 5.7 kn, heel 6; 15 kn at 50 deg: 7.0 kn, heel 12; 18 kn at 50 deg: 7.2 kn, heel 16; 10 kn at 95 deg: 7.1 kn, heel 6; 15 kn at 95 deg: 8.6 kn, heel 10; 20 kn at 120 deg: 9.9 kn, heel 4
+ENERGY
+MOTORING in flat calm, kW from the battery: {3: 0.9, 4: 2.3, 5: 5.1, 6: 10.5} | sun 9.0 kWh a day on average from 2.9 kW of panels
+  20 kWh + diesel   351 kg | dull days it lasts: 6.0 at 4.5 kWh a day, 3.5 at 6.5 | flat within a month at anchor: summer 0.0% / 0.0%, winter sun 0% / 0% | calm range nm at 4 / 5 kn: 28 / 16, with fuel 325 / 183
+  20 kWh            188 kg | dull days it lasts: 6.0 at 4.5 kWh a day, 3.5 at 6.5 | flat within a month at anchor: summer 18.9% / 63.1%, winter sun 45% / 92% | calm range nm at 4 / 5 kn: 28 / 16
+  36 kWh            329 kg | dull days it lasts: 10.6 at 4.5 kWh a day, 6.1 at 6.5 | flat within a month at anchor: summer 1.6% / 25.1%, winter sun 11% / 76% | calm range nm at 4 / 5 kn: 50 / 28
+  41 kWh            376 kg | dull days it lasts: 12.1 at 4.5 kWh a day, 7.0 at 6.5 | flat within a month at anchor: summer 0.6% / 19.6%, winter sun 7% / 69% | calm range nm at 4 / 5 kn: 57 / 32
+  51 kWh            470 kg | dull days it lasts: 15.1 at 4.5 kWh a day, 8.7 at 6.5 | flat within a month at anchor: summer 0.0% / 9.4%, winter sun 2% / 54% | calm range nm at 4 / 5 kn: 71 / 40
+  under sail, kWh a day from the propeller at an average 5 / 6 / 7 kn: 2 / 9 / 16; a night on 30 A shore power 26 kWh
+MAST POST, boat upside down, 7.0 kPa
+  bare post: sag 34 mm; plywood and small beams 15 MPa (x1.8, at 4.97, -0.02); plywood skin 7 MPa (x4.1, at 6.84, 0.28); timber 25 MPa (x3.5, at 6.77, -0.02); windows 4 MPa (x17.7, at 6.92, -0.28); foam 0.19 MPa (x5.9) | post carries 19 kN
+  cap 300 x 300 mm: sag 33 mm; plywood and small beams 13 MPa (x2.1, at 5.12, -0.12); plywood skin 7 MPa (x4.2, at 6.84, 0.28); timber 24 MPa (x3.6, at 6.81, 0.02); windows 5 MPa (x13.5, at 5.47, -0.02); foam 0.20 MPa (x5.8) | post carries 22 kN
+  cap: aluminium plate 300 x 300 x 12 mm with ribs 60 mm deep: 33 MPa under 22 kN
+ARCH FEET, lapped 350 mm onto the floor frames, plywood gussets glued both sides
+  upside down: 5.8 kNm and 10.2 kN at the foot, glue shear 1.5 MPa
+  wave on the side, 10 kPa: 5.3 kNm and 0.9 kN at the foot, glue shear 1.3 MPa

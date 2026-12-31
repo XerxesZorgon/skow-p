@@ -1,0 +1,40 @@
+MAST POST 118 kN: ended on the saloon floor; underside of the floor to the step beam 125 mm, nothing between; floor alone x0.04
+  other thicknesses of the frame outside the step beam: 24 mm x1.6, 30 mm x1.8, 36 mm x2.1, 42 mm x2.0
+  frame at 5.02 m as it was, 24 mm plywood and a 45 mm edge, x1.7; now 12 mm added outside the step beam and the edge 70 x 70 mm:
+  bottom under the step beam, water pressure left out: sinks 9.5 mm
+    frame 4.15       x3.9  (bending 1.3 MPa, shear 1.5 MPa, 10.9 kN)
+    frame 4.42       x12.0  (bending 1.3 MPa, shear 0.5 MPa, 0.0 kN)
+    step beam        x2.9  (bending 4.2 MPa, shear 2.1 MPa, 0.0 kN)
+    frame 5.02       x2.1  (bending 4.2 MPa, shear 2.9 MPa, 27.2 kN)
+    frame 5.39       x2.8  (bending 2.6 MPa, shear 2.1 MPa, 13.4 kN)
+    frame 5.85       x5.7  (bending 1.6 MPa, shear 1.1 MPa, 10.4 kN)
+    frame 6.45       x20.0  (bending 0.5 MPa, shear 0.3 MPa, 3.0 kN)
+    stringer         x2.3  (bending 20.0 MPa, shear 2.0 MPa, 5.7 kN)
+  foot plate 200 x 200 mm:  {12.0: 1.9, 15.0: 3.0, 20.0: 5.4}  on plywood standing on edge: x6.8; on a plywood face x2.0
+  step beam solid as modelled 62 kg, on the list with the post 50 (post alone about 11); bending in it x17.4
+Mast post                          118 kN, knocked flat             was x0.04                  now x2.1  step beam through the floor, frame thicker  +41.1 kg
+FORESTAY 38.8 kN: 37.1 up, 11.4 aft. Two plates 60 x 6 mm, one each side of the bow roller, on two webs of 24 mm plywood from the bow to the anchor wall
+  plates between holes x3.0, at the 20 mm pin x2.2; six M12 a side, plywood crushes x2.7; web shear x2.7; web glued to the bow with corner strips x5.3, with tipping x2.1; bow plywood beside it x3.9
+Forestay                           39 kN, knocked flat              was nothing drawn          now x2.1  plates and two webs in the bow  +24.9 kg
+Bow roller                         10.5 kN at 45 degrees            was x0.81                  now x16.9  bolts into the same webs  +0.6 kg
+HARDTOP POST, whole mainsheet on one block: 13.8 kN up; deck beside the wall alone x0.24; block glued to the cockpit side x6.6, washer plate x3.0, bolts x7.5, side wall x9
+Hardtop posts                      13.8 kN up                       was x0.24                  now x3.0  block on the cockpit side wall  +10.0 kg
+Sheet winches                      5.7 kN, rope turned back         was x0.43                  now x3.2  same block  +0.8 kg
+Stern roller frame, feet           3.9 kN a leg                     was x1.34                  now x6.7  pads 18 mm, two pins; stands over the cockpit side  +1.6 kg
+Line consoles, clutches, winches   20 kN of ropes [A]               was nothing drawn          now x2.1  strips on two walls, one knee  +3.0 kg
+Wheel pedestals                    1 kN at the rim [A]              was x0.58                  now x2.4  two cross pieces under the floor  +2.9 kg
+Steering cylinder                  4.7 kN, hard over at 14 kn       was x0.89                  now x5.8  bracket on a cross piece  +2.3 kg
+Anchor winch                       4.7 kN, stalled [A]              was nothing drawn          now x2.8  two bearers under the deck  +4.5 kg
+ANCHOR POST: heel pushes AFT with 1.2 kN, away from the wall in front of it; deck edge carries 11.7 kN, 12 mm deck alone x1.8
+Anchor post, heel                  1.2 kN aft                       was free to swing          now x5.0  two M12 bolts and a pad on the wall  +1.2 kg
+Anchor post, at the deck           11.7 kN                          was x1.84                  now x4.6  pad 18 mm under the deck  +0.8 kg
+BATTERY BANK 184 kg: 5.4 kN at 3 g [A]; stringers x14.5, bearers x35; upside down with 2 g on two straps of 15 kN [A] x8.3, bearers' glue x25
+Battery banks, two                 3 g down, 2 g upside down [A]    was nothing drawn          now x8.3  two bearers and two straps each  +10.0 kg
+Water tank                         3 g down, 2 g upside down [A]    was nothing drawn          now x14.2  two bearers and two straps  +5.0 kg
+Washer                             3 g [A]                          was nothing drawn          now x9.9  two side boards to the floor  +2.5 kg
+ARCH FEET: middle one 48 mm from the floor frame at 6.67 m, aft one 30 mm from the wall at 8.28 m; packers glued and bolted x2.7 and x5.5
+Middle and aft arch, feet          6.1 kNm and 10.8 kN              was gap of 48 and 30 mm    now x2.7  timber packers  +11.0 kg
+Toilet wall under the roof beam    6.4 kN                           was x0.43                  now x6.8  timber under the floor  +1.2 kg
+LOOP 37                            10497 kg | centre of gravity 6.39 m from bow, +0.49 m high | +35 mm deeper at the bow, +68 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 71 / 96 / 112 / 104 / 44 kNm, stops at 113 deg
+LOOP 38                            10630 kg | centre of gravity 6.37 m from bow, +0.49 m high | +44 mm deeper at the bow, +68 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 72 / 97 / 114 / 105 / 44 kNm, stops at 113 deg
+  parts added 123 kg

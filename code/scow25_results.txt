@@ -1,0 +1,16 @@
+PANES, 12 mm acrylic unless said, wave slap 50 kPa [A]
+  1.45 x 0.29 m, 12 mm: 22.3 MPa, sag 9.1 mm, cold x3.1, hot x1.8, 150 kg on one spot x5.6, ends move 2.3 mm at 50 C change
+  0.60 x 0.29 m, 12 mm: 18.6 MPa, sag 7.3 mm, cold x3.8, hot x2.1, 150 kg on one spot x5.7, ends move 1.0 mm at 50 C change
+  0.60 x 0.29 m, 10 mm: 26.8 MPa, sag 12.6 mm, cold x2.6, hot x1.5, 150 kg on one spot x4.0, ends move 1.0 mm at 50 C change
+GLASS each side: 1.43 m2 before, 1.39 now (97%)
+CURVE of the bow side, radius 5.6 m: a flat pane stands off 8 mm at 0.60 m long, 47 mm at 1.45 m
+FRAMES between the panes, chine to deck 1.08 m, 0.70 m apart, 25 kPa over the whole field with no help from the plywood
+  45 x 70 mm: 69 MPa (x1.2)
+  45 x 95 mm: 38 MPa (x2.3)
+  beam 45 x 45 mm under the band: 30 MPa (x2.9)
+LOOP 24 ERROR: its mid posts ended at the beam. A post from the deck to the beam alone has nothing to push against at its foot, so it holds nothing; the beam was then at x1.6. As a hanging arm it would need 71 MPa in 45 x 70 mm
+WALL PIECES between the panes, 100 mm wide, 12 mm side + 18 mm doubler, carrying the pull of the forestay (35 kN [A]) down the side: 6.2 kN each, 18 MPa in bending; plywood breaks at about 40 [A] (x2.2); without the doubler x0.9
+WINDSCREEN PANE at 20 kPa: acrylic 12 mm x2.4, sag 61 mm, 9.2 kg; 15 mm x3.7, sag 31 mm, 11.5 kg; glass was x1.5, 16.6 kg
+WEIGHT against loop 24, kg without growth: {'frames': 25.3, 'seat': 0.5, 'glue': 1.8, 'panes': -1.1, 'windscreen': -10.2} sum +16.3
+LOOP 24                             9712 kg | centre of gravity 6.34 m from bow, +0.43 m high | +21 mm deeper at the bow, +32 at the stern (against loop 11) | lists -0.9 deg | righting moment 18/30/45/60/90: 68 / 93 / 109 / 102 / 46 kNm, stops at 116 deg
+LOOP 25                             9730 kg | centre of gravity 6.33 m from bow, +0.43 m high | +22 mm deeper at the bow, +32 at the stern (against loop 11) | lists -0.9 deg | righting moment 18/30/45/60/90: 68 / 93 / 109 / 103 / 47 kNm, stops at 116 deg

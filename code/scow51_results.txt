@@ -1,0 +1,23 @@
+full, keels down                   10517 kg | centre of gravity 6.41 m from bow, +0.47 m high | +28 mm deeper at the bow, +76 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 72 / 97 / 114 / 105 / 45 kNm, stops at 114 deg
+   cockpit closed, cabin shut             72 / 97 / 114 / 105 / 45 kNm at 18/30/45/60/90, most 114, stops at 114.1 deg, metacentric height 2.37 m
+   cockpit open, cabin shut               72 / 97 / 114 / 105 / 45 kNm at 18/30/45/60/90, most 114, stops at 114.0 deg, metacentric height 2.37 m
+   cockpit open, no lift from the cabin   72 / 97 / 114 / 105 / 40 kNm at 18/30/45/60/90, most 114, stops at 104.5 deg, metacentric height 2.37 m
+full, keels raised                 10517 kg | centre of gravity 6.81 m from bow, +0.80 m high | -73 mm deeper at the bow, +178 at the stern (against loop 11) | lists -0.7 deg | righting moment 18/30/45/60/90: 61 / 80 / 90 / 76 / 12 kNm, stops at 97 deg
+   cockpit closed, cabin shut             61 / 80 / 90 / 76 / 12 kNm at 18/30/45/60/90, most 90, stops at 97.2 deg, metacentric height 2.06 m
+   cockpit open, cabin shut               61 / 80 / 90 / 77 / 12 kNm at 18/30/45/60/90, most 90, stops at 97.1 deg, metacentric height 2.06 m
+   cockpit open, no lift from the cabin   61 / 80 / 90 / 77 / 7 kNm at 18/30/45/60/90, most 90, stops at 92.6 deg, metacentric height 2.06 m
+light, keels down                  10129 kg | centre of gravity 6.41 m from bow, +0.47 m high | +16 mm deeper at the bow, +63 at the stern (against loop 11) | lists -0.7 deg | righting moment 18/30/45/60/90: 69 / 94 / 110 / 102 / 44 kNm, stops at 114 deg
+   cockpit closed, cabin shut             69 / 94 / 110 / 102 / 44 kNm at 18/30/45/60/90, most 110, stops at 114.0 deg, metacentric height 2.40 m
+   cockpit open, cabin shut               69 / 94 / 110 / 102 / 44 kNm at 18/30/45/60/90, most 110, stops at 113.9 deg, metacentric height 2.40 m
+   cockpit open, no lift from the cabin   69 / 94 / 110 / 102 / 40 kNm at 18/30/45/60/90, most 110, stops at 104.6 deg, metacentric height 2.40 m
+light, keels raised                10129 kg | centre of gravity 6.82 m from bow, +0.81 m high | -85 mm deeper at the bow, +165 at the stern (against loop 11) | lists -0.8 deg | righting moment 18/30/45/60/90: 59 / 77 / 86 / 73 / 10 kNm, stops at 96 deg
+   cockpit closed, cabin shut             59 / 77 / 86 / 73 / 10 kNm at 18/30/45/60/90, most 86, stops at 96.4 deg, metacentric height 2.07 m
+   cockpit open, cabin shut               59 / 77 / 86 / 73 / 10 kNm at 18/30/45/60/90, most 86, stops at 96.3 deg, metacentric height 2.07 m
+   cockpit open, no lift from the cabin   59 / 77 / 86 / 73 / 6 kNm at 18/30/45/60/90, most 86, stops at 92.4 deg, metacentric height 2.07 m
+HEEL AT WHICH A POINT GOES UNDER, full load, keels down
+   deck edge at 6 m           44 deg
+   cockpit rim                86 deg
+   aft door over its sill     never up to 120 deg
+   side window, open          78 deg
+   battery vent at the deck   67 deg
+   hatch over the bed         never up to 120 deg

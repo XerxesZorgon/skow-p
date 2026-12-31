@@ -1,0 +1,63 @@
+CROSS TUBE under the cockpit floor at 10.60 m, middle 0.225 m above the waterline; rods 0.94 m (port) and 1.10 m (starboard) long
+  tube turned -40 deg: port rudder +46.9, starboard +45.6
+  tube turned -30 deg: port rudder +33.1, starboard +32.8
+  tube turned -20 deg: port rudder +21.2, starboard +21.2
+  tube turned -10 deg: port rudder +10.3, starboard +10.3
+  tube turned  +0 deg: port rudder +0.0, starboard +0.0
+  tube turned +10 deg: port rudder -9.7, starboard -9.7
+  tube turned +20 deg: port rudder -18.8, starboard -18.5
+  tube turned +30 deg: port rudder -27.1, starboard -26.1
+  tube turned +40 deg: port rudder -34.2, starboard -31.8
+  worst turning moment 1.17 kNm (one rudder, 14 kn, hard over), normal 0.06: aluminium tube 80 x 4 mm 32 MPa, x4.5; it winds up by 5.7 and 0.3 degrees; 8.1 kg
+  rods 10.4 kN at worst; aluminium 35 x 3 mm buckles at x2.2; (25% more because they run at a slant); wires from the wheels 4.7 kN, 6 mm stainless 7x19 of 20 kN [A] x4.3
+  room: hull skin 0.086 m at 1.45 m off the middle, stringers up to 0.135, tube 0.185 to 0.265, side channels from 0.276, floor from 0.338
+  weights: {'cross tube': 8.1, 'three bearings, pads': 3.5, 'four levers and clamps': 3.0, 'two rods with rod ends': 2.7, 'longer wires, eight sheaves': 5.0, 'less: bar and its two joints': -8.1} 14.3 kg
+LEVEL WAY OUT: panel 1.66 x 0.90 m, hinged at floor level. Down: top level with the cockpit floor, 0.28 m above the sea at the stern, reaches 0.95 m behind the transom
+  shut, held on three edges: skins 6 mm: x1.6 at 20 kPa, x1.2 at 28 kPa
+  shut, held on three edges: skins 9 mm: x2.3 at 20 kPa, x1.6 at 28 kPa
+  down, two people on the outer edge, 3 kN: edge x2.4; ropes 3.9 kN together, x8 on one of 30 kN
+  shut, 28 kPa: 21 kN goes into each side post; a corner plate 18 mm, 0.60 x 0.60 m, at rail height ties the post to the cockpit side: plywood sheared with 1.2 MPa of 6, x5; post 70 x 90 mm from floor to corner plate x1.7
+  four slots 375 x 118 mm in the foot of the panel, 0.177 m2 (0.176 before), with bars and rubber flaps; three outlets 0.078 m2 now straight through the transom, no ducts; so it drains as in loop 42
+  weights: {'panel, bigger, 9 mm skins': 6.2, 'corner plates and posts': 8.6, 'less: step over the bar': -22.3, 'less: ducts and their frame': -12.2, 'less: recess sides and ledge': -2.4, 'floor carried on to the transom': 0.0} -22.0 kg
+PLYWOOD, zone by zone
+  hull aft of 9.0 m: bottom 8.6, bilge strips 5.3, topsides 3.8 m2; in front of it 25.7, 16.5, 20.5
+  Bottom aft of 9.0 m                            18 mm                  -> 12 mm                          - 25.9 kg  x5.4 -> x3.2 (needs 1; slam 118 kPa) a log rarely gets there: the bow and the keels meet it first
+  Bottom in front of it                          18 mm                  -> 15 mm                          NOT TAKEN - 38.5 kg  x3.9 -> x3.1 (needs 1; slam 162 kPa) John chose 18 mm for logs: 15 mm takes 69% of the knock
+  Bilge strips aft of 9.0 m                      9 + 9 mm               -> 6 + 6 mm                       - 16.0 kg  x5.1 -> x2.7 (needs 2; rule pressure 28 kPa) 
+  Topsides beside the cockpit                    6 + 6 mm               -> one 9 mm layer                 NOT TAKEN -  5.7 kg  x1.4 -> x0.9 (needs 1; local slap 50 kPa) 
+  Topsides beside the saloon                     6 + 6 mm               -> 9 mm                           NOT TAKEN - 30.7 kg  x1.1 -> x0.7 (needs 1; local slap 50 kPa) 
+  Aft bulkhead, stiffened every 0.50 m           18 mm                  -> 12 mm                          - 19.8 kg  x2.2 -> x2.2 (needs 2; cockpit full of water) the stiffeners are the weakest, as before
+  Four walls under the floors                    18 mm                  -> 9 mm, uprights 45 x 70 at 0.45 m - 11.2 kg  x2.3 -> x2.5 (needs 2; one side flooded) 
+  Cockpit sides (had no uprights)                12 mm                  -> 9 mm, an upright each 0.50 m   - -0.7 kg  x1.1 -> x2.1 (needs 2; cockpit full, 8 kPa mean [A]) a repair, not a saving
+  Cockpit floor                                  12 mm                  -> 9 mm                           NOT TAKEN - 13.5 kg  x2.4 -> x1.3 (needs 2; person on one heel) 
+  Side decks                                     12 mm                  -> 9 mm                           NOT TAKEN - 10.4 kg  x2.8 -> x1.6 (needs 2; person on one heel) 
+  Transom                                        12 mm                  -> 9 mm                           NOT TAKEN -  4.5 kg  x2.6 -> x1.7 (needs 2; following sea 20 kPa) 
+  Two battery boxes                              12 mm                  -> 6 mm with glass                - 12.3 kg  x3.6 -> x2.1 (needs 2; one bank flooded or a gas burst of 16 kPa [A]) 
+BOTTOM FRAMES: web layer by layer (12 mm each). Shear is greatest near the chines, small in the middle
+   2.40 m: 48 mm all over, x2.24, 23.8 kg -> layers from the middle out 1/1/1/1/2/3/4/4/4/4/2/1/1/1/1/1/3/3/3/3, x2.00, 12.2 kg
+   3.25 m: 48 mm all over, x2.65, 31.1 kg -> layers from the middle out 1/1/1/1/1/3/3/3/3/3/2/2/2/2/2/2/4/4/4/4, x2.46, 15.9 kg
+   5.02 m: 24 mm all over, x2.31, 28.6 kg -> layers from the middle out 2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2/2, x2.31, 28.6 kg
+   5.39 m: 24 mm all over, x2.90, 25.0 kg -> layers from the middle out 1/1/1/1/1/1/1/1/1/1/1/2/2/2/2/1/1/1/1/1, x2.22, 15.3 kg
+   7.73 m: 24 mm all over, x2.37, 28.5 kg -> layers from the middle out 1/1/1/1/1/1/1/1/1/1/2/2/2/2/2/1/2/2/2/2, x2.37, 18.5 kg
+   9.41 m: 36 mm all over, x2.03, 33.5 kg -> layers from the middle out 1/1/1/1/1/1/1/1/1/2/2/2/3/3/3/3/3/2/2/2, x2.01, 17.3 kg
+  11.10 m: 36 mm all over, x2.06, 17.1 kg -> layers from the middle out 1/1/1/1/1/3/3/3/3/3/2/2/2/2/2/2/3/3/3/3, x2.03, 11.3 kg
+  together 188 -> 119 kg
+  stringers aft in the slam, bottom 18 mm x1.24, 12 mm x1.21 (bay 8.29 to 9.41 m)
+  roof 50 mm thick, skins 6 and 4 mm; x in skin, timber, foam:
+    upside down, floating on the roof, 7 kPa         3.1/2.0/2.2 -> 2.5/1.9/2.4
+    two people, 150 kg each with a hard step [A]     17.6/15.1/24.3 -> 13.3/14.5/25.0
+    raising the mast, 2.2 kNm at the tabernacle      7.8/19.0/4.9 -> 5.6/18.0/5.0
+    jib sheet track, 5.7 kN up                       16.1/8.5/6.1 -> 12.8/8.0/6.5
+  Cabin roof, skins                              6 mm                   -> 4 mm, foam 42 mm               - 20.7 kg  x4.9 -> x5.0 (needs 2; people, mast raising, jib sheet) upside down x2.0 -> x1.9 (needs 1)
+BETTER DESIGN
+  step beam as two 36 mm webs with a solid block 0.24 m long under the post: {'frame 4.15': (3.91, 3.89), 'frame 4.42': (12.66, 14.88), 'step beam': (2.96, 3.06), 'frame 5.02': (2.06, 2.0), 'frame 5.39': (2.83, 2.83), 'frame 5.85': (5.66, 5.62), 'frame 6.45': (19.97, 19.9), 'stringer': (2.31, 2.23)} web shear alone x3.0
+  Step beam under the mast                       solid, 144 mm          -> two webs of 36 mm, solid under the post - 18.7 kg  x2.1 -> x2.0 (needs 2; mast 118 kN, bottom under it) 
+  Glass inside the hull aft of 9.0 m             1.2 mm / 0.6 mm        -> 0.4 mm, as a seal              - 13.1 kg  x3.2 -> x2.4 (needs 1; slam, 12 mm bottom) glass taken as 0.8 mm a side on average
+WEIGHT
+LOOP 42                            10709 kg | centre of gravity 6.42 m from bow, +0.48 m high | +32 mm deeper at the bow, +84 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 72 / 98 / 115 / 106 / 45 kNm, stops at 114 deg
+with the new steering and level way out 10701 kg | centre of gravity 6.42 m from bow, +0.48 m high | +33 mm deeper at the bow, +83 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 72 / 98 / 115 / 106 / 45 kNm, stops at 114 deg
+LOOP 43, with the cuts             10486 kg | centre of gravity 6.40 m from bow, +0.49 m high | +31 mm deeper at the bow, +71 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 71 / 96 / 112 / 104 / 44 kNm, stops at 114 deg
+LOOP 43, and stores moved forward  10486 kg | centre of gravity 6.35 m from bow, +0.49 m high | +44 mm deeper at the bow, +58 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 71 / 96 / 112 / 104 / 44 kNm, stops at 114 deg
+and all seven choices of loop 39 10259 kg | centre of gravity 6.35 m from bow, +0.46 m high | +36 mm deeper at the bow, +52 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 71 / 96 / 112 / 104 / 46 kNm, stops at 115 deg
+  cuts taken 199 kg before growth, 215 with it; steering and platform -8
+  where the weight is: {'lead': 2000, 'hull': 1714, 'systems': 1357, 'cabin': 1254, 'keel gear': 1052, 'deck': 884, 'loads': 762, 'rig': 651, 'furniture': 301, 'deck gear': 258, 'rudders': 252}

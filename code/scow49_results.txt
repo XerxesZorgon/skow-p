@@ -1,0 +1,42 @@
+STERN PANEL SWINGING SHUT: panel 7.0 kg m2, water carried along 244 [A: flat plate turning about its edge]
+  no water about, own weight                                     edge arrives at 3.07 m/s,   41 J, after 0.4 s
+  sea 0.3 m higher outside, water inside                         edge arrives at 0.05 m/s,    0 J, after 1.0 s
+  the same, water only covers a third of the panel               edge arrives at 0.09 m/s,    1 J, after 0.6 s
+  last 0.1 m of water leaving, panel 10 degrees open, sea strikes edge arrives at 0.19 m/s,    6 J, after 0.2 s
+  sea 0.3 m higher outside, cockpit empty, panel wide open       edge arrives at 3.38 m/s, 1782 J, after 0.5 s
+  rubber D strip 50 mm along the foot and both sides, 25 kN per metre when squeezed 20 mm [A, no maker's curve found]: takes 640 J; own weight or the last water needs 41 (x15.6), the wide open case 1782 (x0.4); greatest force 64 kN, like 43 kPa on the panel, which stands 70 (x1.6)
+  without rubber, wood on wood, 4 mm of give [A]: 891 kN
+  stops: none drawn before, the flush panel could have been pushed in through the opening; now strips 45 mm wide inside, glue 0.41 MPa (x4.6)
+  catches: plain ones stay open once released, so the panel swings until somebody shuts it. Slam-shut latches close again by themselves; each still lets go at 236 N. The panel is held open only while water stands inside: {0.05: 20, 0.1: 80, 0.15: 177, 0.25: 472} N at the foot
+RELEASE FROM THE WATER: both top pins need 77 N with friction 0.3, say 100 N at the handle with its cable; the panel then falls with 5.1 m/s at its edge, 115 J, onto whoever pulled. Damper: 763 N over 0.15 m of arm lowers it in about 3 s; handle 0.3 m outside the path of the panel
+DECK, FURNITURE, DECK GEAR: list against the drawing, kg before growth
+  deck skin                                        list 162.3, counted 175.8   +13.5  21.7 m2, 12 mm, foredeck 9; glass and paint 2 kg/m2
+  cockpit floor                                    list 103.1, counted  77.6   -25.5  9.0 m2, 12 mm; bearers are in loop 33
+  cockpit sides                                    list  75.4, counted  73.2    -2.2  8.2 m2, 9 mm, 16 uprights
+  cockpit seats                                    list  28.8, counted  28.3    -0.5  4.5 m2, 9 mm
+  saloon floor, 12 mm                              list 103.8, counted 137.1   +33.3  16.9 m2; sealed and varnished 1.5 kg/m2
+  bearers of the saloon floor, never on the list   list   0.0, counted  72.4   +72.4  45 x 70 mm every 0.40 m, 40 m; length measured on the model
+  cabin floors, step                               list  27.0, counted  26.7    -0.3  3.3 m2
+  DECK together: 500 -> 591
+  bed base, headboard, lockers, cupboards          list  46.8, counted  59.2   +12.4  12.1 m2 of 6 mm on battens, slats 5 kg
+  mattress, pillows                                list  19.0, counted  19.1    +0.1  foam 36 kg/m3 [A]
+  sofa, base and cushions                          list  21.4, counted  25.9    +4.5  2.6 m2; cushions 0.32 m3
+  table                                            list  16.9, counted  15.3    -1.6  foam core, aluminium leg
+  galley cabinet and worktop                       list  46.8, counted  44.5    -2.3  5.9 m2 of 6 mm, 1.6 m2 worktop 18 mm
+  helm seat, console, wheel                        list  33.8, counted  30.1    -3.7  sprung foot 6, wheel 3, trim [A]
+  toilet room lining, tray, basin                  list  19.5, counted  18.0    -1.5  [A]
+  linings of roof and sides                        list  48.8, counted  46.0    -2.8  23 m2 at 2 kg [A]
+  drawers, latches, trim                           list  26.0, counted  23.5    -2.5  10 drawers [A]
+  FURNITURE together: 279 -> 282
+  winches, ropes, hatches, cleats, handrails       list 184.5, counted 142.7   -41.8  51% from published weights
+  harness lines, already in the safety gear        list   4.0, counted   0.0    -4.0  counted twice in loop 48
+  guard rails                                      list  51.0, counted  54.2    +3.2  from the drawing of loop 48
+  DECK GEAR together: 240 -> 197
+  extinguishers, already in 'fire gear'            list  10.0, counted   0.0   -10.0  counted twice in loop 48
+  SYSTEMS together: 10 -> 0
+  deck gear in detail: two winches size 40, handles 8.8 [S]; four triple clutches 2.7 [S]; ropes, 293 m 27.8 [S]; four deck hatches 34.0 [S]; blocks at the roof edge, mast, boom 10.8 [A]; jib track across the cabin, cars 7.2 [A]; covers of the ropes on the roof 6.4 [A]; handrails 10.0 [A]; six cleats, fairleads 7.0 [A]; rubbing strip, 24 m 12.0 [A]; pads, bolts, sealant 13.0 [A]; stern eyes, small parts 3.0 [A]
+SALOON FLOOR, better design: 9 mm on bearers 30 x 60 mm every 0.30 m instead of 12 mm on 45 x 70 every 0.40: person on one heel x3.0 to x2.2 (needs 2), bearers x3.9 to x2.0 with a person in the middle of 1.1 m (fir 45 MPa [A]), water from below x10; saves 45 kg
+LOOP 48                            10494 kg | centre of gravity 6.42 m from bow, +0.48 m high | +26 mm deeper at the bow, +76 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 71 / 97 / 113 / 105 / 45 kNm, stops at 114 deg
+counted from the drawing           10538 kg | centre of gravity 6.40 m from bow, +0.47 m high | +32 mm deeper at the bow, +74 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 72 / 97 / 114 / 106 / 46 kNm, stops at 114 deg
+LOOP 49, with the lighter floor and the panel's parts 10496 kg | centre of gravity 6.41 m from bow, +0.47 m high | +30 mm deeper at the bow, +73 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 72 / 97 / 114 / 105 / 45 kNm, stops at 114 deg
+  groups before growth: {'hull': 1667, 'systems': 1224, 'cabin': 1179, 'keel gear': 922, 'deck': 864, 'loads': 762, 'rig': 564, 'furniture': 282, 'rudders': 231, 'deck gear': 229}

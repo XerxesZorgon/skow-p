@@ -1,0 +1,41 @@
+COCKPIT FULL, 7.9 t. Level inside above the floor at the transom 0.90 m; the sea outside stands 0.40 m above the floor there
+  platform stays shut, slots and outlets                   half gone in  8.5 s, down to 0.3 t in 17.5 s
+  platform drops by itself, no net                         half gone in  3.1 s, down to 0.3 t in 12.3 s
+  platform drops, net in front, clean                      half gone in  3.5 s, down to 0.3 t in 13.5 s
+  platform drops, net half covered by cushions and rope    half gone in  5.5 s, down to 0.3 t in 19.7 s
+  platform jammed, slots half blocked                      half gone in 17.0 s, down to 0.3 t in 35.0 s
+RELEASE. Water inside pushes the panel outward, the sea outside pushes it shut against its stops, so it works as a one-way valve
+  water 0.2 m deep at the transom:   25 N at the top edge of the panel
+  water 0.3 m deep at the transom:   84 N at the top edge of the panel
+  water 0.4 m deep at the transom:  198 N at the top edge of the panel
+  water 0.5 m deep at the transom:  387 N at the top edge of the panel
+  water 0.7 m deep at the transom: 1063 N at the top edge of the panel
+  water 0.9 m deep at the transom: 2258 N at the top edge of the panel
+  not to open by accident: the panel's own weight with the stern 20 degrees down asks 44 N; so two spring catches of 100 N each, set for 0.40 m of water (198 N)
+  a person leaning on it with 200 N or more also opens it: hence the net
+  the falling panel and the water behind it carry up to 1.2 kJ [A: full water pressure over the first 30 degrees]; two ropes of Dyneema 6 mm stop it with 27.0 kN each, x1.1
+  the falling panel and the water behind it carry up to 1.2 kJ [A: full water pressure over the first 30 degrees]; two ropes of nylon 12 mm stop it with 7.1 kN each, x4.2
+  to pull it shut again: 169 N on a rope to the rail, by one person
+NET: a person of 100 kg thrown against it at 3 m/s [A], net gives 0.25 m: 3.6 kN; pull along the net 6.0 kN over 17 meshes of 220 kg [S]: x6.0; 1.09 kg of net
+  side post 70 x 90 mm with that pull in the middle: x2.2
+  tailgate net 52 x 17 inch = 1.32 x 0.43 m against an opening of 1.66 x 1.05 m
+CABLE: quadrant 0.25 m radius on each rudder shaft, two runs across under the floor. Forward run 9.9 m, over both wheels; after run 6.7 m
+  pull at 14 kn, one rudder doing all: 4.7 kN at that rudder, 5.3 kN where it enters the wheel after friction (2% for each quarter turn [A]); 1/4 inch 7x19 stainless, 28 kN [A]: x5.3; normal steering 0.24 kN
+  stretch between the rudders: 2.3 degrees at worst, 0.12 normally, when both runs are kept tight with 2.3 kN at the dock (tube: 5.7 and 0.3)
+  loss by friction from a wheel to the far rudder about 13%
+  sheaves 100 mm = 16 times the wire; load on one at a quarter turn 9.9 kN
+  hand on a cockpit wheel as in loop 28: 2.0 turns, 22 N normally / 0.87 = 25 N
+  weight: {'wire 16 m at 0.17 kg': 2.8, 'two quadrants': 4.4, 'ten sheaves with brackets, four foot sheaves': 5.9, 'tighteners, ends, guards': 1.5} 14.6 kg; tube with its rods and wires 22.3
+LINES. The cabin roof is 2.09 m above the cockpit floor and the hardtop starts 42 mm above it: nobody can reach a cleat or turn a handle on top
+  so: turning blocks at the roof edge; cleats on the end wall just below it, 1.67 m above the cockpit floor; one winch a side below them at 1.27 m
+  starboard 6 lines, 240 mm wide at 40 mm each: main halyard, reef 1, reef 2, reef 3, vang, mainsheet, starboard end
+  port      6 lines, 240 mm wide at 40 mm each: jib furler, jib sheet, jib halyard, preventer 1, preventer 2, mainsheet, port end
+  mainsheet 7.5 kN; six parts with 5% loss at each block [A]: 1.48 kN on the rope; handle of a size 40 winch 57 N; jib sheet 2.8 kN, handle 110 N; winch rated 8.3 kN [S], reefing or halyard 5 kN [A]
+  three turns on the drum leave 154 N on the tail: led back to a cam cleat by the wheel, the helmsman frees the mainsheet with a flick
+  wall behind: 18 mm pad 0.30 x 0.60 m inside; winch 5 kN and cleats 10 kN [A] bend it with 1.0 kNm: x4.0; glue x23
+  weight: {'less: two sheet winches and their bases': -16.0, 'less: two consoles, strips and knees': -14.3, 'two pads, turning blocks': 5.4, 'mainsheet longer, four blocks under the hardtop': 2.4} -22.5 kg
+WEIGHT
+LOOP 43                            10486 kg | centre of gravity 6.40 m from bow, +0.49 m high | +31 mm deeper at the bow, +71 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 71 / 96 / 112 / 104 / 44 kNm, stops at 114 deg
+LOOP 44                            10457 kg | centre of gravity 6.39 m from bow, +0.48 m high | +33 mm deeper at the bow, +67 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 71 / 96 / 112 / 104 / 44 kNm, stops at 114 deg
+LOOP 44, stores moved forward      10457 kg | centre of gravity 6.34 m from bow, +0.48 m high | +45 mm deeper at the bow, +55 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 71 / 96 / 112 / 104 / 44 kNm, stops at 114 deg
+  cable -7.7, lines -22.5, net +3.0 kg

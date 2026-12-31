@@ -1,0 +1,30 @@
+LOWERED MAST, jib left on: 255 kg, balance point 13.69 m from the bow, 1.74 m behind the stern
+LOWERED MAST, jib taken off first: 220 kg, balance point 12.70 m from the bow, 0.75 m behind the stern
+AFT ROLLER, where to put it (kg at the start; steady)
+  aft end of the cabin roof    jib on : aft roller  688, heel lifts with  433 kg; safe without a hold-down only after rolling 5.4 m
+  aft end of the cabin roof    jib off: aft roller  526, heel lifts with  306 kg; safe without a hold-down only after rolling 4.5 m
+  hardtop, over its posts      jib on : aft roller  408, heel lifts with  153 kg; safe without a hold-down only after rolling 3.2 m
+  hardtop, over its posts      jib off: aft roller  312, heel lifts with   92 kg; safe without a hold-down only after rolling 2.3 m
+  aft edge of the hardtop      jib on : aft roller  364, heel lifts with  109 kg; safe without a hold-down only after rolling 2.6 m
+  aft edge of the hardtop      jib off: aft roller  278, heel lifts with   58 kg; safe without a hold-down only after rolling 1.6 m
+  frame on the stern deck      jib on : aft roller  329, heel lifts with   74 kg; safe without a hold-down only after rolling 1.9 m
+  frame on the stern deck      jib off: aft roller  251, heel lifts with   31 kg; safe without a hold-down only after rolling 1.0 m
+ROLLING with the frame on the stern, jib off
+  0.0 m: aft  251, front  -31 kg; mast from 4.7 to 20.8 m
+  1.0 m: aft  219, front    1 kg; mast from 3.7 to 19.8 m
+  2.0 m: aft  186, front   34 kg; mast from 2.7 to 18.8 m
+  3.0 m: aft  153, front   67 kg; mast from 1.7 to 17.8 m
+  4.0 m: aft  120, front  100 kg; mast from 0.7 to 16.8 m
+  5.0 m: aft   87, front  133 kg; mast from -0.3 to 15.8 m
+  6.0 m: aft   54, front  166 kg; mast from -1.3 to 14.8 m
+  6.7 m: aft   30, front  190 kg; mast from -2.1 to 14.0 m
+HARDTOP, roller on the hardtop over its posts, 6.0 kN in a wake: sag 61 mm; plywood skin 10 MPa (x2.9, at 10.53, -0.03); timber 26 MPa (x3.2, at 10.46, 0.02); foam 0.09 MPa (x12.4)
+ROLLERS, worst case jib on, in a wake: 4.8 kN on the aft pair, 2.8 kN each; axle 25 mm: 64 MPa; mast climbs out of the V at 30 degrees of steady heel
+STERN FRAME, two legs 50 x 3 mm aluminium and a strut to the hardtop: legs -3.9 and -2.7 kN, strut -0.6 kN (minus = push); leg 2.1 m long buckles at 20 kN
+HOLD-DOWN roller over the heel: 1.1 kN in a wake with the jib on, 0.5 with it off
+PULL to roll: rollers 197 N, bow 3 degrees down or up 131 N, together 328 N (74 lb)
+  hitch the winch rope at least 3.3 m up from the heel for the last part: the heel ends 2.1 m ahead of the bow, past the winch
+SIDE POSTS, guy 3.9 kN (10 degrees, 20 kn), tubes 48 x 3 mm
+  mast  0 deg: two legs alone bend to 166 MPa; with a brace to the roof edge: legs   4.5 and  -3.3, brace  -1.3 kN, 11 MPa; longest leg buckles at 30 kN
+  mast 45 deg: two legs alone bend to 166 MPa; with a brace to the roof edge: legs   4.4 and  -0.5, brace  -0.9 kN, 10 MPa; longest leg buckles at 30 kN
+  mast 90 deg: two legs alone bend to 166 MPa; with a brace to the roof edge: legs   1.8 and   2.9, brace  -0.8 kN, 7 MPa; longest leg buckles at 30 kN

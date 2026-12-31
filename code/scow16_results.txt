@@ -1,0 +1,35 @@
+PLATE MODEL against the exact square plate: sag 1.000, stress 0.994 (1 = same)
+Float upside down: 6.7 kPa if the whole boat, 8,963 kg, rests on 13.2 m2 of roof
+(x2.5 = breaks at 2.5 times this load)
+ROOF AS DRAWN: 12 mm plywood, beams 38 mm deep
+  upside down, floating on the roof, 7 kPa: sag 216 mm; plywood and small beams 109 MPa (x0.3, at 4.97, -0.02); timber 85 MPa (x1.0, at 6.75, 0.02); windows 26 MPa (x2.7, at 6.46, -0.28)
+  two people, 150 kg each with a hard step [A]: sag 29 mm; plywood and small beams 12 MPa (x2.4, at 7.12, 0.70); timber 14 MPa (x6.2, at 6.83, 0.02); windows 5 MPa (x14.1, at 7.07, 0.28)
+  raising the mast, 2.2 kNm at the tabernacle: sag 32 mm; plywood and small beams 35 MPa (x0.8, at 5.21, 0.02); timber 16 MPa (x5.2, at 5.35, 0.02); windows 6 MPa (x11.9, at 4.53, -0.28)
+  jib sheet track, 5.7 kN up: sag 20 mm; plywood and small beams 22 MPa (x1.3, at 4.74, 0.79); timber 18 MPa (x4.6, at 4.66, 0.79); windows 7 MPa (x9.7, at 4.47, 0.28)
+ROOF 50 mm SANDWICH: 6 mm plywood, 38 mm foam, 6 mm plywood; flush beams between windows
+  upside down, floating on the roof, 7 kPa: sag 140 mm; plywood skin 31 MPa (x0.9, at 4.97, -0.02); timber 57 MPa (x1.5, at 6.75, -0.02); windows 14 MPa (x5.0, at 6.66, -0.28); foam 3.21 MPa (x0.4)
+  two people, 150 kg each with a hard step [A]: sag 16 mm; plywood skin 2 MPa (x11.9, at 6.87, 0.32); timber 9 MPa (x9.4, at 6.83, 0.02); windows 2 MPa (x37.6, at 6.92, 0.02); foam 0.07 MPa (x15.4)
+  raising the mast, 2.2 kNm at the tabernacle: sag 10 mm; plywood skin 4 MPa (x6.5, at 5.21, 0.02); timber 7 MPa (x12.0, at 5.35, 0.02); windows 3 MPa (x20.3, at 4.57, 0.22); foam 0.22 MPa (x5.2)
+  jib sheet track, 5.7 kN up: sag 8 mm; plywood skin 5 MPa (x6.2, at 4.74, 0.79); timber 13 MPa (x6.4, at 4.66, 0.79); windows 1 MPa (x48.0, at 4.57, 0.22); foam 0.38 MPa (x3.0)
+SANDWICH WITH RIBS 60 mm above the roof between windows, toilet walls carried up to the roof
+  upside down, floating on the roof, 7 kPa: sag 31 mm; plywood skin 9 MPa (x3.1, at 5.55, -0.66); timber 23 MPa (x3.6, at 6.51, 1.40); windows 6 MPa (x12.3, at 5.47, 0.02); foam 0.53 MPa (x2.2)
+  two people, 150 kg each with a hard step [A]: sag 4 mm; plywood skin 2 MPa (x17.6, at 7.12, 0.70); timber 3 MPa (x27.5, at 6.75, 0.02); windows 1 MPa (x106.8, at 6.92, -0.02); foam 0.05 MPa (x24.3)
+  raising the mast, 2.2 kNm at the tabernacle: sag 2 mm; plywood skin 4 MPa (x7.8, at 5.16, 0.02); timber 2 MPa (x34.5, at 5.35, 0.02); windows 0 MPa (x150.7, at 4.57, -0.23); foam 0.23 MPa (x4.9)
+  jib sheet track, 5.7 kN up: sag 3 mm; plywood skin 2 MPa (x16.1, at 4.57, 0.74); timber 6 MPa (x15.4, at 4.66, 0.79); windows 1 MPa (x111.9, at 4.53, 0.28); foam 0.19 MPa (x6.1)
+HARDTOP, mainsheet 760 kg taken twice (15 kN up)
+  as drawn: posts 11.05 m, one block in the middle: sag 169 mm; plywood skin 23 MPa (x1.2, at 10.53, 0.02); timber 61 MPa (x1.4, at 10.46, 0.02); foam 1.21 MPa (x1.0)
+  posts moved to 10.45 m under a cross beam, one block in the middle: sag 153 mm; plywood skin 25 MPa (x1.1, at 10.53, 0.02); timber 66 MPa (x1.3, at 10.46, -0.03); foam 0.23 MPa (x4.9)
+  posts at 10.45 m, two blocks 1.2 m off the middle: sag 38 mm; plywood skin 5 MPa (x5.3, at 10.53, 1.12); timber 16 MPa (x5.2, at 10.46, 1.17); foam 0.08 MPa (x13.6)
+SIDE POSTS: a breaking wave on the side, 10 kPa [A] on windows 1.45 m wide and 0.75 m high
+  bending in one post 1.02 kNm
+  timber 70 wide x 30 mm deep, as drawn    97 MPa (x0.9)
+  timber 70 x 80 mm                        14 MPa (x6.2)
+  aluminium box 70 x 50 x 5 mm             62 MPa (x3.5)
+MAST POST: aluminium tube 110 x 6 mm, 2.0 m: load 85 kN [104 kNm over 2.30 m plus 40 kN of forestay and halyards A]; 43 MPa; buckles at 5.4 times
+FRONT WINDOWS, two, hinged at the top, opening outward
+  15 deg: lower edge 0.22 m out, opening 0.34 m2; air through the cabin with the saloon door open, wind 5 kn and pressure share 0.9 [A]: 0.49 m3/s, a 45 m3 cabin [A] changed every 93 s
+  30 deg: lower edge 0.45 m out, opening 0.68 m2; air through the cabin with the saloon door open, wind 5 kn and pressure share 0.9 [A]: 0.90 m3/s, a 45 m3 cabin [A] changed every 50 s
+  water at 10 kPa [A] pushes each window shut with 6.5 kN; upside down it is held shut the same way
+ADDED WEIGHT 114 kg {'ribs': 75, 'posts': 17, 'walls': 3, 'hardtop': 12, 'hinges': 8}
+  righting moment lost 1.7 kNm at 45 deg (of 104) and 2.4 at 90 (of 48); full weight about 9077 kg
+  rib with five 20 mm rope holes 15 mm above its middle keeps 95% of its stiffness

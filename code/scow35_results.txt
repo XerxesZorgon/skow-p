@@ -1,0 +1,32 @@
+BATTERIES: each pod at full power draws 339 A from its own bank of 4 packs: 85 A a pack, limit 100; with 3 kW for the house 100 A; both pods full: 33 kW, 60 minutes from full
+  one bank lost: the other runs one pod at full power, or both at half
+  port bank at 4.55 m, 7.0 m to its pod, copper 85 mm2: loses 0.98 V (2.0%), 331 W, 24 W a metre of cable
+  port bank at 4.55 m, 7.0 m to its pod, copper 107 mm2: loses 0.78 V (1.6%), 263 W, 19 W a metre of cable
+  starboard bank at 7.38 m, 4.0 m to its pod, copper 85 mm2: loses 0.56 V (1.2%), 189 W, 24 W a metre of cable
+  starboard bank at 7.38 m, 4.0 m to its pod, copper 107 mm2: loses 0.44 V (0.9%), 150 W, 19 W a metre of cable
+  cable 107 mm2 at 1.2 kg a metre [A]: 26 kg, with fuses, switches and cross-over switch 34
+POD MOUNT: a log pushing with 10 kN at the propeller [A] bends the mount with 5.5 kNm. From ahead: two stringers 15 MPa (x3.1); from the side, if turned, on three stringers: 20 MPa (x2.4); plywood pad 36 mm on the 18 mm bottom, 0.85 x 0.60 m: 9 MPa (x3.0); four bolts M10: 216 MPa of 450 (x2.1)
+SOLAR: hardtop 3 framed panels 1200 W, 5.9 m2; roof 10 bendable 820 W, 4.7 m2, 8% lost to heat [A]; together 1954 W against 2877 assumed since loop 17: 6.1 kWh a day against 9.0
+  all framed at the same size would weigh 174 kg, not the 90 in the list
+  battery flat at least once in a month at anchor, 4.5 / 6.5 kWh a day: average sun 6% / 60% (was 1 / 19), winter 46% / 100% (was 7 / 69)
+LOOP 35                            10313 kg | centre of gravity 6.42 m from bow, +0.48 m high | +20 mm deeper at the bow, +71 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 70 / 95 / 111 / 103 / 43 kNm, stops at 114 deg
+  plywood cuts kept 46 kg, three equipment cuts 75, pods +18, cables +34, pads +20, solar panels -1 (before 8% growth)
+UNDER MOTOR
+  3 kn, calm: both pods 0.9 kW, 115 nm on 33 kWh, 38.5 h; one pod alone 1.0 kW; two rim drives 1.0 kW
+  4 kn, calm: both pods 2.2 kW, 59 nm on 33 kWh, 14.7 h; one pod alone 2.5 kW; two rim drives 2.5 kW
+  5 kn, calm: both pods 5.0 kW, 33 nm on 33 kWh, 6.6 h; one pod alone 5.7 kW; two rim drives 5.7 kW
+  6 kn, calm: both pods 10.2 kW, 19 nm on 33 kWh, 3.2 h; one pod alone 11.9 kW; two rim drives 11.9 kW
+DRAG UNDER SAIL at 7 kn, pair of pods, of 3162 N for the hull: folding 120 N (4%), fixed 617 N (20%), rim 762 N (24%)
+   10362 kg, two pods 15 kW                           wind ahead: 0 kn 6.1 to 7.0; 10 kn 5.5 to 6.4; 15 kn 4.9 to 5.9; 20 kn 4.1 to 5.1; 25 kn 3.0 to 4.1; 30 kn 1.5 to 2.4
+   10362 kg, one of them failed                       wind ahead: 0 kn 5.0 to 5.8; 10 kn 4.1 to 4.8; 15 kn 3.1 to 3.9; 20 kn 1.7 to 2.3; 25 kn 0.0 to 0.0; 30 kn 0.0 to 0.0
+   10362 kg, two pods 7.5 kW (before)                 wind ahead: 0 kn 5.1 to 6.0; 10 kn 4.2 to 5.1; 15 kn 3.3 to 4.3; 20 kn 2.0 to 3.0; 25 kn 0.0 to 0.5; 30 kn 0.0 to 0.0
+   10362 kg, one 7.5 kW                               wind ahead: 0 kn 4.1 to 4.7; 10 kn 2.8 to 3.4; 15 kn 1.3 to 1.8; 20 kn 0.0 to 0.0; 25 kn 0.0 to 0.0; 30 kn 0.0 to 0.0
+    8000 kg, two pods 15 kW                           wind ahead: 0 kn 6.3 to 7.2; 10 kn 5.6 to 6.6; 15 kn 5.0 to 6.1; 20 kn 4.1 to 5.3; 25 kn 3.0 to 4.1; 30 kn 1.6 to 2.5
+    8000 kg, one of them failed                       wind ahead: 0 kn 5.2 to 5.9; 10 kn 4.1 to 5.0; 15 kn 3.1 to 4.0; 20 kn 1.7 to 2.3; 25 kn 0.0 to 0.0; 30 kn 0.0 to 0.0
+    8000 kg, two pods 7.5 kW (before)                 wind ahead: 0 kn 5.2 to 6.1; 10 kn 4.2 to 5.3; 15 kn 3.3 to 4.4; 20 kn 2.0 to 3.0; 25 kn 0.0 to 0.5; 30 kn 0.0 to 0.0
+    8000 kg, one 7.5 kW                               wind ahead: 0 kn 4.1 to 4.8; 10 kn 2.8 to 3.4; 15 kn 1.3 to 1.8; 20 kn 0.0 to 0.0; 25 kn 0.0 to 0.0; 30 kn 0.0 to 0.0
+  wind of 25 kn on the standing boat: 1682 N; standing thrust of two 7.5 kW pods 1779 N
+TURNING a stopped boat at 70% thrust: holds against 44 kn of side wind, 31 with one failed
+CUTTING PLAN again: 297 pieces, sheets {'6': 31, '9': 38, '12': 68, '18': 34} = 171 (loop 31: 142); bottom frames 31.4 m2 of plywood in all layers, 250 kg with their timber edges and cleats (136 allowed)
+LAYOUT CHECK: 307 of 307 pieces placed; furthest over a sheet edge 1.0 mm; least gap between pieces 8.3 mm
+   pieces 307, sheets {'6': 31, '9': 38, '12': 68, '18': 34} = 171; to buy with 10% spare: {'6': 35, '9': 42, '12': 75, '18': 38} = 190; $29680 to 40001

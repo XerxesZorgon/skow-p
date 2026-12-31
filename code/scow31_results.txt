@@ -1,0 +1,22 @@
+BOTTOM, face grain across the boat: 23 pieces, 21 sheets alone, 62% used
+BOTTOM, face grain along the boat: 24 pieces, 22 sheets alone, 61% used
+PARTS: 269 pieces from 158 patterns, 276 m2
+  bilge strip joints, m from the bow centreline: layer 1 [ 0.51  1.62  2.74  5.09  7.46  9.81 12.09] | layer 2 [ 0.26  1.4   2.53  4.83  7.16  9.43 11.71] | least distance between joints of the two layers 0.21 m
+  side strip joints, m from the bow centreline: layer 1 [ 0.51  1.65  2.83  5.16  7.51  9.85 12.13] | layer 2 [ 0.27  1.43  2.56  4.92  7.28  9.67 11.94] | least distance between joints of the two layers 0.19 m
+   6 mm:  31 sheets, parts 67.4 m2, 73% used
+   9 mm:  25 sheets, parts 52.2 m2, 70% used
+  12 mm:  42 sheets, parts 75.5 m2, 60% used
+  18 mm:  44 sheets, parts 80.5 m2, 61% used
+  by group, m2: {'hull': 138.4, 'frames': 20.3, 'deck': 51.7, 'floors': 22.5, 'bulkheads': 22.4, 'keel cases': 20.3}
+  to buy with 10% spare: {6: 35, 9: 28, 12: 47, 18: 49} = 159 sheets, $25535 to 34168
+HULL SHELL from the plan, plywood 500 kg/m3: {'bottom': 638, 'bilge strips': 263, 'topsides': 180, 'transom': 38, 'frames in the bottom and bilges, 8 [A]': 85, 'seams': 202, 'fairing and paint': 144} total 1550 kg; weight list 1554 (1678 with its 8%)
+HULL SHELL from the plan, plywood 610 kg/m3: {'bottom': 705, 'bilge strips': 307, 'topsides': 208, 'transom': 44, 'frames in the bottom and bilges, 8 [A]': 94, 'seams': 202, 'fairing and paint': 144} total 1704 kg; weight list 1554 (1678 with its 8%)
+  seams to tape: 87 m, 1.6 kg a metre; stringers 169 kg
+  glass laminate 353 kg: about 177 kg of cloth and 177 kg of resin; coats and glue lines about 135 kg more
+LAYOUT CHECK: 269 of 269 pieces placed; furthest over a sheet edge 1.0 mm; least gap between pieces 8.3 mm
+ALL PLYWOOD 3.23 m3: 1615 kg at 500 kg/m3, 1970 at 610: 355 kg apart
+TURNING THE HULL: 2095 kg {'hull shell, primed': 1464, 'bulkheads and walls': 199, 'floor frames': 139, 'keel cases': 191, 'window frames, lower arches': 102}
+LOOP 31                             9983 kg | centre of gravity 6.41 m from bow, +0.49 m high | +12 mm deeper at the bow, +58 at the stern (against loop 11) | lists -0.7 deg | righting moment 18/30/45/60/90: 68 / 92 / 107 / 100 / 42 kNm, stops at 113 deg
+  bilge strip: the outer layer is 20 mm longer round the bow than the inner one
+  side strip: the outer layer is 19 mm longer round the bow than the inner one
+HOURS, own split [A]: 5200 [('jig, frames, bulkheads, stringers, keel cases', 700), ('hull panels, scarfs, seams, glass outside, fairing', 800), ('turn over; seams, glass and paint inside', 400), ('floors, tanks, batteries, pipes, cables', 700), ('deck, cockpit, cabin, windows, hardtop', 1000), ('furniture, galley, toilet, washing', 700), ('keels, rudders, pods, mast, deck gear', 500), ('painting, tests, launching', 400)]

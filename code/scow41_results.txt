@@ -1,0 +1,37 @@
+TRANSOM PANEL, hinged at 0.50 m, 1.66 m wide. Shut, with the cockpit filled by a wave:
+  top at 0.77 m: platform 0.27 m deep; 3.6 t stays aboard until the slots empty it; worst damage leaves the rim 0.67 m above the sea; following sea 28 kPa on the shut panel x99.0
+  top at 1.10 m: platform 0.60 m deep; 6.5 t stays aboard until the slots empty it; worst damage leaves the rim 0.46 m above the sea; following sea 28 kPa on the shut panel x4.5
+  top at 1.25 m: platform 0.75 m deep; 7.9 t stays aboard until the slots empty it; worst damage leaves the rim 0.37 m above the sea; following sea 28 kPa on the shut panel x2.5
+  top at 1.40 m: platform 0.90 m deep; 9.2 t stays aboard until the slots empty it; worst damage leaves the rim 0.27 m above the sea; following sea 28 kPa on the shut panel x1.7
+  chosen: top 1.25, platform 1.66 x 0.75 m, 0.43 m above the sea at the stern. Two people on the outer edge, 3 kN with bounce [A]: outer edge x2.1; ropes pull 3.8 kN together, one alone, 6 mm Dyneema of 30 kN [A], x8; hinge line pushed forward with 2.5 kN, three hinges of two M8 bolts: plywood 12 + 18 mm pad x15
+  water inside pushes the shut panel out with 1.9 kN; two latches at the top, M8, x18
+  panel 20.5 kg, hinges, ropes, latches 3, folding ladder 3 [A]
+WINDSCREEN PANES that tilt up: 0.65 m2, 14.7 kg with an aluminium frame 30 x 20 x 2 mm
+  boat upside down, 5 kPa outward [A], plus the seal squeezed with 0.4 N a mm [A]: 3.3 + 1.3 kN; two hinges above, two latches below, 2.20 kN each if one side takes half as much again; M8 pin x12, M6 screws in the frame, two each, x4.9
+  frame between latches 0.61 m apart: 30 x 20 mm x2.1, bows 0.93 mm under the seal alone; 40 x 30 mm x4.7, bows 0.28 mm
+  held open in 15 kn: wind 29 N on the pane, each of two struts 113 N
+  held open in 25 kn: wind 79 N on the pane, each of two struts 147 N
+  held open in 35 kn: wind 156 N on the pane, each of two struts 197 N
+  wave on the shut pane, 20 kPa: 13.1 kN goes into the rebate all round, 4.0 kN a metre, not into the hinges; on a 15 mm wide seat 0.27 MPa
+LIGHTNING. Stroke energy per ohm 2.5 MJ (ordinary bad case) and 10 MJ (extreme) [A, IEC classes from memory]; the current rises 10 kA in a microsecond [A]
+  copper 4 AWG, 21 mm2 warms by 29 and 139 degrees; 0.21 kg a metre
+  copper 2 AWG, 34 mm2 warms by 11 and 48 degrees; 0.34 kg a metre
+  the carbon tube itself, about 7.3 mOhm a metre [A], would warm by 1.9 degrees over its whole wall; the harm is done where the current enters and leaves, so both ends need metal
+  between saloon roof and sea, 2.9 m: 1 microhenry a metre x 10 kA a microsecond = 29 kV
+  spark distance from the post by the building rule 0.06 x length: 0.17 m in air, 0.35 m through wood [A]; distances: battery 1, port 0.38 m, water tank 0.37 m, helm console, inside wheel 0.55 m, keel heads and rams 1.40 m, shroud fittings 2.50 m, drives 4.80 m
+  parts: {'copper down the mast, 16.5 m of 4 AWG': 3.5, 'post foot to plate, 1.2 m of 2 AWG, sealed at the floor': 0.5, 'ground strip 1.55 m x 60 x 5 mm copper': 4.2, 'bonds, 14 m of 6 AWG to chainplates, forestay, tank, keel heads': 1.9, 'tip, lugs, bolts, disconnect at the tabernacle': 1.5} 11.5 kg; strip area 0.093 m2 (one square foot is 0.093)
+THROUGH THE WALLS. Leak with 0.30 m of water on one side; the small pump in each space moves 2.3 m3/h
+  power cables 107 mm2, two, in a 60 mm hole, unsealed       11.2 m3/h
+  the same, sealing compound with a 1 mm gap                 1.0 m3/h
+  bilge hose 25 mm without a non-return valve                2.6 m3/h
+  8 mm limber hole left open                                 0.3 m3/h
+  wire bundle 20 mm in a 30 mm hole                          2.1 m3/h
+  16 passages in four walls; glands and compound 1.9 kg
+LOOP 41, nothing taken out         10648 kg | centre of gravity 6.40 m from bow, +0.49 m high | +36 mm deeper at the bow, +76 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 72 / 97 / 114 / 105 / 45 kNm, stops at 114 deg
+less: paint without yacht-quality filling 10594 kg | centre of gravity 6.40 m from bow, +0.48 m high | +34 mm deeper at the bow, +75 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 72 / 97 / 114 / 105 / 45 kNm, stops at 114 deg
+less: no linings on roof and sides 10605 kg | centre of gravity 6.40 m from bow, +0.48 m high | +34 mm deeper at the bow, +76 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 72 / 97 / 114 / 106 / 45 kNm, stops at 114 deg
+less: Dyneema shrouds            10624 kg | centre of gravity 6.40 m from bow, +0.47 m high | +35 mm deeper at the bow, +76 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 73 / 98 / 115 / 107 / 47 kNm, stops at 115 deg
+less: plain shower               10630 kg | centre of gravity 6.40 m from bow, +0.49 m high | +35 mm deeper at the bow, +77 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 72 / 97 / 114 / 105 / 45 kNm, stops at 114 deg
+less: two sheet winches          10630 kg | centre of gravity 6.39 m from bow, +0.48 m high | +37 mm deeper at the bow, +74 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 72 / 97 / 114 / 105 / 45 kNm, stops at 114 deg
+shrouds, shower and winches      10589 kg | centre of gravity 6.40 m from bow, +0.46 m high | +35 mm deeper at the bow, +74 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 72 / 98 / 115 / 107 / 47 kNm, stops at 115 deg
+  added: {'loop 40: walls beside the step to 0.95 m': 12.3, 'loop 40: higher boards at step and cockpit door': 7.8, 'loop 40: transom opening, edge timbers': 3.1, 'loop 41: transom panel, hinges, ropes, ladder': 26.5, 'loop 41: lightning': 11.5, 'loop 41: glands in the walls': 1.9, 'loop 41: windscreen frames, struts, beyond the 8 kg of hinges': 5.6}

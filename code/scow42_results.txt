@@ -1,0 +1,27 @@
+RECESSED PANEL: 1.66 x 0.745 m, 55 mm thick, lies flush between the transom and the aft wall of the steering step (15 mm), which becomes the back of the recess. Down: top 0.49 m above the sea at the stern, reaches 0.75 m behind the transom
+  back of the recess, 0.27 m high, following sea 28 kPa: x6.2
+  lower stern between the panel and the slots, a box 70 mm deep and 0.27 m high on both sides: x2.4
+DRAINS: slots above the floor 0.176 m2, three ducts below it 0.078 m2 (0.46, 0.46 and 0.19 m wide, 71 mm high)
+  slots only                               from 7.9 t to 0.3 t in 26 s
+  slots and ducts                          from 7.9 t to 0.3 t in 18 s
+  ducts only, slots blocked by rubbish     from 7.9 t to 0.3 t in 55 s
+  one rope bag over half of everything     from 7.9 t to 0.3 t in 35 s
+  one side channel, 102 x 65 mm, carries 2.6 l/s before it overflows on to the floor; rain of 100 mm an hour on the cockpit is 0.31 l/s; a 100-litre splash is gone in about 20 s
+  trench: grating 0.47 m2, 60% open [A], against 0.078 m2 of ducts
+WITH THE BOAT HEELED: sea at the lee ends of the outlets, m above their lower edge (minus = clear)
+   0 deg: middle duct -0.20, outer duct -0.20, outer slot -0.28, floor corner at the helm -0.28
+   5 deg: middle duct -0.19, outer duct -0.14, outer slot -0.20, floor corner at the helm -0.18
+  10 deg: middle duct -0.19, outer duct -0.11, outer slot -0.13, floor corner at the helm -0.10
+  15 deg: middle duct -0.22, outer duct -0.09, outer slot -0.08, floor corner at the helm -0.04
+  20 deg: middle duct -0.26, outer duct -0.09, outer slot -0.04, floor corner at the helm +0.01
+SEAT LIDS over the drives, opening 0.62 x 0.42 m, cockpit full, 0.65 m of water over the seat: 1.7 kN pushes the lid on to its seal; 18 mm plywood x18; person on it, 1.5 kN: x6.5
+  water past the lid in the 30 s the cockpit takes to drain: no seal, 5 mm gap: 669 l; worn seal, 0.5 mm: 67 l
+  the space under the seats must breathe: one 75 mm pipe a side to a cowl under the hardtop, above 1.6 m
+STRUCTURE: new bearer 45 x 70 mm beside each channel x6.3; bearers notched 23 mm at the door x3.2; pedestal cross pieces moved below the channel, unchanged x2.4
+  25 mm glass grating over the trench, 0.19 m span, heel of 1.5 kN on six bars 6 mm thick [A]: x8 of 150 MPa [A]
+LOOP 42                            10709 kg | centre of gravity 6.42 m from bow, +0.48 m high | +32 mm deeper at the bow, +84 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 72 / 98 / 115 / 106 / 45 kNm, stops at 114 deg
+  added: {'gratings 1.4 m2 at 11 kg [A]': 15.2, 'channels, trench, ducts, plywood': 32.2, 'bearers beside the channels': 9.7, 'recess sides and ledge, less transom cut away': -2.3, 'seat lids, seals, latches, vent pipes': 11.6, 'less: floor cut away under the gratings': -9.1} sum 57.3
+LAYOUT CHECK: 421 of 421 pieces placed; furthest over a sheet edge 1.0 mm; least gap between pieces 8.3 mm
+CUTTING PLAN v8g: 114 new pieces, 27.7 m2; all pieces 421, sheets {'6': 32, '9': 38, '12': 71, '18': 36} = 177; to buy with 10% spare {'6': 36, '9': 42, '12': 79, '18': 40} = 197; $30869 to 41607
+  used: {'6': '74%', '9': '64%', '12': '56%', '18': '70%'}
+  of these new since v8f: 47 pieces, 9.4 m2

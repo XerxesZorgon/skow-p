@@ -1,0 +1,52 @@
+WORST CASE, tip stuck and boat pushed sideways: 36 kN at the tip, 81 kNm at the skin, pads 145 kN at the top and 180 kN at the skin
+BUCKLING of the fin box faces, 334 mm between webs
+  10 mm at the skin              stress 311 MPa, buckles at 378 (thin plate formula 648): x1.22
+  6.5 mm at the step (loop 19)   stress 285 MPa, buckles at 267 (thin plate formula 274): x0.93
+  8 mm at the step (now)         stress 245 MPa, buckles at 332 (thin plate formula 415): x1.36
+FATIGUE, 10.8 million waves; largest range in the life = +-(one keel takes all, x2); damage must stay under 0.5
+  skin, plate with only lengthwise welds, ground (class 90)    range 230 MPa, damage 0.26
+  skin, with any crosswise fillet weld (class 63)              range 230 MPa, damage 0.74
+  step in the faces, butt weld, ground (class 80)              range 81 MPa, damage 0.02
+  head plates to box, crosswise fillet (class 63)              range 123 MPa, damage 0.11
+  same, head plates 12 mm                                      range 86 MPa, damage 0.04
+  same, 8 mm plates slotted in, lengthwise welds (class 71)    range 123 MPa, damage 0.08
+JOINTS between keel gear and hull
+  edge of the slot, crushing: 18 mm bottom alone                       30.4 MPa, strength 20: x0.7  <-- too weak
+  same with 36 mm of doubler round the pivot                           10.1 MPa, strength 20: x2.0
+  frame web near the case, 24 mm, shear                                 5.0 MPa, strength 8: x1.6
+  same, 36 mm within 0.5 m of the case                                  3.4 MPa, strength 8: x2.4
+  frame to bottom, glue under 75 mm glass tape both sides, shear        0.8 MPa, strength 4: x5.0
+  same, glass itself, 3 mm a side at 45 degrees, shear                 20.1 MPa, strength 90: x4.5
+  strap over the slot, 120 x 6 mm steel, tension                      100.5 MPa, strength 460: x4.6
+  strap to frame flange, 400 mm lap, glue shear on 90 mm                2.0 MPa, strength 4: x2.0
+  same, the 90 mm lap allowed in loop 19                                8.9 MPa, strength 4: x0.4  <-- too weak
+  shaft as tie between the case walls, tension                         17.9 MPa, strength 460: x25.6
+  bolts of each bearing block, 8 x M12                                134.3 MPa, strength 450: x3.4
+  bearing block to case wall in a grounding, glue 200 x 300 mm          0.8 MPa, strength 4: x5.2
+  same, boat dropped on one keel                                        1.2 MPa, strength 4: x3.3
+  foot of the case wall, 20 kPa inside, glass tape tension             14.8 MPa, strength 120: x8.1
+  folded keel, boat heeled 60 deg, on foam: pad 300 x 60 mm             0.6 MPa, strength 1: x1.7
+  same, on a solid plywood strip                                        0.6 MPa, strength 8: x13.3
+WEIGHT put back, kg: {'steel boxes in the fins': 12.3, 'floor frames': 18.7, 'keel case walls and tops': 57.0, 'steel cradles at the pivots': 20.4} together 108
+  keel gear: loop 9 1016, loop 19 816, now 925
+LOOP 20, no diesel, 41 kWh          9525 kg | centre of gravity 6.36 m from bow, +0.40 m high | +9 mm deeper at the bow, +33 at the stern (against loop 11) | lists -0.9 deg | righting moment 18/30/45/60/90: 68 / 93 / 109 / 103 / 48 kNm, stops at 117 deg
+MOTORING, battery kW and range on 33 kWh usable
+  flat calm                          3 kn: 0.9 kW, 110 nm | 4 kn: 2.3 kW, 57 nm | 5 kn: 5.1 kW, 32 nm | 6 kn: 10.5 kW, 19 nm
+  15 kn head wind, sheltered water   3 kn: 3.0 kW, 33 nm | 4 kn: 5.4 kW, 24 nm | 5 kn: 9.6 kW, 17 nm | 6 kn: 16.6 kW, 12 nm
+  20 kn head wind, chop              3 kn: 4.5 kW, 22 nm | 4 kn: 7.9 kW, 17 nm | 5 kn: 13.4 kW, 12 nm | 6 kn: 22.6 kW, 9 nm
+GREAT LOOP, Alton to Paducah, 216 nm, no shore power, mast down, 8 h a day, 80% of the sun [A], 4.5 kWh a day aboard
+  41 kWh, 3.0 kn through the water: 59 h, 52 kWh; 7.3 days under way + 0.0 days waiting for sun = 7.3 days
+  41 kWh, 3.5 kn through the water: 49 h, 74 kWh; 6.2 days under way + 9.3 days waiting for sun = 15.4 days
+  41 kWh, 4.0 kn through the water: 43 h, 100 kWh; 5.4 days under way + 19.8 days waiting for sun = 25.2 days
+  41 kWh, 5.0 kn through the water: 35 h, 179 kWh; 4.4 days under way + 50.7 days waiting for sun = 55.1 days
+  51 kWh, 3.0 kn through the water: 59 h, 52 kWh; 7.3 days under way + 0.0 days waiting for sun = 7.3 days
+  51 kWh, 3.5 kn through the water: 49 h, 74 kWh; 6.2 days under way + 6.2 days waiting for sun = 12.3 days
+  51 kWh, 4.0 kn through the water: 43 h, 100 kWh; 5.4 days under way + 16.7 days waiting for sun = 22.1 days
+  51 kWh, 5.0 kn through the water: 35 h, 179 kWh; 4.4 days under way + 47.6 days waiting for sun = 52.0 days
+  fastest mix: 3 kn down the Mississippi, 4 kn up the Ohio
+    41 kWh battery: 66 kWh needed, 6.0 days under way + 6.3 waiting
+    51 kWh battery: 66 kWh needed, 6.0 days under way + 3.2 waiting
+  a small diesel set on deck for this leg, at 4 kn: needs about 53 kWh = 18 L
+  currents 1.5 and -1.5 kn, 4 kn: 111 kWh, 29.4 days in all
+  currents 2.5 and -2.5 kn, 4 kn: 124 kWh, 34.4 days in all
+  currents 3.5 and -1.0 kn, 4 kn: 85 kWh, 19.7 days in all

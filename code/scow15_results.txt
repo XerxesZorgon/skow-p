@@ -1,0 +1,13 @@
+ROOF WINDOWS: 5, 0.60 m wide, 0.58 to 0.65 m long, 1.78 m2 together
+  acrylic 12 mm: one foot, 150 kg on a 100 mm circle [A], 17.8 MPa; 10 kPa of water [A] 16.3 MPa; 25 kg
+  acrylic 15 mm: one foot, 150 kg on a 100 mm circle [A], 11.4 MPa; 10 kPa of water [A] 10.5 MPa; 32 kg
+  heat let in with the sun overhead, 1000 W/m2, share passed 0.85 [A], clear: 1515 W
+  heat let in with the sun overhead, 1000 W/m2, share passed 0.45 [A], dark tint: 802 W
+SOLAR: hardtop 7.7 m2, roof before 8.0, roof now 5.9; total 15.7 to 13.6 m2 (13% less), about 438 W peak less at 210 W/m2 [A]
+LOOKING UP past the boom (0.35 m wide sail bag on the middle line, 3.0 to 3.4 m up [A]); share of the roof windows' width that is free of it
+  sofa, seated                     100%
+  table, seated nearer the middle  85%
+  standing in the middle           77%
+  standing at the galley           100%
+TWO STEPS: rises of 0.225 m; headroom at 3.60 / 3.90 / 4.15 m from the bow 2.25 / 2.41 / 2.44; opening in the saloon floor 0.66 x 0.25 m
+BOW STORAGE: starboard door 0.48 x 1.00 m, port door 0.58 x 0.80 m; crouching height over the starboard locker 1.24 m, over the port one 0.94 m

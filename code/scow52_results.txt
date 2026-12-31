@@ -1,0 +1,22 @@
+HEEL AT WHICH THE OUTLET GOES UNDER, full load, keels down
+   side deck, port (now)                                                          67 deg
+   side deck, starboard (now)                                                     66 deg
+   roof, 0.70 m off the middle, both (new), port side down                        116 deg
+   the same, starboard side down                                                  148 deg
+   vents of the drive space, under the hardtop, 1.60 m high, 1.46 m off [A]       90 deg
+   the same at 2.35 m, against the cabin wall, 1.15 m off                         103 deg
+HEEL AT WHICH THE OUTLET GOES UNDER, full load, keels raised
+   side deck, port (now)                                                          67 deg
+   side deck, starboard (now)                                                     66 deg
+   roof, 0.70 m off the middle, both (new), port side down                        116 deg
+   the same, starboard side down                                                  148 deg
+   vents of the drive space, under the hardtop, 1.60 m high, 1.46 m off [A]       90 deg
+   the same at 2.35 m, against the cabin wall, 1.15 m off                         103 deg
+BANK 1 now: pipe 3.2 m, 6 bends; back pressure: one cell in a minute 4 Pa, a pack in ten minutes 9, a typical pack in one minute 136 (5.0 m/s), the most gas in one minute 906 (13.0 m/s)
+BANK 1 new: pipe 2.7 m, 2 bends; back pressure: one cell in a minute 3 Pa, a pack in ten minutes 6, a typical pack in one minute 95 (5.0 m/s), the most gas in one minute 636 (13.0 m/s)
+BANK 2 now: pipe 3.5 m, 8 bends; back pressure: one cell in a minute 4 Pa, a pack in ten minutes 11, a typical pack in one minute 156 (5.0 m/s), the most gas in one minute 1042 (13.0 m/s)
+BANK 2 new: pipe 5.1 m, 6 bends; back pressure: one cell in a minute 4 Pa, a pack in ten minutes 10, a typical pack in one minute 150 (5.0 m/s), the most gas in one minute 1004 (13.0 m/s)
+BOX: 1004 Pa on a lid of 0.65 x 0.65 m is 424 N; 6 mm plywood sees 3.39 MPa
+FLOOR FRAMES at 6.03 and 6.73 m: a hole of 100 mm in a web about 0.77 m high: shear x2.6 to x2.3; keep it 0.15 m from the flange
+WEIGHT +2.4 kg before growth (stainless pipe 90 x 0.6 mm, 1.25 kg/m [A], hoods and collars 1)
+LOOP 51                            10519 kg | centre of gravity 6.41 m from bow, +0.47 m high | +28 mm deeper at the bow, +76 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 72 / 97 / 114 / 105 / 45 kNm, stops at 114 deg

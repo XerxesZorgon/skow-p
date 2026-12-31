@@ -1,0 +1,29 @@
+SINCE LOOP 20 (with growth): {'safety and strength': 750, 'windows': 145, 'mast and its gear': 152, 'rudders and steering': 80, 'two drives and cables': 100, 'anchor gear, fenders': 114, 'taken out': -237} sum 1105; rest of the list 7525 + lead 2000
+LIST AGAINST THE MODEL, kg:
+  beams, stiffeners and webs of loop 33                    list  272, drawn  211: -61
+  tabernacle; chainplates and old crutches counted twice   list   90, drawn   75: -15
+  walls under the floors                                   list   39, drawn   65: +26
+  battery boxes                                            list   26, drawn   41: +15
+  coaming, board and sill                                  list    9, drawn   13: +4
+  step over the steering bar, never on the list            list    0, drawn   22: +22
+  two line consoles, never on the list                     list    0, drawn   11: +11
+  together +2 kg
+CUTS THAT COST NOTHING ON BOARD:
+  step beam under the mast 200 to 144 mm       -17 kg  bottom x2.1 to x2.1, beam x2.9 to x3.0, crushing x7
+  tabernacle cheeks 22 to 14 mm                -18 kg  4 kN sideways at the pin [A]: x5.5 to x2.2
+  five roof windows 15 to 12 mm                -6 kg  20 kPa x6.4 to x4.1, hard step of 300 kg x3.7 to x2.4
+  lighter watermaker, 22 kg for 30 L/h         -13 kg  maker's figure from trimaran loop 17, not checked again
+  bottom under the mast, 200 and 144 mm: {'frame 4.15': (np.float64(3.9), np.float64(3.9)), 'frame 4.42': (np.float64(12.0), np.float64(12.7)), 'step beam': (np.float64(2.9), np.float64(3.0)), 'frame 5.02': (np.float64(2.1), np.float64(2.1)), 'frame 5.39': (np.float64(2.8), np.float64(2.8)), 'frame 5.85': (np.float64(5.7), np.float64(5.7)), 'frame 6.45': (np.float64(20.0), np.float64(20.0)), 'stringer': (np.float64(2.3), np.float64(2.3))}
+  together -55 kg
+LOOP 38                            10630 kg | centre of gravity 6.37 m from bow, +0.49 m high | +44 mm deeper at the bow, +68 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 72 / 97 / 114 / 105 / 44 kNm, stops at 113 deg
+LOOP 39                            10573 kg | centre of gravity 6.39 m from bow, +0.48 m high | +36 mm deeper at the bow, +72 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 72 / 97 / 114 / 105 / 45 kNm, stops at 114 deg
+and all seven choices            10345 kg | centre of gravity 6.39 m from bow, +0.45 m high | +28 mm deeper at the bow, +65 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 71 / 97 / 114 / 106 / 47 kNm, stops at 115 deg
+a boat of 9,525 kg (as loop 20)   9525 kg | centre of gravity 6.40 m from bow, +0.41 m high | -0 mm deeper at the bow, +42 at the stern (against loop 11) | lists -0.7 deg | righting moment 18/30/45/60/90: 68 / 92 / 108 / 103 / 48 kNm, stops at 117 deg
+  sailing, LOOP 38: 10 kn at 50 deg: 5.6 kn, heel 6; 15 kn at 50 deg: 6.9 kn, heel 11; 18 kn at 50 deg: 7.2 kn, heel 15; 10 kn at 95 deg: 7.0 kn, heel 5; 15 kn at 95 deg: 8.4 kn, heel 9; 20 kn at 120 deg: 9.5 kn, heel 3
+  sailing, LOOP 39: 10 kn at 50 deg: 5.6 kn, heel 6; 15 kn at 50 deg: 6.9 kn, heel 11; 18 kn at 50 deg: 7.2 kn, heel 15; 10 kn at 95 deg: 7.0 kn, heel 5; 15 kn at 95 deg: 8.4 kn, heel 9; 20 kn at 120 deg: 9.5 kn, heel 3
+  sailing, all choices: 10 kn at 50 deg: 5.6 kn, heel 6; 15 kn at 50 deg: 6.9 kn, heel 11; 18 kn at 50 deg: 7.2 kn, heel 15; 10 kn at 95 deg: 7.0 kn, heel 5; 15 kn at 95 deg: 8.4 kn, heel 9; 20 kn at 120 deg: 9.6 kn, heel 3
+  sailing, loop 20 weight: 10 kn at 50 deg: 5.7 kn, heel 6; 15 kn at 50 deg: 7.0 kn, heel 12; 18 kn at 50 deg: 7.2 kn, heel 16; 10 kn at 95 deg: 7.1 kn, heel 5; 15 kn at 95 deg: 8.6 kn, heel 10; 20 kn at 120 deg: 9.8 kn, heel 4
+CUTTING PLAN again: 297 pieces, sheets {'6': 31, '9': 38, '12': 71, '18': 36} = 176 (loop 31: 142); bottom frames 31.4 m2 of plywood in all layers, 250 kg with their timber edges and cleats (136 allowed)
+LAYOUT CHECK: 374 of 374 pieces placed; furthest over a sheet edge 1.0 mm; least gap between pieces 8.3 mm
+CUTTING PLAN v8f: 67 new pieces, 18.3 m2; all pieces 374, sheets {'6': 31, '9': 38, '12': 71, '18': 36} = 176; to buy with 10% spare {'6': 35, '9': 42, '12': 79, '18': 40} = 196; $30770 to 41462
+  used: {'6': '73%', '9': '63%', '12': '55%', '18': '67%'}

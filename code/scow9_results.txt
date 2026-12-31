@@ -1,0 +1,49 @@
+PLYWOOD, least dry bend radius (APA TT-003A) against the hull
+  bilge strip, 2 x 9 mm: tightest 2.00 m; grain across bend needs 0.91 (margin 2.2), grain along needs 2.44 (margin 0.82); too tight for grain along within 0.68 m of the bow centreline
+     one thick layer instead (18 mm): across 3.66, along 6.10
+  side strip, 2 x 6 mm: tightest 1.34 m; grain across bend needs 0.61 (margin 2.2), grain along needs 1.52 (margin 0.88); too tight for grain along within 0.70 m of the bow centreline
+     one thick layer instead (12 mm): across 1.83, along 3.66
+  bottom, 18 mm: tightest 7.44 m; grain along the hull needs 6.10 (margin 1.22)
+
+KEEL one side: 1188 kg, centre 1.76 m from pivot; steel box 260 cm3, 63.3 kg/m; parts [1000, 95, 71, 22]
+  moment to lift it near folded: 20.3 kNm
+  most the hull can push back with: 105.1 kNm
+  sailing, one keel takes all, x2    side  28.0 kN | moment at skin  30.0 kNm, fin  117 MPa (yield/3.9) | pads top   53, low   82 kN | pin   12 kN, shaft    7 MPa, bearing  1.0 MPa | ram   0 kN
+  knockdown to 90 deg, x2            side  23.3 kN | moment at skin  36.5 kNm, fin  140 MPa (yield/3.3) | pads top   65, low   88 kN | pin    0 kN, shaft    0 MPa, bearing  0.0 MPa | ram   0 kN
+  tip stuck, boat pushed sideways    side  33.2 kN | moment at skin  75.3 kNm, fin  289 MPa (yield/1.6) | pads top  134, low  168 kN | pin    0 kN, shaft    0 MPa, bearing  0.0 MPa | ram   0 kN
+  dropped on one tip, x1.5           side   0.0 kN | moment at skin   0.0 kNm, fin   16 MPa (yield/29.0) | pads top    0, low    0 kN | pin  129 kN, shaft   76 MPa, bearing 10.7 MPa | ram   0 kN
+  grounding, keel swings back        side   0.0 kN | moment at skin   0.0 kNm, fin    0 MPa (yield/-) | pads top    0, low    0 kN | pin   92 kN, shaft  218 MPa, bearing  7.7 MPa | ram  82 kN
+  grounding at 7 kn on one keel: energy 57 kJ; swinging keel takes 51 kJ, stops the boat from 6.6 kn; tip force 9.7 kN, 0.11 g; share of a sharp tip knock felt at the pivot 26%
+  sliding keel, stopping in 0.1/0.2/0.4 m: tip force kN [568, 284, 142]
+  roll 90 deg, bow 45 deg down: moment trying to fold the keel 0.0 kNm
+  roll 135 deg, bow 45 deg down: moment trying to fold the keel 10.3 kNm
+  roll 180 deg, bow 45 deg down: moment trying to fold the keel 14.5 kNm
+  ram 80 mm bore: lift at full fold 138 bar, relief 164 bar (on the rod side 269); stroke 489 mm; oil 2.5 L
+  fatigue at the skin: waves +-50% of 7.9 kN: range 32 MPa; tack to tack 65 MPa
+  floor frames (2 per keel): flange 67 kN each, spruce 60 x 120 mm 9.3 MPa; steel strap 120 x 10 56 MPa; steel rail 100 x 60 x 8 291 MPa; pads 330 x 100 mm 5.1 MPa
+
+FOIL hinge at [4.6   1.951 0.031] axis [ 0.453  0.243 -0.858] turns 104 deg; axis is 40 deg from square to the skin; strut 1.76 m
+  inner bearing at [4.405 1.847 0.399] | strut buckles at 121 kN
+  steady, 18 kn wind                  6.7 kN | strut   -8.7 kN | stock  0.7 kNm   10 MPa | bearings: skin   7.5, inner   2.3, end thrust   2.5 kN | foil bending  1.8 kNm
+  10 kn, foil near stall (Cl 1.0)    19.4 kN | strut  -29.5 kN | stock  2.5 kNm   35 MPa | bearings: skin   7.6, inner   8.4, end thrust  11.8 kN | foil bending  5.3 kNm
+  19 kn surf, Cl 0.5                 35.0 kN | strut  -51.6 kN | stock  2.9 kNm   41 MPa | bearings: skin  18.9, inner   9.8, end thrust  19.6 kN | foil bending  9.6 kNm
+  slam flat on water at 3 m/s        33.0 kN | strut  -42.8 kN | stock  3.4 kNm   47 MPa | bearings: skin  37.1, inner  11.2, end thrust  12.2 kN | foil bending  9.1 kNm
+  pushed down, 10 kn, Cl -0.6       -11.6 kN | strut   12.6 kN | stock  3.9 kNm   54 MPa | bearings: skin  21.6, inner  13.0, end thrust   1.6 kN | foil bending  3.2 kNm
+  snagged, 5 kN aft at the tip        0.0 kN | strut  -21.0 kN | stock 22.0 kNm  308 MPa | bearings: skin  68.4, inner  73.4, end thrust  20.6 kN | foil bending  0.0 kNm
+  strut lever about the hinge axis 0.42 m; carbon caps 250 x 3 mm at 70 mm: 183 MPa
+
+WEIGHT, both sides, kg
+  steel boxes in the fins                        190
+  keel heads and tip brackets                    143
+  fin fairings                                    44
+  shafts, 100 mm                                  61
+  cranks, rams, pump, hoses                      112
+  bearings, seals, pads                           36
+  steel cradles at the pivots                     97
+  floor frames                                   173
+  keel case walls and tops                       160
+  new 1016, allowed before 624, extra 391; floats 13 mm deeper
+  lead 2000 kg: full weight 9152 kg, righting moment 18 deg 67.0, 45 deg 107.2, 90 deg 41.1, 120 deg -5.7 kNm
+  lead 1609 kg: full weight 8760 kg, righting moment 18 deg 61.7, 45 deg 96.5, 90 deg 30.0, 120 deg -13.8 kNm
+
+SLIDING KEEL instead:  {'rise': 1.49, 'draft': np.float64(1.09), 'top_above_saloon_floor': np.float64(1.33), 'top_off_centre': 0.82, 'lift_kN': 11.7}

@@ -1,0 +1,31 @@
+THRUST standing still, one drive at 15 kW: 2017 N [A], astern 80% of that [A]
+  one ahead, one astern, both at full: 4.5 kNm, holds the bow against 34 kn of side wind
+  one ahead, one astern, both at 70%: 3.2 kNm, holds the bow against 28 kn of side wind
+  one drive failed, the other at 70%: turns only one way, 1.8 kNm = 21 kn
+  spinning in calm: about 8 degrees a second once moving, half a turn in about 25 s [A]
+  with a 0.6 kN bow thruster added later: 37 kn; 40 kg
+   10362 kg, two ServoProp, 12 kW lasting             wind ahead: 0 kn 6.6 to 7.0; 10 kn 6.1 to 6.7; 15 kn 5.6 to 6.3; 20 kn 4.9 to 5.9; 25 kn 4.0 to 5.1; 30 kn 2.9 to 4.0
+   10362 kg, one alone, 12 kW                         wind ahead: 0 kn 5.5 to 6.1; 10 kn 4.7 to 5.4; 15 kn 3.9 to 4.7; 20 kn 2.7 to 3.5; 25 kn 1.0 to 1.5; 30 kn 0.0 to 0.0
+   10362 kg, two, 15 kW peak                          wind ahead: 0 kn 6.6 to 7.3; 10 kn 6.1 to 6.9; 15 kn 5.6 to 6.5; 20 kn 4.9 to 6.0; 25 kn 4.0 to 5.1; 30 kn 2.9 to 4.0
+  current at 12 kW: 250 A a drive, 62 A a battery pack of 100; at 15 kW 312 and 78
+BEAM ENDS: end glued to end grain only (counted as nothing), against a cleat 45 x 45 mm along the wall
+  foredeck beams, 45 x 70                    2.41 kN; two cleats 90 mm long, glue 0.19 MPa, timber across the grain 1.2 MPa: x6.7; 24 ends
+  cockpit bearers, 45 x 70                   3.08 kN; two cleats 90 mm long, glue 0.24 MPa, timber across the grain 1.5 MPa: x5.3; 36 ends
+  half beams of the side decks               3.12 kN; two cleats 90 mm long, glue 0.25 MPa, timber across the grain 1.5 MPa: x5.2; 20 ends
+  bow wall stiffeners, foot, bow flooded     4.04 kN; two cleats 90 mm long, glue 0.24 MPa, timber across the grain 2.0 MPa: x4.0; 8 ends
+  anchor wall stiffeners, foot               3.34 kN; two cleats 90 mm long, glue 0.26 MPa, timber across the grain 1.6 MPa: x4.9; 7 ends
+  bilge stringers at a frame                 8.42 kN; two cleats 90 mm long, glue 0.49 MPa, timber across the grain 4.2 MPa: x1.9; 26 ends
+  transom stiffeners                         5.50 kN; two cleats 90 mm long, glue 0.44 MPa, timber across the grain 2.7 MPa: x2.9; 12 ends
+  all cleats 24.2 kg
+ARCH FEET: 6.1 kNm and 10.8 kN at the foot; timber of the leg itself x1.5
+  plywood 18 mm, 150 wide (loop 32)    plate 47 MPa x0.4, glue x2.9, twelve weigh 15 kg
+  plywood 18 mm, 350 wide              plate 9 MPa x2.2, glue x8.0, twelve weigh 36 kg
+  aluminium 8 mm, 150 wide             plate 106 MPa x2.3, glue x2.4, twelve weigh 33 kg
+  aluminium 5 mm, 200 wide             plate 97 MPa x2.5, glue x3.3, twelve weigh 28 kg
+POSTS under the windscreen beam: 15.6 kN each. As drawn they stand on the 12 mm ledge beside the bed: x0.12
+  carried down to a block 70 x 120 mm across two bottom stringers: stringers x3.8, block x6.7; oak or steel cap 120 mm long on top: pressure on the beam x4.3; post as a column x2.3
+BILGE STRIP behind the frame at 11.10 m, 0.80 x 0.95 m, no stringer: x2.1
+  stiffener 45 x 70 mm along the middle, from the frame to the transom: panel x5.3, stiffener x3.3; the rudder shaft crosses at 11.50 m, 1.70 m off the middle, so it stops at the bearing pad and starts again: spans 0.31 and 0.31 m, x8.5
+  instead one stiffener ACROSS the strip at the shaft's ring frame, 11.50 m: panel x6.5
+LOOP 37                            10497 kg | centre of gravity 6.39 m from bow, +0.49 m high | +35 mm deeper at the bow, +68 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 71 / 96 / 112 / 104 / 44 kNm, stops at 113 deg
+  drives with engine beds 146 kg;  [('anchor gear as sized', 79.0), ('two ServoProp 15 instead of 54 kg pods', 38.0), ('cleats', 24.2), ('arch feet beyond the 12 kg allowed', 27.3), ('posts carried down', 7.6)]

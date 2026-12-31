@@ -1,0 +1,60 @@
+CABLES: each wheel drives its own rudder (6.9 m of wire a side); two more wires, 5.8 and 7.1 m, tie the rudders together
+  one rudder doing all the work at 14 kn: 4.7 kN at the rudder; 5.2 kN in the wire at its own wheel (x5.5), 5.6 kN if turned from the far wheel (x5.1)
+  friction: 10% to its own rudder, 16% to the far one (loop 44: 13%)
+  broken: nothing                  starboard wheel -> both rudders; port wheel -> both rudders; inside wheel -> both rudders
+  broken: wire, starboard wheel    starboard wheel -> nothing; port wheel -> both rudders; inside wheel -> both rudders
+  broken: wire, port wheel         starboard wheel -> both rudders; port wheel -> nothing; inside wheel -> both rudders
+  broken: link wire 1              starboard wheel -> starboard rudder; port wheel -> port rudder; inside wheel -> port rudder
+  broken: link wire 2              starboard wheel -> starboard rudder; port wheel -> port rudder; inside wheel -> port rudder
+  broken: starboard rudder shaft   starboard wheel -> port rudder; port wheel -> port rudder; inside wheel -> port rudder
+  broken: port rudder shaft        starboard wheel -> starboard rudder; port wheel -> starboard rudder; inside wheel -> starboard rudder
+  broken: oil cylinder             starboard wheel -> both rudders; port wheel -> both rudders; inside wheel -> nothing
+  pairs of breaks that leave no wheel working: 1 of 21 [('starboard rudder shaft', 'port rudder shaft')]
+  weight: {'wire': 4.5, 'two quadrants, two grooves': 5.4, '10 double sheaves with brackets, 4 foot sheaves': 7.6, 'tighteners, ends, guards': 3.0} 20.5 kg, loop 44 14.6
+STERN PANEL HUNG FROM ITS TOP PINS, bottom edge free
+  water 0.1 m deep, 0.1 m above the sea: hangs open 10 degrees, passes 86% of the full opening
+  water 0.2 m deep, 0.2 m above the sea: hangs open 24 degrees, passes 91% of the full opening
+  water 0.4 m deep, 0.3 m above the sea: hangs open 50 degrees, passes 93% of the full opening
+  water 0.7 m deep, 0.3 m above the sea: hangs open 71 degrees, passes 90% of the full opening
+  water 0.9 m deep, 0.3 m above the sea: hangs open 77 degrees, passes 86% of the full opening
+  panel stays shut, slots and outlets          half gone in  8.5 s, down to 0.3 t in 17.5 s
+  panel drops flat, net in front               half gone in  3.5 s, down to 0.3 t in 10.9 s
+  panel hangs from the top, net in front       half gone in  3.7 s, down to 0.3 t in 11.3 s
+  panel hangs, net half covered                half gone in  5.9 s, down to 0.3 t in 14.9 s
+  spring catches at the bottom edge let go at 0.25 m of water: 472 N, so two of 236 N; with 0.9 m of water and the panel stuck: 4.4 kN on the bottom hooks
+  as a barrier: a person sliding against the loose bottom edge moves it with only 62 N at 30 degrees and 107 N at 60: the panel alone does not hold anybody; the net does
+  sea from astern standing 0.3 m above the floor for 2 s: 1.0 t comes in over a panel lying flat [A: weir]; a hanging panel is pushed shut
+  sea from astern standing 0.5 m above the floor for 2 s: 2.0 t comes in over a panel lying flat [A: weir]; a hanging panel is pushed shut
+  sea from astern standing 0.7 m above the floor for 2 s: 3.4 t comes in over a panel lying flat [A: weir]; a hanging panel is pushed shut
+  as a platform, three people at the inner edge, doubled for a jump, half on the ropes [A]: 1.4 kN on each 16 mm bottom pin, 7 MPa in shear, x14.3 to yield of 316 (170 MPa)
+  extra weight: {'two top pins, handles, cord': 1.4, 'two bottom hooks and D-pins, instead of three hinges': 0.8, 'local hard wood, screws': 0.9} 3.1 kg
+SYSTEMS, list against products (kg, before the 8% growth)
+  battery                                  list  348.2, products  360.0, of which published 352.0
+  inverter, chargers, wiring               list  115.0, products   77.2, of which published  32.0
+  plumbing, tanks, toilet                  list  105.0, products  100.0, of which published  26.0
+  refrigerator and freezer                 list   47.5, products   48.1, of which published  48.1
+  watermaker                               list   22.0, products   26.0, of which published  21.0
+  electronics, Starlink, TV, autopilot     list   52.5, products   45.9, of which published  14.4
+  together: list 690.2, products 657.2 (75% of that published); these are 690 of the 1257 kg on the systems list
+  8 packs of 5.12 kWh    41 kWh, 352 kg, 8.6 kg per kWh
+  3 packs of 16 kWh      48 kWh, 357 kg, 7.4 kg per kWh
+  2 packs of 16 kWh      32 kWh, 238 kg, 7.4 kg per kWh
+KEEL GEAR, worst loads of loop 20 (boat 9.5 t): moment at the skin 81 kNm, pads 145 and 180 kN
+  they grow with the greatest righting moment, 109 kNm then and 112 now: taken 1.03 times larger (boat now 10457 kg)
+  fin box at the skin: 320 MPa now, 323 with 6 mm sides; buckles at 376
+  fatigue at the skin over the life: 0.26 now, 0.26 after (limit 0.5)
+  NOT taken: Side plates of the fin boxes 6 mm, not 8              -6.6 kg   x1.2 face buckling
+  NOT taken: Keel shafts bored 75 mm, not 60                      -12.4 kg   x1.4 grounding, bending and twist
+  Plywood doublers round the slots cut to where the push goes     -15.2 kg   x3.3 shear behind the pad
+  Case walls: dry-side skin 4 mm, wet side stays 6 mm              -7.6 kg   x4.8 20 kPa inside
+  Floor frames: web 18 mm more than 0.5 m from the case            -9.4 kg   x1.9 shear, 60% of it left there [A]
+  Floor frames: flanges 60 x 60 mm there                           -7.9 kg   x3.2 flange stress, 60% left [A]
+  Straps over the slots 4 mm, not 6                                -7.9 kg   x3.0 tension
+  Holes in the upper half of the keel heads, 20% of the plate     -13.7 kg   x3.0 half the moment there, x1.8 at a hole edge [A]
+  together -61.7 kg
+WEIGHT
+LOOP 44                            10457 kg | centre of gravity 6.39 m from bow, +0.48 m high | +33 mm deeper at the bow, +67 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 71 / 96 / 112 / 104 / 44 kNm, stops at 114 deg
+LOOP 45                            10365 kg | centre of gravity 6.40 m from bow, +0.49 m high | +28 mm deeper at the bow, +67 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 70 / 95 / 111 / 103 / 43 kNm, stops at 114 deg
+LOOP 45, stores moved forward      10365 kg | centre of gravity 6.35 m from bow, +0.49 m high | +40 mm deeper at the bow, +54 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 70 / 95 / 111 / 103 / 43 kNm, stops at 114 deg
+  systems -33.0, keel gear -61.7, cables +5.9, panel +3.1 kg before growth
+  groups with growth: {'hull': 1721, 'deck': 884, 'cabin': 1254, 'keel gear': 986, 'rudders': 250, 'rig': 651, 'deck gear': 234, 'furniture': 301, 'systems': 1321, 'loads': 762}

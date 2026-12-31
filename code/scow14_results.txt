@@ -1,0 +1,16 @@
+WINDSCREEN SHAPES
+  flat (loop 12)          middle part 3.30 m wide, corners swept back  0 deg, corner pane 0.00 m long at the deck | deck beside the front of the roof 0.54 m | open deck 7.1 m2 | push of a head sea 1.00
+  long corners (loop 13)  middle part 1.20 m wide, corners swept back 60 deg, corner pane 2.08 m long at the deck | deck beside the front of the roof 1.59 m | open deck 9.2 m2 | push of a head sea 0.73
+  short corners (now)     middle part 1.60 m wide, corners swept back 30 deg, corner pane 0.98 m long at the deck | deck beside the front of the roof 1.39 m | open deck 7.7 m2 | push of a head sea 0.96
+BED: 1.56 to 3.56 m from the bow (was 1.06 to 3.06), top of mattress 0.35 m above the waterline (was 0.63)
+  sitting height at the headboard before: 0.91 m
+  sitting height at the headboard now: 1.19 m
+  mattress above the floor beside it 0.45 m, above the landing 0.60 m
+HEADROOM now: landing at 3.60 / 3.90 / 4.15 m from bow 2.40 / 2.56 / 2.59
+  beside the bed, 1.10 m off centre, at 3.0 / 3.2 / 3.3 / 3.5 m: 1.62 / 1.70 / 1.80 / 2.00
+  with two rises only (landing level with the side floors), at 3.60 / 3.90: 2.25 / 2.41
+TRIM: waterplane 30.8 m2, centre 6.41 m from the bow
+  100 kg in the bow room: bow down 13 mm, stern up 13 mm, plus 3 mm deeper all over; nose-down angle 0.14 deg
+  200 kg in the bow room: bow down 25 mm, stern up 25 mm, plus 6 mm deeper all over; nose-down angle 0.28 deg
+  300 kg in the bow room: bow down 38 mm, stern up 38 mm, plus 10 mm deeper all over; nose-down angle 0.42 deg
+  up-and-down motion at the pillow from pitching, against before: 0.90

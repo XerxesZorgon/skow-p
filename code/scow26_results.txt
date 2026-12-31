@@ -1,0 +1,51 @@
+NOW, loop 25                        9730 kg | centre of gravity 6.33 m from bow, +0.43 m high | +22 mm deeper at the bow, +32 at the stern (against loop 11) | lists -0.9 deg | righting moment 18/30/45/60/90: 68 / 93 / 109 / 103 / 47 kNm, stops at 116 deg
+  keels raised                      9730 kg | centre of gravity 6.76 m from bow, +0.78 m high | -80 mm deeper at the bow, +134 at the stern (against loop 11) | lists -1.1 deg | righting moment 18/30/45/60/90: 58 / 76 / 85 / 74 / 13 kNm, stops at 98 deg
+KEEL LOADS again at 9730 kg: {'fin steel at the skin MPa': 302, 'fin steel where it gets thinner MPa': 277, 'head plates MPa, 12 -> 8 mm': [113, 162], 'shaft in a grounding MPa, solid -> hollow': [218, 251], 'frame flange MPa, 60x120 -> 60x90': [10, 13], 'steel rail MPa, 100x60x8 -> 120x60x6': [304, 287]}
+SAILING: 10 kn at 50 deg: 5.7 kn, heel 6; 15 kn at 50 deg: 7.0 kn, heel 12; 18 kn at 50 deg: 7.2 kn, heel 15; 10 kn at 95 deg: 7.1 kn, heel 5; 15 kn at 95 deg: 8.5 kn, heel 10; 20 kn at 120 deg: 9.8 kn, heel 4
+MOTORING, kW, calm: {3: np.float64(0.89), 4: np.float64(2.32), 5: np.float64(5.17), 6: np.float64(10.61)}
+RIG at the greatest righting moment 109 kNm: windward shroud 49 kN (121 with a safety factor of 2.5), mast pushed down with 88 kN (40 kN of it forestay and halyards [A])
+  the shroud meets the mast at 8.5 degrees; mast free length 13.8 m, no spreaders drawn
+  as drawn: 200 mm aluminium tube, 6 mm wall [A], no spreaders   buckles at  62 kN: x0.7; bare tube 160 kg
+  same tube, one pair of spreaders and lower shrouds             buckles at 248 kN: x2.8; bare tube 160 kg
+  carbon tube 250 mm, 8 mm wall, no spreaders                    buckles at 230 kN: x2.6; bare tube 158 kg
+  carbon tube 200 mm, 8 mm wall, no spreaders                    buckles at 115 kN: x1.3; bare tube 125 kg
+  chainplates 0.65 m behind the mast (5.60 m from the bow): swept 16 degrees, hold the masthead back with 2.1 kN; boom can swing out to 74 degrees
+  chainplates 1.14 m behind the mast (6.09 m from the bow): swept 27 degrees, hold the masthead back with 3.6 kN; boom can swing out to 63 degrees
+  chainplates 1.84 m behind the mast (6.79 m from the bow): swept 39 degrees, hold the masthead back with 5.8 kN; boom can swing out to 51 degrees
+  a forestay at 20 kN pulls the masthead forward with 6.1 kN
+  chainplate, 121 kN with factor: bonded plate 0.25 x 0.40 m each side of the hull side: glue 0.61 MPa (4 allowed at break [A]); 8 bolts M12 alone: plywood 42 MPa in 30 mm (crushes at about 30 [A])
+RUDDERS, blade 0.46 m2 each, 45 mm thick; when heeled one does all the work, lift coefficient 1.1 [A]
+   7 kn:  3.4 kN sideways; blade at the kick-up pin 1.9 kNm = 16 MPa in wood and glass (60 [A]); at the hull bearing 3.4 kNm: solid steel stock 60 mm 159 MPa, 80 mm 67 MPa (yields at 460)
+  10 kn:  6.9 kN sideways; blade at the kick-up pin 3.8 kNm = 33 MPa in wood and glass (60 [A]); at the hull bearing 6.9 kNm: solid steel stock 60 mm 325 MPa, 80 mm 137 MPa (yields at 460)
+  14 kn: 13.5 kN sideways; blade at the kick-up pin 7.4 kNm = 66 MPa in wood and glass (60 [A]); at the hull bearing 13.5 kNm: solid steel stock 60 mm 637 MPa, 80 mm 269 MPa (yields at 460)
+HARDTOP pushed sideways by the mainsheet, sheet at 45 degrees, 760 kg taken twice: 10.5 kN; two posts 50 x 4 mm alone: 427 MPa (x0.6); if the hardtop is bolted to the back of the cabin roof it takes the push itself: 8.7 kN at each side edge
+STUCK KEEL while the boat rolls +-5 degrees every 3.5 s [A]: energy 0.5 kJ, side force at the tip up to 23 kN against 36 in the steady case; steel 199 MPa (x2.3)
+STUCK KEEL while the boat rolls +-10 degrees every 3.5 s [A]: energy 1.9 kJ, side force at the tip up to 46 kN against 36 in the steady case; steel 398 MPa (x1.2)
+STUCK KEEL while the boat rolls +-15 degrees every 3.5 s [A]: energy 4.3 kJ, side force at the tip up to 69 kN against 36 in the steady case; steel 597 MPa (x0.8)
+FLOODING: a 100 mm hole 0.4 m under water lets in 13 litres a second, 48 m3 an hour; a 3,700 gallon-an-hour pump moves 14
+  space under the saloon floor below the waterline 5.0 m3; if that floor and the step to the owner's cabin are watertight the boat settles about 0.31 m and floats; if not, the water reaches 6.8 m3 of hull below today's waterline and more as it sinks
+LIST TO PORT -0.94 degrees = 411 kg m
+MISSING OR NEEDED:
+  rudder stocks 80 mm                                  +20 kg
+  fenders, mooring lines [not on the list before]      +35 kg
+  bilge pumps, watertight hatches in the floor         +15 kg
+  chainplates and their backing                        +8 kg
+  carbon mast, bigger tube, over the present one       +15 kg
+  hardtop joint and stiffer posts                      +6 kg
+  glass corner pane, wiper, washer                     +12 kg
++ what is missing                   9847 kg | centre of gravity 6.36 m from bow, +0.45 m high | +20 mm deeper at the bow, +41 at the stern (against loop 11) | lists -0.9 deg | righting moment 18/30/45/60/90: 69 / 93 / 109 / 102 / 45 kNm, stops at 115 deg
+CAN COME OUT:
+  hardtop with foam core, thinner skins                -34 kg: nothing seen; 34 kg of the highest weight
+  aluminium anchor, 8 mm chain and rope                -40 kg: anchors less well in weed or on rock
+  no watermaker                                        -35 kg: fill 100 L of water about every 5 days
+  lighter inflatable and motor                         -25 kg: smaller dinghy
+  7 days of food, not 14                               -32 kg: shop weekly
+  fewer tools and spares                               -25 kg: more help from shore
+- what can come out                 9650 kg | centre of gravity 6.34 m from bow, +0.43 m high | +19 mm deeper at the bow, +30 at the stern (against loop 11) | lists -0.9 deg | righting moment 18/30/45/60/90: 68 / 92 / 108 / 101 / 45 kNm, stops at 116 deg
+  port moment then 378 kg m; moving the tools to starboard (1.8 m off the middle) gives 306
+  and tools stowed to starboard     9650 kg | centre of gravity 6.34 m from bow, +0.43 m high | +19 mm deeper at the bow, +30 at the stern (against loop 11) | lists -0.7 deg | righting moment 18/30/45/60/90: 68 / 92 / 108 / 101 / 45 kNm, stops at 116 deg
+  keels raised
+  keels raised                      9650 kg | centre of gravity 6.76 m from bow, +0.79 m high | -82 mm deeper at the bow, +132 at the stern (against loop 11) | lists -0.8 deg | righting moment 18/30/45/60/90: 57 / 75 / 84 / 72 / 12 kNm, stops at 98 deg
+SAILING: 10 kn at 50 deg: 5.7 kn, heel 6; 15 kn at 50 deg: 7.0 kn, heel 12; 18 kn at 50 deg: 7.2 kn, heel 16; 10 kn at 95 deg: 7.1 kn, heel 5; 15 kn at 95 deg: 8.6 kn, heel 10; 20 kn at 120 deg: 9.8 kn, heel 4
+MOTORING, kW: {3: np.float64(0.89), 4: np.float64(2.32), 5: np.float64(5.16), 6: np.float64(10.58)}
+WHAT 1,000 kg LESS WOULD BRING: calm motoring kW {3: np.float64(0.88), 4: np.float64(2.27), 5: np.float64(4.99), 6: np.float64(10.11)} | speed 10 kn at 50 deg: 5.8 kn, heel 6; 15 kn at 50 deg: 7.0 kn, heel 13; 18 kn at 50 deg: 7.2 kn, heel 17; 10 kn at 95 deg: 7.2 kn, heel 6; 15 kn at 95 deg: 8.8 kn, heel 11; 20 kn at 120 deg: 10.2 kn, heel 4

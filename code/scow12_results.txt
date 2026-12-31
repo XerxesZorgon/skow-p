@@ -1,0 +1,24 @@
+x 2.65  headroom: wedge roof 1.96 | flat foredeck, windscreen where it was 1.64 | flat, windscreen forward 1.64
+x 3.06  headroom: wedge roof 1.99 | flat foredeck, windscreen where it was 1.64 | flat, windscreen forward 1.75
+x 3.20  headroom: wedge roof 2.00 | flat foredeck, windscreen where it was 1.64 | flat, windscreen forward 1.88
+x 3.40  headroom: wedge roof 2.02 | flat foredeck, windscreen where it was 1.63 | flat, windscreen forward 2.07
+x 3.60  headroom: wedge roof 2.03 | flat foredeck, windscreen where it was 1.63 | flat, windscreen forward 2.27
+x 3.88  headroom: wedge roof 2.16 | flat foredeck, windscreen where it was 1.87 | flat, windscreen forward 2.43
+sitting height over the bed at x 1.3: wedge roof 0.84, flat 0.76, flat with bed 0.15 m lower 0.91
+sitting height over the bed at x 1.6: wedge roof 0.89, flat 0.76, flat with bed 0.15 m lower 0.91
+sitting height over the bed at x 2.0: wedge roof 0.96, flat 0.75, flat with bed 0.15 m lower 0.90
+hull windows: 3.0 m2 both sides, 49 kg more than plywood
+   {'x': 1.9, 'radius': 5.56, 'r_over_t': 463.29, 'bend': 3.45, 'press': 16.28, 'low': 1.11, 'dry_to': 29.85}
+   {'x': 3.9, 'radius': 15.9, 'r_over_t': 1325.28, 'bend': 1.21, 'press': 16.28, 'low': 1.09, 'dry_to': 25.33}
+   {'x': 5.8, 'radius': 61.39, 'r_over_t': 5115.64, 'bend': 0.31, 'press': 16.28, 'low': 1.06, 'dry_to': 24.17}
+   {'x': 7.02, 'radius': 94.59, 'r_over_t': 7882.67, 'bend': 0.2, 'press': 16.28, 'low': 1.05, 'dry_to': 23.83}
+roof skin change -6 kg, winches and rope gear 45 kg [A], total added 88 kg
+full weight 8963 kg, 3 mm deeper
+righting moment {18: 65.2, 30: 89.0, 45: 104.2, 60: 99.6, 75: 77.5, 90: 47.7, 100: 31.5, 110: 13.8, 120: -4.5, 130: -21.2} zero 118
+{'jib_sheet': np.float64(289.5), 'mainsheet': 758.5, 'main': 51.9, 'jib': np.float64(31.2), 'E': 5.5, 'P': 15.1}
+sail left after reefs [1.0, np.float64(0.86), np.float64(0.72), np.float64(0.6)]
+wind 12 kn at 50 deg, main and jib:  full 8.4 deg 6.3 kn  reef 1 6.8 deg 6.2 kn  reef 2 5.4 deg 6.0 kn  reef 3 4.1 deg 5.7 kn
+wind 15 kn at 50 deg, main and jib:  full 12.2 deg 7.0 kn  reef 1 9.8 deg 6.9 kn  reef 2 7.8 deg 6.7 kn  reef 3 6.0 deg 6.4 kn
+wind 18 kn at 50 deg, main and jib:  full 16.2 deg 7.2 kn  reef 1 13.2 deg 7.2 kn  reef 2 10.5 deg 7.2 kn  reef 3 8.1 deg 7.0 kn
+wind 22 kn at 50 deg, main and jib:  full 22.6 deg 7.4 kn  reef 1 18.3 deg 7.5 kn  reef 2 14.5 deg 7.5 kn  reef 3 11.3 deg 7.5 kn
+wind 26 kn at 50 deg, main and jib:  full 29.1 deg 7.4 kn  reef 1 24.0 deg 7.5 kn  reef 2 19.2 deg 7.6 kn  reef 3 14.9 deg 7.7 kn

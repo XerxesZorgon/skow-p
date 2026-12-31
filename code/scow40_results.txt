@@ -1,0 +1,51 @@
+LEVEL WATER at today's weight, 10573 kg:
+  undamaged                          water 0.04 m at the step, 0.06 at the cockpit door (floor 0.35, boards to 0.55); bow 0.03, stern 0.07 of 1.40 to 1.55 m; righting moment 10/20/30/40: 44 / 77 / 97 / 110 kNm
+  hole at the step                   water 0.45 m at the step, 0.15 at the cockpit door (floor 0.35, boards to 0.55); bow 0.75, stern -0.11 of 1.40 to 1.55 m; righting moment 10/20/30/40: 45 / 79 / 101 / 114 kNm
+  hole in the middle of the saloon   water 0.27 m at the step, 0.25 at the cockpit door (floor 0.35, boards to 0.55); bow 0.28, stern 0.24 of 1.40 to 1.55 m; righting moment 10/20/30/40: 48 / 86 / 110 / 125 kNm
+  hole at the cockpit door           water 0.17 m at the step, 0.42 at the cockpit door (floor 0.35, boards to 0.55); bow -0.09, stern 0.65 of 1.40 to 1.55 m; righting moment 10/20/30/40: 50 / 89 / 112 / 126 kNm
+ON A STEEP WAVE as long as the boat (11.5 m long, 1.2 m high, crest at the middle [A]), righting moment at 10/20/30 deg, kNm:
+  undamaged                          still 44 / 77 / 97 | crest 38 / 69 / 90 | trough 39 / 73 / 95
+  hole at the step                   still 45 / 79 / 101 | crest 46 / 78 / 100 | trough 35 / 68 / 92
+  hole in the middle of the saloon   still 48 / 86 / 110 | crest 61 / 97 / 119 | trough 38 / 70 / 93
+  hole at the cockpit door           still 50 / 89 / 112 | crest 55 / 91 / 113 | trough 49 / 81 / 101
+COCKPIT FILLED by a breaking wave. No drain was ever designed or drawn
+  transom closed, as drawn             undamaged                          9.2 t of water stays; sea at the stern 0.85 m, rim 1.40: 0.55 m left; righting moment 10/20/30: 47 / 76 / 95 kNm
+  transom closed, as drawn             hole at the step                   10.5 t of water stays; sea at the stern 0.76 m, rim 1.40: 0.64 m left; righting moment 10/20/30: 52 / 82 / 101 kNm
+  transom closed, as drawn             hole in the middle of the saloon   9.7 t of water stays; sea at the stern 0.96 m, rim 1.40: 0.44 m left; righting moment 10/20/30: 62 / 92 / 113 kNm
+  transom closed, as drawn             hole at the cockpit door           8.9 t of water stays; sea at the stern 1.13 m, rim 1.40: 0.27 m left; righting moment 10/20/30: 67 / 97 / 116 kNm
+  opening 1.6 m wide from 0.77 m up    undamaged                          3.6 t of water stays; sea at the stern 0.41 m, rim 1.40: 0.99 m left; righting moment 10/20/30: 38 / 73 / 95 kNm
+  opening 1.6 m wide from 0.77 m up    hole at the step                   4.8 t of water stays; sea at the stern 0.34 m, rim 1.40: 1.06 m left; righting moment 10/20/30: 43 / 75 / 100 kNm
+  opening 1.6 m wide from 0.77 m up    hole in the middle of the saloon   3.9 t of water stays; sea at the stern 0.56 m, rim 1.40: 0.84 m left; righting moment 10/20/30: 47 / 86 / 111 kNm
+  opening 1.6 m wide from 0.77 m up    hole at the cockpit door           3.1 t of water stays; sea at the stern 0.73 m, rim 1.40: 0.67 m left; righting moment 10/20/30: 51 / 90 / 114 kNm
+  level inside above the sea at the stern, by water aboard: 0.2 m3: 0.29 m, 1.1 m3: 0.30 m, 2.2 m3: 0.32 m, 3.2 m3: 0.35 m, 4.5 m3: 0.40 m, 5.9 m3: 0.44 m, 7.6 m3: 0.50 m, 8.6 m3: 0.54 m
+DRAINING from full, boat rising as it empties:
+  two pipes of 50 mm                         0.004 m2: half gone in 611 s, down to 0.5 m3 in 1246 s
+  four pipes of 75 mm                        0.018 m2: half gone in 136 s, down to 0.5 m3 in 277 s
+  four slots 500 x 88 mm at floor level      0.176 m2: half gone in 14 s, down to 0.5 m3 in 28 s
+  the slots and the opening above 0.77 m     0.176 m2: half gone in 6 s, down to 0.5 m3 in 20 s
+  floor at the transom stands 0.28 m above the sea when the boat is whole
+IN WAVES, half an hour, two random seas each, boat stopped; peak period 4.2 x root of the height, steep coastal sea [A]. 'Middle' is the 0.66 m gap with the drop-in board, 'sides' the fixed edges
+  0.5 m from ahead     roll  0 deg (cabin dry  0), pitch  4 | at the step up to 0.64 m in the middle, 0.64 at the sides | m3/h over tops at 0.55/0.75/0.95/1.15/1.35: middle 0.2/0.0/0.0/0.0/0.0; sides 1/0/0/0/0 | cockpit door up to 0.57, 0.0 m3/h over the sill if open | head under the saloon floor 0.54 m
+  0.5 m bow quarter    roll 14 deg (cabin dry 14), pitch  5 | at the step up to 0.69 m in the middle, 1.09 at the sides | m3/h over tops at 0.55/0.75/0.95/1.15/1.35: middle 1.0/0.0/0.0/0.0/0.0; sides 119/4/0/0/0 | cockpit door up to 0.58, 0.0 m3/h over the sill if open | head under the saloon floor 0.51 m
+  0.5 m from the side  roll 16 deg (cabin dry 17), pitch  0 | at the step up to 0.58 m in the middle, 1.12 at the sides | m3/h over tops at 0.55/0.75/0.95/1.15/1.35: middle 0.0/0.0/0.0/0.0/0.0; sides 153/8/0/0/0 | cockpit door up to 0.48, 0.0 m3/h over the sill if open | head under the saloon floor 0.58 m
+  1.0 m from ahead     roll  0 deg (cabin dry  0), pitch  9 | at the step up to 0.72 m in the middle, 0.72 at the sides | m3/h over tops at 0.55/0.75/0.95/1.15/1.35: middle 1.7/0.0/0.0/0.0/0.0; sides 7/0/0/0/0 | cockpit door up to 0.71, 2.0 m3/h over the sill if open | head under the saloon floor 0.82 m
+  1.0 m bow quarter    roll 20 deg (cabin dry 23), pitch  9 | at the step up to 0.76 m in the middle, 1.27 at the sides | m3/h over tops at 0.55/0.75/0.95/1.15/1.35: middle 3.2/0.0/0.0/0.0/0.0; sides 213/19/1/0/0 | cockpit door up to 0.72, 2.7 m3/h over the sill if open | head under the saloon floor 0.79 m
+  1.0 m from the side  roll 24 deg (cabin dry 30), pitch  0 | at the step up to 0.58 m in the middle, 1.12 at the sides | m3/h over tops at 0.55/0.75/0.95/1.15/1.35: middle 0.1/0.0/0.0/0.0/0.0; sides 282/35/1/0/0 | cockpit door up to 0.61, 0.2 m3/h over the sill if open | head under the saloon floor 0.80 m
+  1.5 m from ahead     roll  0 deg (cabin dry  0), pitch 11 | at the step up to 0.73 m in the middle, 0.73 at the sides | m3/h over tops at 0.55/0.75/0.95/1.15/1.35: middle 2.7/0.0/0.0/0.0/0.0; sides 12/0/0/0/0 | cockpit door up to 0.78, 13.2 m3/h over the sill if open | head under the saloon floor 0.96 m
+  1.5 m bow quarter    roll 23 deg (cabin dry 25), pitch 11 | at the step up to 0.80 m in the middle, 1.33 at the sides | m3/h over tops at 0.55/0.75/0.95/1.15/1.35: middle 4.2/0.0/0.0/0.0/0.0; sides 240/24/1/0/0 | cockpit door up to 0.81, 16.9 m3/h over the sill if open | head under the saloon floor 0.96 m
+  1.5 m from the side  roll 29 deg (cabin dry 32), pitch  0 | at the step up to 0.58 m in the middle, 1.12 at the sides | m3/h over tops at 0.55/0.75/0.95/1.15/1.35: middle 0.1/0.0/0.0/0.0/0.0; sides 315/43/2/0/0 | cockpit door up to 0.69, 5.0 m3/h over the sill if open | head under the saloon floor 1.02 m
+  2.0 m from ahead     roll  0 deg (cabin dry  0), pitch 14 | at the step up to 0.73 m in the middle, 0.73 at the sides | m3/h over tops at 0.55/0.75/0.95/1.15/1.35: middle 3.3/0.0/0.0/0.0/0.0; sides 15/0/0/0/0 | cockpit door up to 0.90, 32.2 m3/h over the sill if open | head under the saloon floor 1.10 m
+  2.0 m bow quarter    roll 26 deg (cabin dry 28), pitch 13 | at the step up to 0.83 m in the middle, 1.35 at the sides | m3/h over tops at 0.55/0.75/0.95/1.15/1.35: middle 4.9/0.0/0.0/0.0/0.0; sides 257/29/1/0/0 | cockpit door up to 0.90, 39.2 m3/h over the sill if open | head under the saloon floor 1.10 m
+  2.0 m from the side  roll 32 deg (cabin dry 36), pitch  0 | at the step up to 0.58 m in the middle, 1.12 at the sides | m3/h over tops at 0.55/0.75/0.95/1.15/1.35: middle 0.1/0.0/0.0/0.0/0.0; sides 335/49/3/0/0 | cockpit door up to 0.77, 16.7 m3/h over the sill if open | head under the saloon floor 1.17 m
+SALOON FLOOR: greatest head 1.17 m = 11.7 kPa, sized for 7: 12 mm plywood x5.5, bearers x4.2, hatch lifted with 4.2 kN, 704 N on each of six catches
+SENSITIVITY, 1.5 m waves on the bow quarter: greatest height at the sides, and m3/h over the sides at 0.55 / 0.95 / 1.35 m
+  as used                          1.33 m; 240.1 / 1.0 / 0.0
+  half the damping of the water    1.37 m; 385.6 / 5.7 / 0.0
+  twice the damping                1.19 m; 120.0 / 0.1 / 0.0
+  roll period 2.8 s                1.35 m; 176.0 / 0.4 / 0.0
+  roll period 4.0 s                1.27 m; 323.1 / 2.4 / 0.0
+IF THE WATER GETS PAST THE STEP into the whole saloon: sea at the bow 1.08 m of 1.55, stern 0.16
+  walls beside the step to 1.35 m, 12 mm with uprights 45 x 45 mm every 0.5 m, 10 kPa [A]: panel x3.4, upright x2.8; drop-in boards 18 mm x8.0
+  lower edge of the transom opening, 70 x 70 mm timber, 1.6 m long, following sea 28 kPa: x2.2
+LOOP 40                            10615 kg | centre of gravity 6.39 m from bow, +0.48 m high | +38 mm deeper at the bow, +72 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 72 / 97 / 114 / 106 / 45 kNm, stops at 114 deg
+  added: {'loop 40: walls beside the step to 1.35 m': 24.6, 'loop 40: higher boards at step and cockpit door': 7.8, 'loop 40: transom opening, edge timbers, gate line': 6.1}

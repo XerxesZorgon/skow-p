@@ -1,0 +1,36 @@
+FREE FOOT CHECK: textbook 196 kN, model 196 (250 x 8 mm tube)
+WHICH TUBE: times the load before failure, by case; bare tube weight for 16.2 m
+  200 x 8 mm  124 kg: 0.9 wall crushes | 0.7 wall crushes | 0.7 wall crushes | 1.2 bends away | 1.4 wall crushes | 3.3 wall crushes
+  250 x 8 mm  157 kg: 1.9 wall crushes | 1.3 wall crushes | 1.3 wall crushes | 2.1 bends away | 3.6 wall crushes | 5.2 wall crushes
+  280 x 8 mm  176 kg: 2.5 wall crushes | 1.8 wall crushes | 1.7 wall crushes | 2.5 bends away | 5.4 wall crushes | 5.6 stay breaks
+  280 x 8 mm, 10 in the middle  199 kg: 2.9 wall crushes | 2.0 wall crushes | 2.0 wall crushes | 2.5 bends away | 6.0 wall crushes | 5.2 stay breaks
+  280 x 10 mm  219 kg: 2.9 wall crushes | 2.1 wall crushes | 2.0 wall crushes | 2.5 bends away | 6.0 wall crushes | 4.8 stay breaks
+  300 x 8 mm  189 kg: 2.9 wall crushes | 2.1 wall crushes | 2.0 wall crushes | 2.5 bends away | 5.9 wall crushes | 5.3 stay breaks
+WHERE THE SHROUDS STAND (chosen tube)
+  5.60 m: 3.0 wall crushes | 2.1 wall crushes | 2.1 wall crushes | 0.9 bends away | 2.2 bends away | 5.3 stay breaks
+  6.09 m: 2.9 wall crushes | 2.0 wall crushes | 2.0 wall crushes | 2.5 bends away | 6.0 wall crushes | 5.2 stay breaks
+  6.79 m: 2.7 wall crushes | 1.9 wall crushes | 1.9 wall crushes | 4.5 stay breaks | 6.5 wall crushes | 5.2 stay breaks
+HOW TIGHT AT THE DOCK, share of breaking load
+  10% = 13.1 kN: 2.8 wall crushes | 2.0 wall crushes | 2.0 wall crushes | 2.4 bends away | 5.5 wall crushes | 5.2 stay breaks | forestay at the dock 6.3, upwind 23.8 kN; slack-side shroud at 18 deg 0.0 kN
+  15% = 19.6 kN: 2.9 wall crushes | 2.0 wall crushes | 2.0 wall crushes | 2.5 bends away | 6.0 wall crushes | 5.2 stay breaks | forestay at the dock 9.5, upwind 24.7 kN; slack-side shroud at 18 deg 2.4 kN
+  20% = 26.2 kN: 2.9 wall crushes | 2.1 wall crushes | 2.0 wall crushes | 2.6 bends away | 6.3 wall crushes | 5.3 stay breaks | forestay at the dock 12.7, upwind 27.8 kN; slack-side shroud at 18 deg 8.9 kN
+  25% = 32.8 kN: 3.0 wall crushes | 2.1 wall crushes | 2.0 wall crushes | 2.7 stay breaks | 5.9 wall crushes | 5.3 stay breaks | forestay at the dock 15.9, upwind 31.0 kN; slack-side shroud at 18 deg 15.4 kN
+WITH A LOOSE BACKSTAY at 6 kN to the stern: 2.8 wall crushes | 1.9 wall crushes | 1.9 wall crushes | 2.8 bends away | 6.3 wall crushes | 5.1 stay breaks
+CHOSEN: carbon tube 280 mm, wall 8 mm, 10 mm from 5.5 to 14.0 m above water: 199 kg bare
+  full sail, 18 deg                    foot   86 kN | shrouds 26.7 /  2.4, forestay 24.7 kN | bends 117 mm, at the shrouds  +72 mm fore-aft,  +86 sideways |  30 MPa
+  full sail, knocked flat by a gust    foot  118 kN | shrouds 41.5 /  0.0, forestay 38.8 kN | bends 282 mm, at the shrouds +138 mm fore-aft, +224 sideways |  50 MPa
+  third reef, 35 kn, gust              foot   95 kN | shrouds 32.1 /  0.0, forestay 28.4 kN | bends 223 mm, at the shrouds  +89 mm fore-aft, +133 sideways |  96 MPa
+  jib alone, wind behind               foot   82 kN | shrouds 39.2 / 32.2, forestay  0.0 kN | bends 258 mm, at the shrouds -226 mm fore-aft,  +25 sideways |  12 MPa
+  running, mainsail only               foot   65 kN | shrouds 20.4 / 20.4, forestay  7.2 kN | bends  51 mm, at the shrouds  -11 mm fore-aft,   +0 sideways |  34 MPa
+  no sails, rolling 25 deg each way    foot   50 kN | shrouds 31.4 /  7.9, forestay  9.5 kN | bends  83 mm, at the shrouds   -0 mm fore-aft,  +83 sideways |  21 MPa
+STAYS: shroud 14 mm wire breaks at 131 kN: x3.2; forestay 12 mm at 104: x2.7
+CHAINPLATE at 42 kN: strap 60 x 10 mm stainless, M20 pin: 107 MPa of 520 at break (x4.9); eight M12 bolts through the 45 mm frame: 9.6 MPa along the grain of about 35 [A] (x3.6); pull into the hull side below the windows, 12 + 12 mm plywood: 1.4 MPa in shear of 8 [A] (x5.5)
+MAST FOOT at 118 kN: post in the saloon 110 x 6 mm aluminium 60 MPa, buckles at 459 kN (x3.9); plywood under the foot plate, 0.30 x 0.30 m, 1.3 MPa
+  with locks at the masthead that take the halyard pull off the tube: x2.5 knocked flat, x2.3 third reef (without: x2.0, x2.0)
+RAISING: moment 26.4 kNm (was 26.4), tackle 9.1 kN (9.1), rope at the winch 1.85 kN steady, 2.77 in a wake; winch works at 3.1; pin 11.6 kN
+  cheeks 22 mm: pin bearing 10 MPa
+ROLLERS, jib on: 319 kg, balance 13.52 m from the bow; stern rollers 403 kg, heel lifts with 84 kg
+ROLLERS, jib off: 284 kg, balance 12.73 m from the bow; stern rollers 325 kg, heel lifts with 42 kg
+LOOP 27                             9743 kg | centre of gravity 6.34 m from bow, +0.49 m high | +21 mm deeper at the bow, +34 at the stern (against loop 11) | lists -0.7 deg | righting moment 18/30/45/60/90: 67 / 90 / 105 / 98 / 41 kNm, stops at 113 deg
+  keels raised                      9743 kg | centre of gravity 6.77 m from bow, +0.84 m high | -81 mm deeper at the bow, +136 at the stern (against loop 11) | lists -0.8 deg | righting moment 18/30/45/60/90: 56 / 73 / 81 / 69 / 7 kNm, stops at 95 deg
+  added: {'rudder stocks 80 mm': 20, 'fenders, mooring lines [not on the list before]': 35, 'bilge pumps, watertight hatches in the floor': 15, 'hardtop joint and stiffer posts': 6, 'carbon mast instead of 160 kg': 64, 'chainplates, straps and pads': 17, 'wider rollers and mast foot': 5} | taken out: {'hardtop with foam core, thinner skins': 34.0, 'aluminium anchor, 8 mm chain and rope': 40.0, 'lighter inflatable and motor': 25.0, '7 days of food, not 14': 32.0, 'fewer tools and spares': 25.0}

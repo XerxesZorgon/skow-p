@@ -1,0 +1,48 @@
+BOTTOM in a severe slam, 162 kPa: 18 mm x3.9, 15 mm x3.1, 12 mm x2.3 | at the rule pressure: x18, x14, x11 | hard knock from a log, against 18 mm: 69% and 44%
+  weakest stringer bay with 18 / 15 / 12 mm: x1.24 / x1.24 / x1.21 at 8.3 m
+  bottom frames with 18 -> 15 mm: 2.40 m x2.24 -> 2.25, 3.25 m x2.65 -> 2.68, 5.02 m x2.31 -> 2.32, 5.39 m x2.90 -> 2.91, 7.73 m x2.37 -> 2.38, 9.41 m x2.03 -> 2.03, 11.10 m x2.06 -> 2.07
+  Bottom                                 18 to 15 mm plywood                  -51 kg  x3.9 -> x3.1 (needs 1)
+  Bilge strips                           9 + 9 to 9 + 6 mm                    -33 kg  x4.1 -> x3.1 (needs 2)
+  Foredeck and bow locker deck           12 to 9 mm                           -12 kg  x4.2 -> x2.4 (needs 2)
+  Bow storage and anchor locker walls    12 to 9 mm, stiffeners as they are   -12 kg  x3.3 -> x2.4 (needs 2)
+  Cockpit floor bearers                  6 instead of 8                       -11 kg  x4.0 -> x2.4 (needs 2)
+  Cabin walls                            inner skin 6 to 4 mm                 -10 kg  x3.8 -> x2.4 (needs 2)
+  NOT cut: side decks (person on 12 mm x2.8, on 9 mm x1.6 as a plate 0.66 x 0.70 m, foot 0.15 m across); hull sides (local slap already x1.06); holes in the bottom frames (shear in the web already governs)
+LOOP 33                            10362 kg | centre of gravity 6.40 m from bow, +0.50 m high | +28 mm deeper at the bow, +66 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 70 / 95 / 111 / 102 / 43 kNm, stops at 113 deg
+LOOP 34, plywood cuts              10221 kg | centre of gravity 6.41 m from bow, +0.50 m high | +21 mm deeper at the bow, +65 at the stern (against loop 11) | lists -0.7 deg | righting moment 18/30/45/60/90: 69 / 93 / 109 / 101 / 42 kNm, stops at 113 deg
+  and the four equipment choices   10100 kg | centre of gravity 6.39 m from bow, +0.48 m high | +20 mm deeper at the bow, +58 at the stern (against loop 11) | lists -0.7 deg | righting moment 18/30/45/60/90: 69 / 93 / 109 / 101 / 43 kNm, stops at 114 deg
+UNDER MOTOR AGAINST THE WIND, 10362 kg
+   10362 kg, two pods 7.5 kW (chosen)                 wind ahead: 0 kn 5.1 to 6.0; 10 kn 4.2 to 5.1; 15 kn 3.3 to 4.3; 20 kn 2.0 to 3.0; 25 kn 0.0 to 0.5; 30 kn 0.0 to 0.0
+   10362 kg, one of them failed                       wind ahead: 0 kn 4.1 to 4.7; 10 kn 2.8 to 3.4; 15 kn 1.3 to 1.8; 20 kn 0.0 to 0.0; 25 kn 0.0 to 0.0; 30 kn 0.0 to 0.0
+   10362 kg, two pods 15 kW, 380 mm propeller         wind ahead: 0 kn 6.1 to 7.0; 10 kn 5.5 to 6.4; 15 kn 4.9 to 5.9; 20 kn 4.1 to 5.1; 25 kn 3.0 to 4.1; 30 kn 1.5 to 2.4
+   10362 kg, two pods 15 kW, 212 mm propeller, 48 V   wind ahead: 0 kn 6.9 to 7.2; 10 kn 6.3 to 6.9; 15 kn 5.9 to 6.4; 20 kn 5.2 to 5.8; 25 kn 4.3 to 4.9; 30 kn 3.1 to 3.7
+    8000 kg, two pods 7.5 kW (chosen)                 wind ahead: 0 kn 5.2 to 6.1; 10 kn 4.2 to 5.3; 15 kn 3.3 to 4.4; 20 kn 2.0 to 3.0; 25 kn 0.0 to 0.5; 30 kn 0.0 to 0.0
+    8000 kg, one of them failed                       wind ahead: 0 kn 4.1 to 4.8; 10 kn 2.8 to 3.4; 15 kn 1.3 to 1.8; 20 kn 0.0 to 0.0; 25 kn 0.0 to 0.0; 30 kn 0.0 to 0.0
+    8000 kg, two pods 15 kW, 380 mm propeller         wind ahead: 0 kn 6.3 to 7.2; 10 kn 5.6 to 6.6; 15 kn 5.0 to 6.1; 20 kn 4.1 to 5.3; 25 kn 3.0 to 4.1; 30 kn 1.6 to 2.5
+    8000 kg, two pods 15 kW, 212 mm propeller, 48 V   wind ahead: 0 kn 7.1 to 7.5; 10 kn 6.5 to 7.0; 15 kn 6.0 to 6.6; 20 kn 5.3 to 6.0; 25 kn 4.3 to 5.0; 30 kn 3.1 to 3.8
+  wind of 25 kn on the standing boat: 1682 N; standing thrust of the chosen pods 1779 N
+BOTTOM FRAMES, 20 kPa over the whole frame forward, half of it at the stern [A]; timber limit 47 MPa (55% of clear fir), plywood edge shear 6
+  2.40 m, factors without / with help from the hull strips: loop 31, 200 mm deep: bending x0.5 / 1.1, shear x0.4 / 0.5 | now web 48 mm, level top, timber edge 45 x 70: bending x2.6 / 9.8, shear x1.4 / 3.3
+  3.25 m, factors without / with help from the hull strips: loop 31, 200 mm deep: bending x0.5 / 0.9, shear x0.4 / 0.4 | now web 48 mm, level top, timber edge 45 x 70: bending x3.5 / 11.5, shear x1.3 / 2.5
+  5.02 m, factors without / with help from the hull strips: loop 31, 200 mm deep: bending x0.6 / 1.2, shear x0.5 / 0.6 | now web 24 mm, level top, timber edge 45 x 70: bending x5.0 / 16.1, shear x1.1 / 4.1
+  5.39 m, factors without / with help from the hull strips: loop 31, 200 mm deep: bending x0.7 / 1.4, shear x0.6 / 0.7 | now web 24 mm, level top, timber edge 45 x 70: bending x6.3 / 17.3, shear x1.3 / 5.1
+  7.73 m, factors without / with help from the hull strips: loop 31, 200 mm deep: bending x0.6 / 1.2, shear x0.5 / 0.6 | now web 24 mm, level top, timber edge 45 x 70: bending x5.1 / 16.4, shear x1.0 / 4.0
+  9.41 m, factors without / with help from the hull strips: loop 31, 200 mm deep: bending x0.6 / 1.1, shear x0.5 / 0.6 | now web 36 mm, level top, timber edge 45 x 70: bending x4.1 / 19.0, shear x1.3 / 4.1
+  11.10 m, factors without / with help from the hull strips: loop 31, 200 mm deep: bending x0.9 / 1.7, shear x0.7 / 0.8 | now web 36 mm, level top, timber edge 45 x 70: bending x4.7 / 8.6, shear x1.3 / 1.5
+  STRINGERS  1.50 to  2.40 m, 162 kPa: 95 mm high: 45 wide bending x1.7, shear x1.2 | 60 wide bending x2.2, shear x1.6
+  STRINGERS  2.40 to  3.25 m, 162 kPa: 95 mm high: 45 wide bending x1.9, shear x1.3 | 60 wide bending x2.4, shear x1.8
+  STRINGERS  3.25 to  4.15 m, 162 kPa: 95 mm high: 45 wide bending x1.7, shear x1.2 | 60 wide bending x2.2, shear x1.6
+  STRINGERS  4.15 to  5.02 m, 162 kPa: 95 mm high: 45 wide bending x1.8, shear x1.3 | 60 wide bending x2.3, shear x1.7
+  STRINGERS  5.02 to  5.39 m, 162 kPa: 95 mm high: 45 wide bending x10.2, shear x5.7 | 60 wide bending x12.8, shear x7.6
+  STRINGERS  5.39 to  6.03 m, 159 kPa: 95 mm high: 45 wide bending x3.4, shear x2.0 | 60 wide bending x4.3, shear x2.7
+  STRINGERS  6.03 to  6.78 m, 151 kPa: 95 mm high: 45 wide bending x2.7, shear x1.7 | 60 wide bending x3.4, shear x2.3
+  STRINGERS  6.78 to  7.73 m, 140 kPa: 95 mm high: 45 wide bending x1.8, shear x1.3 | 60 wide bending x2.3, shear x1.8
+  STRINGERS  7.73 to  8.29 m, 130 kPa: 95 mm high: 45 wide bending x5.6, shear x3.1 | 60 wide bending x7.1, shear x4.1
+  STRINGERS  8.29 to  9.41 m, 120 kPa: 95 mm high: 45 wide bending x1.5, shear x1.2 | 60 wide bending x1.9, shear x1.6
+  STRINGERS  9.41 to 10.20 m, 108 kPa: 95 mm high: 45 wide bending x3.4, shear x2.2 | 60 wide bending x4.2, shear x2.9
+  STRINGERS 10.20 to 11.10 m,  97 kPa: 70 mm high: 45 wide bending x1.8, shear x1.5 | 60 wide bending x2.2, shear x2.0
+  STRINGERS 11.10 to 11.95 m,  86 kPa: 70 mm high: 45 wide bending x2.2, shear x1.8 | 60 wide bending x2.8, shear x2.4
+  STRINGER END in a frame notch: bears on 45 x 18 mm, 27 MPa (too much for fir across the grain, about 8 [A]); with a cleat 45 x 95 mm glued to the frame each side, 1.2 MPa in the glue
+CUTTING PLAN again: 297 pieces, sheets {'6': 40, '9': 27, '12': 68, '15': 21, '18': 13} = 169 (loop 31: 142); bottom frames 31.4 m2 of plywood in all layers, 250 kg with their timber edges and cleats (136 allowed)
+LAYOUT CHECK: 303 of 303 pieces placed; furthest over a sheet edge 1.0 mm; least gap between pieces 8.3 mm
+   pieces 303, sheets {'6': 40, '9': 27, '12': 68, '15': 21, '18': 13} = 169; to buy with 10% spare: {'6': 44, '9': 30, '12': 75, '15': 24, '18': 15} = 188; $28566 to 38911 (15 mm price taken between 12 and 18)

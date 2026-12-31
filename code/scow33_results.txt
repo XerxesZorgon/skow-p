@@ -1,0 +1,83 @@
+PRESSURES, kPa, for a length of 11.1 m: {'bottom': 35.1, 'bottom_aft': 28.1, 'deck': 11.1, 'front': 9.3, 'cabin': 4.7, 'roof': 4.1, 'topside': 20.0, 'slap': 50.0} | deck: GL 11.1, Croatian 6.7
+HULL SHELL
+Bottom panels, 18 mm, stringers 0.30 m apart severe slam 3 m/s                    162 kPa  was x3.9  now x3.9 (needs 1.0)  none  +0 kg
+Bilge strips, 2 x 9 mm, 0.95 m wide          rule pressure, bottom                 35 kPa  was x1.4  now x4.1 (needs 2.0)  one stringer 45 x 95 mm along the middle, each side  +47 kg
+   that stringer, longest bay 1.01 m         rule pressure, bottom                 35 kPa  was x2.9  now x2.9 (needs 2.0)  new part  +0 kg
+Topsides beside the saloon, 0.70 x 0.55 m    rule-like pressure                    20 kPa  was x2.6  now x2.6 (needs 2.0)  none  +0 kg
+   the same                                  local slap                            50 kPa  was x1.1  now x1.1 (needs 1.0)  none  +0 kg
+Topsides beside the cockpit, 3.2 x 0.89 m    rule-like pressure                    20 kPa  was x0.8  now x3.5 (needs 2.0)  posts every 0.70 m and a rail at mid height  +19 kg
+   the same                                  local slap                            50 kPa  was x0.3  now x1.4 (needs 1.0)  as above  +0 kg
+Topsides beside the bed, 1.1 x 1.0 m         rule-like pressure                    20 kPa  was x0.9  now x3.8 (needs 2.0)  one post at 2.05 m and a rail  +5 kg
+Transom, 12 mm, 4.2 x 1.0 m                  following sea, as topsides            20 kPa  was x0.8  now x2.6 (needs 2.0)  stiffeners every 0.55 m  +9 kg
+DECKS
+Foredeck over the bed, 12 mm                 rule pressure, deck                   11 kPa  was x0.6  now x12.9 (needs 2.0)  beams fore and aft, 45 x 70 mm every 0.30 m  +27 kg
+   those beams, span 1.45 m                  rule pressure, deck                   11 kPa  was x3.2  now x3.2 (needs 2.0)  new part  +0 kg
+   without posts a laminated beam 90 x 160 mm reaches only x1.2
+Beam under the foot of the windscreen, 4.1 m half the foredeck                     11 kPa  was x0.1  now x2.9 (needs 2.0)  beam 70 x 110 mm on two posts 60 x 60 mm beside the bed  +21 kg
+Bow locker deck, bays 0.98 and 0.53 m        rule pressure, deck                   11 kPa  was x1.3  now x7.3 (needs 2.0)  beams every 0.40 m  +5 kg
+Side decks, 0.66 m wide                      rule pressure, deck                   11 kPa  was x2.7  now x4.0 (needs 2.0)  a half beam 45 x 70 at every hull post  +12 kg
+Side decks beside the cockpit, 0.80 m wide   rule pressure, deck                   11 kPa  was x1.8  now x3.3 (needs 2.0)  the same  +10 kg
+Cockpit floor, 12 mm, 3.0 m wide             cockpit full of water, 1.1 m          11 kPa  was x0.9  now x9.2 (needs 2.0)  bearers fore and aft, 45 x 70 mm every 0.40 m  +45 kg
+   those bearers, span 1.12 m                the same                              11 kPa  was x4.0  now x4.0 (needs 2.0)  new part  +0 kg
+Saloon floor, 18 mm on bearers 0.40 m apart  water from below, 0.7 m                7 kPa  was x20.7  now x9.2 (needs 2.0)  12 mm instead of 18: saves weight  +-51 kg
+   the same                                  one person on a heel, 1.5 kN [A]       0 kPa  was x6.8  now x3.0 (needs 2.0)  12 mm  +0 kg
+BULKHEADS, water on one side, 10 kPa for each metre
+Bow storage wall, 12 mm, 1.65 m high         bow flooded to the deck               16 kPa  was x0.2  now x3.3 (needs 2.0)  upright stiffeners 45 x 95 mm every 0.45 m  +24 kg
+Anchor locker wall, 12 mm, 1.5 m high        locker flooded to the deck            15 kPa  was x0.3  now x2.4 (needs 2.0)  the same  +13 kg
+Aft bulkhead, 18 mm, 1.1 m high              cockpit full of water                 11 kPa  was x1.8  now x2.2 (needs 2.0)  stiffeners 45 x 45 mm every 0.50 m  +8 kg
+Walls under the floor, 18 mm, 0.9 m deep     one side flooded to 0.55 m            11 kPa  was x2.3  now x2.3 (needs 2.0)  none  +0 kg
+CABIN AND HARDTOP
+Cabin walls, 6 + 18 + 6 mm, 0.95 m high      rule pressure, front wall              9 kPa  was x3.8  now x3.8 (needs 2.0)  none  +0 kg
+   foam shear 0.18 MPa of 1.15, x6.2
+Uprights between windscreen panes, 40 x 40 x 4 mm rule pressure, front wall              9 kPa  was x2.1  now x2.1 (needs 2.0)  none, size [A]  +0 kg
+Roof plate with arches (loops 16 to 19)      boat upside down, 7.4 kPa              7 kPa  was x1.9  now x1.9 (needs 1.0)  none  +0 kg
+   HARDTOP as drawn: skins 5 mm                     mainsheet 15 kN up           x2.9  sag 38 mm; plywood skin 5 MPa (x5.2, at 10.53, -1.17); timber 16 MPa (x5.3, at 10.46, 1.17); foam 0.08 MPa (x13.7)
+   HARDTOP as drawn: skins 5 mm                     two people on top, 2 kN      x10.2  sag 10 mm; plywood skin 3 MPa (x10.2, at 8.38, -0.88); timber 2 MPa (x35.6, at 10.41, -0.03); foam 0.09 MPa (x12.6)
+   HARDTOP as drawn: skins 5 mm                     wind 60 kn lifting, 1.0 kPa  x4.1  sag 32 mm; plywood skin 6 MPa (x5.0, at 8.38, -0.88); timber 11 MPa (x7.5, at 10.43, 1.46); foam 0.18 MPa (x6.4)
+   HARDTOP lighter one of loop 26: skins 3 mm       mainsheet 15 kN up           x2.6  sag 48 mm; plywood skin 7 MPa (x4.2, at 10.53, -1.12); timber 18 MPa (x4.7, at 10.46, -1.17); foam 0.07 MPa (x15.7)
+   HARDTOP lighter one of loop 26: skins 3 mm       two people on top, 2 kN      x6.2  sag 14 mm; plywood skin 5 MPa (x6.2, at 8.38, -0.88); timber 3 MPa (x27.5, at 10.41, -0.03); foam 0.10 MPa (x11.7)
+   HARDTOP lighter one of loop 26: skins 3 mm       wind 60 kn lifting, 1.0 kPa  x3.2  sag 39 mm; plywood skin 9 MPa (x3.2, at 8.38, -0.88); timber 12 MPa (x7.3, at 10.43, -1.46); foam 0.19 MPa (x6.2)
+   HARDTOP skins 3 mm, solid cross band and pads    mainsheet 15 kN up           x3.0  sag 43 mm; plywood skin 5 MPa (x5.7, at 10.58, -1.08); timber 16 MPa (x5.4, at 10.43, -1.46); foam 0.06 MPa (x20.3)
+   HARDTOP skins 3 mm, solid cross band and pads    two people on top, 2 kN      x7.0  sag 13 mm; plywood skin 4 MPa (x7.0, at 9.44, 0.02); timber 3 MPa (x28.1, at 8.41, 0.88); foam 0.04 MPa (x28.2)
+   HARDTOP skins 3 mm, solid cross band and pads    wind 60 kn lifting, 1.0 kPa  x4.3  sag 34 mm; plywood skin 5 MPa (x5.5, at 8.45, 0.93); timber 11 MPa (x7.8, at 10.43, -1.46); foam 0.08 MPa (x14.8)
+Hardtop panel, lighter version               mainsheet, people, wind                1 kPa  was x2.6  now x3.0 (needs 2.0)  solid timber band 0.20 m wide under the mainsheet, 0.12 m at the cabin  +8 kg
+BOTTOM FRAMES with the rule pressure (35 kPa forward, 28 aft of 0.4 of the length) over the whole frame
+  2.40 m: x1.4; with a notch for the bilge stringer and a lengthwise web 0.75 to 0.80 m off the middle x2.24
+  3.25 m: x1.4; with a notch for the bilge stringer and a lengthwise web 0.75 to 0.80 m off the middle x2.65
+  5.02 m: x2.3; with a notch for the bilge stringer x2.31
+  5.39 m: x2.9; with a notch for the bilge stringer x2.90
+  7.73 m: x2.4; with a notch for the bilge stringer x2.37
+  9.41 m: x2.0; with a notch for the bilge stringer x2.03
+  11.10 m: x0.6; with a notch for the bilge stringer and a lengthwise web 0.75 to 0.80 m off the middle x2.06
+Bottom frame at 2.40 m, helped by the hull strips rule pressure over the whole frame    35 kPa  was x1.4  now x2.2 (needs 2.0)  lengthwise webs 18 mm each side, under the bed; frame 48 mm  +6 kg
+Bottom frame at 3.25 m, helped by the hull strips rule pressure over the whole frame    35 kPa  was x1.4  now x2.6 (needs 2.0)  lengthwise webs 18 mm each side, under the bed  +24 kg
+Bottom frame at 11.10 m, helped by the hull strips rule pressure over the whole frame    28 kPa  was x0.6  now x2.1 (needs 2.0)  lengthwise webs 18 mm each side, under the cockpit  +14 kg
+ADDED 246 kg; the deck line of the weight list holds 65 kg for beams that were never drawn, so the list grows by 181 kg
+PARTS BELOW THE TARGET BEFORE: 16 of 27 ['Bilge strips, 2 x 9 mm, 0.95 m wide', 'Topsides beside the cockpit, 3.2 x 0.89 m', 'the same', 'Topsides beside the bed, 1.1 x 1.0 m', 'Transom, 12 mm, 4.2 x 1.0 m', 'Foredeck over the bed, 12 mm', 'Beam under the foot of the windscreen, 4.1 m', 'Bow locker deck, bays 0.98 and 0.53 m', 'Side decks beside the cockpit, 0.80 m wide', 'Cockpit floor, 12 mm, 3.0 m wide', 'Bow storage wall, 12 mm, 1.65 m high', 'Anchor locker wall, 12 mm, 1.5 m high', 'Aft bulkhead, 18 mm, 1.1 m high', 'Bottom frame at 2.40 m, helped by the hull strips', 'Bottom frame at 3.25 m, helped by the hull strips', 'Bottom frame at 11.10 m, helped by the hull strips']
+STILL BELOW: []
+LOOP 33                            10362 kg | centre of gravity 6.40 m from bow, +0.50 m high | +28 mm deeper at the bow, +66 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 70 / 95 / 111 / 102 / 43 kNm, stops at 113 deg
+BOTTOM FRAMES, 20 kPa over the whole frame forward, half of it at the stern [A]; timber limit 47 MPa (55% of clear fir), plywood edge shear 6
+  2.40 m, factors without / with help from the hull strips: loop 31, 200 mm deep: bending x0.5 / 1.1, shear x0.4 / 0.5 | now web 48 mm, level top, timber edge 45 x 70: bending x2.6 / 9.8, shear x1.4 / 3.3
+  3.25 m, factors without / with help from the hull strips: loop 31, 200 mm deep: bending x0.5 / 0.9, shear x0.4 / 0.4 | now web 48 mm, level top, timber edge 45 x 70: bending x3.5 / 11.5, shear x1.3 / 2.5
+  5.02 m, factors without / with help from the hull strips: loop 31, 200 mm deep: bending x0.6 / 1.2, shear x0.5 / 0.6 | now web 24 mm, level top, timber edge 45 x 70: bending x5.0 / 16.1, shear x1.1 / 4.1
+  5.39 m, factors without / with help from the hull strips: loop 31, 200 mm deep: bending x0.7 / 1.4, shear x0.6 / 0.7 | now web 24 mm, level top, timber edge 45 x 70: bending x6.3 / 17.3, shear x1.3 / 5.1
+  7.73 m, factors without / with help from the hull strips: loop 31, 200 mm deep: bending x0.6 / 1.2, shear x0.5 / 0.6 | now web 24 mm, level top, timber edge 45 x 70: bending x5.1 / 16.4, shear x1.0 / 4.0
+  9.41 m, factors without / with help from the hull strips: loop 31, 200 mm deep: bending x0.6 / 1.1, shear x0.5 / 0.6 | now web 36 mm, level top, timber edge 45 x 70: bending x4.1 / 19.0, shear x1.3 / 4.1
+  11.10 m, factors without / with help from the hull strips: loop 31, 200 mm deep: bending x0.9 / 1.7, shear x0.7 / 0.8 | now web 36 mm, level top, timber edge 45 x 70: bending x4.7 / 8.6, shear x1.3 / 1.5
+  STRINGERS  1.50 to  2.40 m, 162 kPa: 95 mm high: 45 wide bending x1.7, shear x1.2 | 60 wide bending x2.2, shear x1.6
+  STRINGERS  2.40 to  3.25 m, 162 kPa: 95 mm high: 45 wide bending x1.9, shear x1.3 | 60 wide bending x2.4, shear x1.8
+  STRINGERS  3.25 to  4.15 m, 162 kPa: 95 mm high: 45 wide bending x1.7, shear x1.2 | 60 wide bending x2.2, shear x1.6
+  STRINGERS  4.15 to  5.02 m, 162 kPa: 95 mm high: 45 wide bending x1.8, shear x1.3 | 60 wide bending x2.3, shear x1.7
+  STRINGERS  5.02 to  5.39 m, 162 kPa: 95 mm high: 45 wide bending x10.2, shear x5.7 | 60 wide bending x12.8, shear x7.6
+  STRINGERS  5.39 to  6.03 m, 159 kPa: 95 mm high: 45 wide bending x3.4, shear x2.0 | 60 wide bending x4.3, shear x2.7
+  STRINGERS  6.03 to  6.78 m, 151 kPa: 95 mm high: 45 wide bending x2.7, shear x1.7 | 60 wide bending x3.4, shear x2.3
+  STRINGERS  6.78 to  7.73 m, 140 kPa: 95 mm high: 45 wide bending x1.8, shear x1.3 | 60 wide bending x2.3, shear x1.8
+  STRINGERS  7.73 to  8.29 m, 130 kPa: 95 mm high: 45 wide bending x5.6, shear x3.1 | 60 wide bending x7.1, shear x4.1
+  STRINGERS  8.29 to  9.41 m, 120 kPa: 95 mm high: 45 wide bending x1.5, shear x1.2 | 60 wide bending x1.9, shear x1.6
+  STRINGERS  9.41 to 10.20 m, 108 kPa: 95 mm high: 45 wide bending x3.4, shear x2.2 | 60 wide bending x4.2, shear x2.9
+  STRINGERS 10.20 to 11.10 m,  97 kPa: 70 mm high: 45 wide bending x1.8, shear x1.5 | 60 wide bending x2.2, shear x2.0
+  STRINGERS 11.10 to 11.95 m,  86 kPa: 70 mm high: 45 wide bending x2.2, shear x1.8 | 60 wide bending x2.8, shear x2.4
+  STRINGER END in a frame notch: bears on 45 x 18 mm, 27 MPa (too much for fir across the grain, about 8 [A]); with a cleat 45 x 95 mm glued to the frame each side, 1.2 MPa in the glue
+CUTTING PLAN again: 297 pieces, sheets {'6': 31, '9': 25, '12': 81, '18': 34} = 171 (loop 31: 142); bottom frames 31.4 m2 of plywood in all layers, 250 kg with their timber edges and cleats (136 allowed)
+LAYOUT CHECK: 303 of 303 pieces placed; furthest over a sheet edge 1.0 mm; least gap between pieces 8.3 mm
+   to buy with 10% spare: {'6': 35, '9': 28, '12': 90, '18': 38} = 191; $30265 to 40963

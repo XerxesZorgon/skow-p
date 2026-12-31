@@ -1,0 +1,62 @@
+LOOP 47                            10424 kg | centre of gravity 6.43 m from bow, +0.47 m high | +22 mm deeper at the bow, +77 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 71 / 96 / 113 / 105 / 45 kNm, stops at 114 deg
+LOOP 48, with rails and extinguishers 10494 kg | centre of gravity 6.42 m from bow, +0.48 m high | +26 mm deeper at the bow, +76 at the stern (against loop 11) | lists -0.6 deg | righting moment 18/30/45/60/90: 71 / 97 / 113 / 105 / 45 kNm, stops at 114 deg
+LOOP 48, keels raised              10494 kg | centre of gravity 6.81 m from bow, +0.80 m high | -75 mm deeper at the bow, +178 at the stern (against loop 11) | lists -0.7 deg | righting moment 18/30/45/60/90: 61 / 80 / 89 / 76 / 11 kNm, stops at 97 deg
+KEELS at 10494 kg, greatest righting moment 113 kNm: tip stuck 35.8 kN, 81.2 kNm at the skin, pads 145 and 181 kN (loop 20: 36, 81, 145, 180), so x1.00 on every part they load
+  fin box face at the skin, buckling             x1.2  rare case, needs 1
+  fin box face beyond the step, buckling         x1.4  rare case, needs 1
+  fin steel, yield                               x1.5  rare case, needs 1
+  steel rail behind the top pads, yield          x1.5  rare case, needs 1
+  slot edge, crushing                            x2.0
+  strap to frame, glue                           x2.0
+  frame web beside the case                      x2.4
+  doubler, shear behind the pad                  x3.3
+  strap 4 mm, tension                            x3.0
+  shaft when the keel swings back, yield         x2.1  rare case, needs 1
+  shaft, boat dropped on one keel                x5.2  rare case, needs 1
+  bearing block glue, dropped on one keel        x3.2  rare case, needs 1
+STUCK KEEL while the boat rolls +-5 degrees every 3.5 s [A]: energy 0.5 kJ, side force at the tip up to 24 kN against 36 in the steady case; steel 207 MPa (x2.2)
+STUCK KEEL while the boat rolls +-10 degrees every 3.5 s [A]: energy 2.1 kJ, side force at the tip up to 48 kN against 36 in the steady case; steel 413 MPa (x1.1)
+STUCK KEEL while the boat rolls +-15 degrees every 3.5 s [A]: energy 4.6 kJ, side force at the tip up to 72 kN against 36 in the steady case; steel 620 MPa (x0.7)
+  running aground at 7 kn on one keel: 68 kJ, the folding keel takes 51 kJ and stops the boat from 6.0 kn; the rest hits at 3.6 kn
+RIG, righting moment 71 / 97 / 113 kNm at 18, 30 deg and the most (loop 27: 68, 93, 109)
+  full sail, 18 deg                    x2.79 wall crushes  foot   86 kN, sideways 1.4 | shroud 27.1 | forestay 25.4 kN
+  full sail, knocked flat by a gust    x1.96 wall crushes  foot  123 kN, sideways 1.6 | shroud 43.4 | forestay 40.4 kN
+  third reef, 35 kn, gust              x1.96 wall crushes  foot   97 kN, sideways 6.0 | shroud 33.5 | forestay 29.1 kN
+  jib alone, wind behind               x2.50 bends away    foot   82 kN, sideways 1.3 | shroud 39.2 | forestay  0.0 kN
+  running, mainsail only               x6.08 wall crushes  foot   65 kN, sideways 3.8 | shroud 20.4 | forestay  7.2 kN
+  no sails, rolling 25 deg each way    x5.82 stay breaks   foot   50 kN, sideways 1.4 | shroud 30.2 | forestay  9.5 kN
+  shroud wire                                  x3.0
+  forestay wire                                x2.6
+  chainplate strap                             x4.7
+  chainplate bolts in the frame                x3.4
+  post in the saloon, buckling                 x3.8
+  step beam and frame at 5.02 m                x1.9
+  aluminium foot of the post                   x2.9
+  forestay webs in the bow                     x2.0
+  foot block and cheeks 0.10 m above the roof, sideways x12.5
+HULL AS A BEAM, forestay 40 kN pulls the bow up 4.8 m ahead of the mast: 194 kNm (water and weight left out); side decks squeezed with 4.5 MPa of 15 [A], bottom pulled with 1.9: x3.3; cabin and foredeck left out
+RAISING the mast: moment 24.7 kNm, rope at the winch 1.73 kN, 2.60 in a wake; the winch works at 3.1 (x1.2)
+GYBE without a preventer: boom meets the shroud 2.26 m from the mast; boom and sail turn with 671 kg m2
+  boom end at  5.3 m/s: 0.3 kJ, shroud bends 223 mm and pulls 56 kN (x2.4), blow 8 kN, boom bent by 5.3 kNm (x5.0, section 110 cm3 [A])
+  boom end at  8.0 m/s: 0.8 kJ, shroud bends 277 mm and pulls 64 kN (x2.0), blow 12 kN, boom bent by 7.5 kNm (x3.5, section 110 cm3 [A])
+  boom end at 10.2 m/s: 1.2 kJ, shroud bends 318 mm and pulls 72 kN (x1.8), blow 15 kN, boom bent by 9.6 kNm (x2.8, section 110 cm3 [A])
+LIFTING OUT in two slings, 10334 kg without crew; 25% for jerks [A]
+  slings at 4.15 and 9.41 m: 36 and 27 kN in each leg; topside below the windows and bilge strip sheared with 2.5 MPa: x3.3
+  slings at 5.02 and 9.41 m: 43 and 20 kN in each leg; topside below the windows and bilge strip sheared with 2.9 MPa: x2.7
+  slings at 4.15 and 8.29 m: 29 and 35 kN in each leg; topside below the windows and bilge strip sheared with 2.4 MPa: x3.4
+  the sling presses each corner with 28 kN; on a frame: 3.8 MPa over 24 x 300 mm of plywood edge (x5.2 of 20); between frames 0.9 m apart the 18 mm skin alone would see 192 MPa of about 40 (x0.2)
+  aground on the raised keels, three quarters of the weight on them [A], 38 kN each: ram gives way at 9.7 kN at the tip; needs a solid stop in the case: block in the top of the case, 0.25 x 0.30 m x15.8; glass tape at the foot of the case, 1 m each side x15.0
+  standing ashore on 6 blocks of 300 x 300 mm under frames: 17 kN each, 0.19 MPa
+GUARD RAILS: none drawn, listed or calculated before. Posts 0.75 m high, 2.1 m apart, aluminium tube 48 x 4 mm
+  200 lb on a post          post carries  884 N, 118 MPa (yields at 240: x2.0), wire 0.5 kN, moves  13 mm
+  200 lb between two posts  post carries  436 N,  58 MPa (yields at 240: x4.1), wire 2.9 kN, moves 170 mm
+  400 lb on a post          post carries 1767 N, 236 MPa (yields at 240: x1.0), wire 0.5 kN, moves  26 mm
+  400 lb between two posts  post carries  864 N, 115 MPa (yields at 240: x2.1), wire 4.4 kN, moves 224 mm
+  foot, 1.33 kNm: bolts 120 mm apart pull 11.0 kN; pad 200 x 200 x 18 mm under the deck over a half beam, washers 40 mm: plywood 30 mm sheared with 1.5 MPa of 6 (x4.1)
+BOAT ON ITS ROOF, load x1.032 since loop 32: arch joint, boat on its roof x2.13; roof, boat on its roof x1.84; arch feet plates x2.42; arch leg timber at the foot x1.45
+MOTORING calm                   3 kn 0.9 kW, 110 nm | 4 kn 2.4 kW, 56 nm | 5 kn 5.3 kW, 31 nm | 6 kn 11.0 kW, 18 nm
+MOTORING 15 kn head wind        3 kn 3.0 kW, 33 nm | 4 kn 5.5 kW, 24 nm | 5 kn 9.7 kW, 17 nm | 6 kn 17.1 kW, 12 nm
+MOTORING 20 kn head wind, chop  3 kn 4.5 kW, 22 nm | 4 kn 8.0 kW, 17 nm | 5 kn 13.6 kW, 12 nm | 6 kn 23.2 kW, 9 nm
+SAILING: 10 kn at 50 deg: 5.6 kn, heel 6; 15 kn at 50 deg: 6.9 kn, heel 11; 18 kn at 50 deg: 7.2 kn, heel 15; 10 kn at 95 deg: 7.0 kn, heel 5; 15 kn at 95 deg: 8.4 kn, heel 9; 20 kn at 120 deg: 9.5 kn, heel 3
+KEELS RAISED, wind on the side, mast up, no sails (27 m2 of hull and cabin at 1.0 m, 9 m2 of mast and wires at 9 m [A]): 30 kn: 19 kNm of 89; 45 kn: 43 kNm of 89; 60 kn: 76 kNm of 89
+  the same with full sail set, squall from the side: 15 kn: 25 kNm; 20 kn: 45 kNm; 25 kn: 71 kNm; 30 kn: 102 kNm

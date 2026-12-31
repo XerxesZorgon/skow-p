@@ -1,0 +1,107 @@
+WEIGHT LIST, kg (before 8% growth)
+HULL 1597
+   bottom                                                 630   x  6.51  y +0.00  z -0.24
+   bilge strips                                           334   x  6.16  y +0.00  z +0.27
+   topsides                                               243   x  5.31  y +0.00  z +1.05
+   fairing, paint, bonding                                168   x  6.00  y +0.00  z +0.60
+   frames in the bottom and bilges, 8 [A]                 136   x  6.00  y +0.00  z +0.05
+   transom                                                 43   x 11.90  y +0.00  z +0.75
+   hull windows, extra over plywood                        43   x  4.90  y +0.00  z +1.22
+DECK 637
+   deck, 12 mm plywood, glass, beams                      240   x  5.90  y +0.00  z +1.51
+   saloon floor and bearers                               155   x  6.24  y +0.00  z +0.32
+   cockpit floor                                          112   x 10.10  y +0.00  z +0.34
+   cockpit sides                                           75   x 10.12  y +0.00  z +0.91
+   cockpit seats                                           29   x  9.60  y +0.00  z +0.70
+   cabin floors, step                                      27   x  3.70  y +0.00  z -0.12
+CABIN 914
+   roof and cabin walls, foam core                        199   x  5.90  y +0.00  z +2.25
+   three arches                                           131   x  6.79  y +0.00  z +1.70
+   windows, 12 mm acrylic, 8.5 m2                         122   x  5.20  y +0.00  z +1.98
+   hardtop, beam, posts                                   120   x  9.75  y +0.00  z +2.50
+   walls: bow, anchor locker, toilet, doors                94   x  2.90  y -0.25  z +0.95
+   window frames, hinges, sliders, shades, screens         62   x  5.30  y +0.00  z +2.00
+   aft bulkhead, door                                      59   x  8.28  y +0.00  z +1.00
+   edge timbers, solid block at the mast                   47   x  6.00  y +0.00  z +2.36
+   strakes and front beams                                 34   x  5.40  y +0.00  z +2.38
+   roof windows, 15 mm                                     32   x  6.40  y +0.00  z +2.43
+   window posts, aluminium                                 14   x  3.60  y +0.00  z +1.97
+KEEL GEAR 1066
+   steel boxes in the fins                                190   x  6.45  y +0.00  z -1.06
+   floor frames                                           173   x  6.45  y +0.00  z +0.00
+   keel case walls and tops                               160   x  6.45  y +0.00  z +0.00
+   keel heads and tip brackets                            143   x  6.45  y +0.00  z -0.05
+   cranks, rams, pump, hoses                              112   x  6.45  y +0.00  z +0.10
+   steel cradles at the pivots                             97   x  6.45  y +0.00  z +0.15
+   shafts, 100 mm                                          61   x  6.45  y +0.00  z -0.18
+   mast step beam and mast post                            50   x  4.95  y +0.00  z +0.05
+   fin fairings                                            44   x  6.45  y +0.00  z -1.11
+   bearings, seals, pads                                   36   x  6.45  y +0.00  z -0.05
+RUDDERS 145
+   two rudders, kick-up heads, steering, wheels           145   x 11.20  y +0.00  z +0.15
+RIG 494
+   mast, boom, rigging, furlers, sails                    404   x  5.02  y +0.00  z +7.64
+   tabernacle, pin, crutches, chainplates                  90   x  5.10  y +0.00  z +2.05
+DECK GEAR 230
+   winches, clutches, ropes, trays, hatches, rails, cleats   230   x  6.60  y +0.00  z +1.75
+FURNITURE 419
+   linings of roof and sides                               75   x  6.00  y +0.00  z +1.80
+   bed base, headboard, lockers, cupboards                 72   x  2.50  y +0.00  z +0.35
+   galley cabinet and worktop                              72   x  6.83  y -1.63  z +0.85
+   helm seat, console, wheel                               52   x  4.95  y +1.00  z +1.00
+   drawers, latches, trim                                  40   x  5.50  y +0.00  z +0.80
+   sofa, base and cushions                                 33   x  6.80  y +1.50  z +0.75
+   toilet room lining, tray, basin                         30   x  5.00  y -1.20  z +0.90
+   table                                                   26   x  6.50  y +0.68  z +0.95
+   mattress, pillows                                       19   x  2.50  y +0.00  z +0.28
+SYSTEMS 937
+   battery, 20 kWh                                        162   x  4.55  y -0.65  z -0.14
+   inverter, chargers, wiring                             115   x  5.40  y +0.00  z +0.50
+   diesel generator                                       105   x  8.82  y -0.69  z +0.05
+   plumbing, tanks, toilet                                105   x  5.20  y -0.80  z +0.30
+   solar panels, 13.7 m2, and rails                        90   x  8.46  y +0.00  z +2.53
+   electric drive and controls                             88   x  9.78  y +0.00  z +0.05
+   washer/dryer                                            70   x  4.63  y -1.61  z +0.73
+   electronics, Starlink, TV, autopilot                    52   x  5.60  y +0.60  z +1.40
+   refrigerator and freezer                                48   x  7.60  y -1.60  z +0.80
+   watermaker                                              35   x  8.90  y +0.90  z +0.50
+   ventilation, heating, fire gear                         25   x  6.50  y +0.00  z +0.90
+   stove and microwave                                     22   x  6.30  y -1.60  z +1.10
+   recirculating shower                                    20   x  4.90  y -1.20  z +0.40
+LOADS 972
+   fresh water                                            200   x  4.57  y +0.68  z -0.14
+   crew of two                                            165   x  9.00  y +0.00  z +1.30
+   clothing, bedding, galley kit                          130   x  3.60  y -0.30  z +0.60
+   anchors, chain, windlass                               120   x  0.75  y +0.00  z +0.75
+   dinghy and motor                                        75   x 11.90  y +0.00  z +1.30
+   liferaft, safety gear                                   72   x 10.60  y +0.00  z +0.80
+   food, 14 days                                           65   x  6.80  y -1.60  z +0.80
+   tools and spares                                        65   x  8.60  y +0.00  z +0.10
+   diesel, 60 L                                            50   x  8.78  y +0.67  z +0.00
+   waste tank, half full                                   30   x  5.30  y -0.80  z +0.00
+LEAD 2000; keel case water 381 kg carried but not counted as weight
+NOW, everything, full tanks         9927 kg | centre of gravity 6.38 m from bow, +0.41 m high | +17 mm deeper at the bow, +50 at the stern (against loop 11) | lists -1.2 deg | righting moment 18/30/45/60/90: 70 / 96 / 112 / 106 / 49 kNm, stops at 117 deg
+   if my estimates are 7% low or high: 9440 to 10414 kg
+   the heavy case                  10414 kg | centre of gravity 6.38 m from bow, +0.44 m high | +33 mm deeper at the bow, +65 at the stern (against loop 11) | lists -1.3 deg | righting moment 18/30/45/60/90: 72 / 98 / 115 / 107 / 48 kNm, stops at 116 deg
+   roof back 40 mm lower            9921 kg | centre of gravity 6.38 m from bow, +0.41 m high | +17 mm deeper at the bow, +50 at the stern (against loop 11) | lists -1.2 deg | righting moment 18/30/45/60/90: 70 / 96 / 113 / 106 / 50 kNm, stops at 117 deg
+LIGHTER CHOICES                     9490 kg | centre of gravity 6.39 m from bow, +0.39 m high | -0 mm deeper at the bow, +39 at the stern (against loop 11) | lists -1.2 deg | righting moment 18/30/45/60/90: 68 / 93 / 109 / 104 / 49 kNm, stops at 118 deg
+KEELS RAISED, now                   9927 kg | centre of gravity 6.80 m from bow, +0.75 m high | -85 mm deeper at the bow, +152 at the stern (against loop 11) | lists -1.4 deg | righting moment 18/30/45/60/90: 60 / 79 / 89 / 77 / 16 kNm, stops at 100 deg
+KEELS RAISED, lighter               9490 kg | centre of gravity 6.83 m from bow, +0.75 m high | -102 mm deeper at the bow, +141 at the stern (against loop 11) | lists -1.3 deg | righting moment 18/30/45/60/90: 58 / 76 / 85 / 75 / 16 kNm, stops at 100 deg
+SAVINGS, kg
+   three arches                                           131 ->   78
+   hardtop, beam, posts                                   120 ->   86
+   bed base, headboard, lockers, cupboards                 72 ->   47
+   sofa, base and cushions                                 33 ->   21
+   table                                                   26 ->   17
+   galley cabinet and worktop                              72 ->   47
+   helm seat, console, wheel                               52 ->   34
+   toilet room lining, tray, basin                         30 ->   20
+   linings of roof and sides                               75 ->   49
+   drawers, latches, trim                                  40 ->   26
+   diesel generator                                       105 ->   90
+   washer/dryer                                            70 ->   22
+   fresh water                                            200 ->  100
+   dinghy and motor                                        75 ->   50
+   furniture together 419 -> 279
+SAILING now:      10 kn at 50 deg: 5.6 kn, heel 6; 15 kn at 50 deg: 7.0 kn, heel 11; 18 kn at 50 deg: 7.2 kn, heel 15; 10 kn at 95 deg: 7.1 kn, heel 5; 15 kn at 95 deg: 8.5 kn, heel 9; 20 kn at 120 deg: 9.7 kn, heel 4
+SAILING lighter:  10 kn at 50 deg: 5.7 kn, heel 6; 15 kn at 50 deg: 7.0 kn, heel 12; 18 kn at 50 deg: 7.2 kn, heel 16; 10 kn at 95 deg: 7.1 kn, heel 5; 15 kn at 95 deg: 8.6 kn, heel 10; 20 kn at 120 deg: 9.8 kn, heel 4
