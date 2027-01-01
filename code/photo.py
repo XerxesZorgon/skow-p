@@ -1,8 +1,8 @@
-"""Realistic pictures of the scow from the FreeCAD model (mesh51.npz, millimetres). Blender 5 as a Python module: python photo.py scene out.png width samples"""
+"""Realistic pictures of the scow from the FreeCAD model (mesh53.npz, millimetres). Blender 5 as a Python module: python photo.py scene out.png width samples"""
 import bpy, bmesh, sys, math, random, numpy as np
 from mathutils import Vector, Matrix, Euler
 SC, OUT, WID, SPP = sys.argv[1], sys.argv[2], int(sys.argv[3]), int(sys.argv[4]); random.seed(4)
-bpy.ops.wm.read_factory_settings(use_empty=True); S=bpy.context.scene; D=np.load("/home/claude/w/mesh51.npz"); names=sorted({k[:-2] for k in D.files}); INT=SC in("saloon","cabin","helm")
+bpy.ops.wm.read_factory_settings(use_empty=True); S=bpy.context.scene; D=np.load("/home/claude/w/mesh53.npz"); names=sorted({k[:-2] for k in D.files}); INT=SC in("saloon","cabin","helm")
 def link(o): S.collection.objects.link(o); return o
 # ------------------------------------------------------------ materials
 M={}
@@ -87,7 +87,11 @@ def grain(o,col):
 if INT:
     for n,o in OBJ.items():
         if n.startswith(("window rims","window beams","hull side posts","strakes","front beam","arch 1","arch 2","arch 3","step","walls beside","deck beams","table")) and "leg" not in n: grain(o,(.62,.40,.20))
-        elif n.startswith(("side locker","sofa base")): grain(o,(.70,.52,.32))
+        elif n.startswith(("side locker","sofa base","cupboard")): grain(o,(.70,.52,.32))
+if INT:                                                                  # cupboard tops: matte oak, so a low view shows wood and not a mirror of the sky
+    for n in ("cupboard top 1","cupboard top -1"):
+        o=OBJ[n]; q=mat("matte oak",(.70,.52,.32),.9,wood=("y",0)); q.node_tree.nodes["Principled BSDF"].inputs["Specular IOR Level"].default_value=.08; o.data.materials.clear(); o.data.materials.append(q)
+        for p in o.data.polygons: p.material_index=0
 # paint below the waterline
 if not INT:
     m=M["hull low"]; t=m.node_tree; g=t.nodes.new("ShaderNodeTexCoord"); s=t.nodes.new("ShaderNodeSeparateXYZ"); r=t.nodes.new("ShaderNodeValToRGB"); r.color_ramp.interpolation="CONSTANT"; r.color_ramp.elements[0].color=(.015,.04,.09,1); r.color_ramp.elements[1].position=.5; r.color_ramp.elements[1].color=(.86,.87,.86,1); a=t.nodes.new("ShaderNodeMath"); a.operation="ADD"; a.inputs[1].default_value=.5-.16; t.links.new(g.outputs["Object"],s.inputs[0]); t.links.new(s.outputs["Z"],a.inputs[0]); t.links.new(a.outputs[0],r.inputs[0]); t.links.new(r.outputs[0],t.nodes["Principled BSDF"].inputs["Base Color"])

@@ -233,7 +233,7 @@ The owner can supply these on request.
 
 | File | Content |
 | --- | --- |
-| scow51\_keel\_down.FCStd and four more | FreeCAD model: keels down and raised, mast half down, on its rollers and rolled forward |
+| scow53\_keel\_down.FCStd and four more | FreeCAD model: keels down and raised, mast half down, on its rollers and rolled forward |
 | scow\_39ft\_ply\_v8.fef | Hull lines for FREE!ship |
 | scow\_39ft\_cutting\_plan\_v8m.dxf | Plywood cutting plan: 460 pieces on 162 sheets |
 | scow9.py to scow52.py, with their results | All calculations, in Python |
